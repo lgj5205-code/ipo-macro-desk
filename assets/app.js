@@ -72,15 +72,25 @@
         <td>${esc(e.market || "–")}</td>
         <td>${esc(e.underwriter || "–")}</td>
         <td>${esc(e.key_date || "–")}</td>
+        <td class="num">${esc(snapVal(e, "매출"))}</td>
+        <td class="num ${snapSign(e)}">${esc(snapVal(e, "순이익"))}</td>
         <td class="num">${offer ? won(offer) : "–"}</td>
         <td class="num">${p?.close ? won(p.close) : "–"}</td>
         <td class="num ${sign(p?.vs_offer)}">${p?.vs_offer != null ? `${arrow(p.vs_offer)} ${fmt(Math.abs(p.vs_offer))}%` : "–"}</td>
       </tr>`;
-    }).join("") || `<tr><td colspan="8" class="na">조건에 맞는 종목이 없습니다.</td></tr>`;
+    }).join("") || `<tr><td colspan="10" class="na">조건에 맞는 종목이 없습니다.</td></tr>`;
     document.querySelectorAll("#ipo-table tbody tr[data-id]").forEach((tr) => tr.onclick = () => { location.hash = "ipo/" + encodeURIComponent(tr.dataset.id); });
   }
   ["input", "change"].forEach((ev) => { document.addEventListener(ev, (e) => { if (["q", "hide-spac", "sort"].includes(e.target.id)) renderRows(); }); });
 
+  const snapVal = (e, k) => {
+    const it = e.filing_snapshot?.items || {};
+    const key = Object.keys(it).find((x) => x.includes(k));
+    if (!key) return "–";
+    const n = Number(String(it[key]).replace(/[^0-9.-]/g, ""));
+    return isNaN(n) ? it[key] : fmt(n / 100, 1) + "억";
+  };
+  const snapSign = (e) => { const v = snapVal(e, "순이익"); return v.startsWith("-") ? "down" : ""; };
   function miniTable(rows) {
     if (!rows || !rows.length) return "";
     return `<div class="scroll-x"><table class="mini">${rows.map((r, i) => `<tr>${r.map((c) => i === 0 ? `<th>${esc(c)}</th>` : `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</table></div>`;
@@ -125,7 +135,7 @@
         ${kvs.length ? `<div class="kv">${kvs.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div>` : ""}
         ${(obj.tables || []).map(miniTable).join("")}</div>`;
     };
-    html += kd(e.kind_review_detail, "예비심사 청구 정보 (청구 당시 기재 실적 포함)");
+    html += kd(e.kind_review_detail, "예비심사 청구 기업 개요 (KIND)");
     html += kd(e.kind_listing_detail, "신규상장 기업 개요");
 
     // 시세
@@ -144,6 +154,11 @@
     else html += `<div class="blk"><h3>주요 제품·서비스</h3>${prodKind || `<div class="empty">${noDart}</div>`}</div>`;
 
     // 실적
+    if (e.filing_snapshot) {
+      const fs = e.filing_snapshot;
+      html += `<div class="blk"><h3>예비심사 청구 당시 실적<span class="src">${esc(fs.source)} · 청구일 ${esc(fs.date)} <a href="${esc(fs.url)}" target="_blank" rel="noopener">원문</a></span></h3>
+        <div class="kv">${Object.entries(fs.items).map(([k, v]) => `<div><span>${esc(k)}</span><b class="${String(v).trim().startsWith("-") ? "down" : ""}">${esc(v)}</b></div>`).join("")}</div></div>`;
+    }
     html += docBlock("신고서 제출 당시 실적 (요약재무정보)", e.fin_filing, `${noDart}. 예비심사신청서는 비공개이므로 증권신고서 제출 후 반영됩니다.`);
     if (e.fin_latest_filing) html += docBlock("최신 정정 신고서 기준 실적", e.fin_latest_filing, "");
     if (e.fin_3y) {

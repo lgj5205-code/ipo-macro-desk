@@ -118,7 +118,7 @@ def build_from_kind(book: Book, st: Status):
         if r.get("_ids"):
             e["_kind_review_id"] = r["_ids"][0]
         e["review_filed"] = ymd(col(r, "청구일", "신청일", "접수일"))
-        res = col(r, "결과", "심사결과", "승인")
+        res = r.get("심사결과") or col(r, "심사결과")
         e["review_result"] = res
         e["review_result_date"] = ymd(col(r, "결과확정일", "승인일", "심사결과일"))
         e["market"] = e.get("market") or col(r, "시장", "구분")
@@ -132,8 +132,8 @@ def build_from_kind(book: Book, st: Status):
             e["stages"].append("예심승인")
         else:
             e["stages"].append("예심청구")
-        if "스팩" in col(r, "상장유형") or "합병" in col(r, "상장유형") or is_spac(name):
-            e["tags"].append("스팩합병")
+        if "합병" in col(r, "상장유형"):
+            e["tags"].append("스팩합병" if "스팩" in col(r, "상장유형") or "SPAC" in col(r, "상장유형").upper() else "합병")
         add_source(e, "KIND 상장예비심사기업 현황", kurl + "listinvstgcom.do?method=searchListInvstgCorpMain")
 
     for r in offering:
@@ -262,6 +262,18 @@ def kind_details(e: dict):
 
 def enrich(e: dict, dart: Dart | None, corp_info: dict, st: Status):
     kind_details(e)
+    for src, label in ((e.get("kind_review_detail"), "KIND 예비심사 상세 '주요제품'"), (e.get("kind_listing_detail"), "KIND 신규상장 상세 '주요제품'")):
+        f = (src or {}).get("fields", {})
+        if f.get("주요제품") and not e.get("products"):
+            e["products"] = {"text": f["주요제품"], "source": label}
+        if f.get("업종") and not e.get("industry"):
+            e["industry"] = f["업종"]
+    f = (e.get("kind_review_detail") or {}).get("fields", {})
+    if f:
+        snap = {k: f[k] for k in f if re.search(r"매출|이익|순이익|자기자본|자본금", k)}
+        if snap:
+            e["filing_snapshot"] = {"items": snap, "date": f.get("심사청구일", e.get("review_filed", "")),
+                                    "source": "KIND 상장예비심사 상세(청구서 기재 최근 사업연도)", "url": e["kind_review_detail"].get("url")}
     key = normname(e["name"])
     ci = corp_info.get(key)
     if ci:
