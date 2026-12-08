@@ -1,0 +1,82 @@
+name: 데이터 자동 갱신
+
+on:
+  schedule:
+    # 시세·뉴스: 평일 KST 07:00~19:30, 30분 간격 (UTC 22:00~10:30)
+    - cron: "*/30 22-23 * * 0-4"
+    - cron: "*/30 0-10 * * 1-5"
+    # 주말: 3시간 간격 뉴스·시세
+    - cron: "15 */3 * * 0,6"
+    # IPO 파이프라인(KIND·DART·네이버): 매일 KST 07:10 / 12:10 / 18:10
+    - cron: "10 22,3,9 * * *"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "갱신 대상 (all / market / ipo)"
+        default: "all"
+        required: false
+      kind_debug:
+        description: "KIND 수집 디버그 로그 (1=on)"
+        default: "0"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TZ: Asia/Seoul
+      DART_API_KEY: ${{ secrets.DART_API_KEY }}
+      ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      KIND_DEBUG: ${{ github.event.inputs.kind_debug || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: 대상 결정
+        id: t
+        run: |
+          T="${{ github.event.inputs.target }}"
+          if [ -z "$T" ]; then
+            if [ "${{ github.event.schedule }}" = "10 22,3,9 * * *" ]; then T=ipo; else T=market; fi
+          fi
+          echo "target=$T" >> "$GITHUB_OUTPUT"
+          echo "target=$T"
+
+      - name: 시세·뉴스
+        if: steps.t.outputs.target != 'ipo'
+        run: |
+          python scripts/fetch_market.py || echo "::warning::market 실패"
+          python scripts/fetch_news.py || echo "::warning::news 실패"
+
+      - name: IPO 파이프라인
+        if: steps.t.outputs.target == 'ipo' || steps.t.outputs.target == 'all'
+        run: |
+          python scripts/fetch_ipo.py || echo "::warning::ipo 실패"
+          # IPO 회차에는 보유 종목 시세도 같이 갱신
+          python scripts/fetch_market.py || true
+
+      - name: 커밋·푸시
+        run: |
+          git config user.name "data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "data: ${{ steps.t.outputs.target }} 갱신 $(date '+%Y-%m-%d %H:%M KST')"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1

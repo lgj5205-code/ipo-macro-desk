@@ -1,0 +1,359 @@
+"""IPO 허브 데이터 빌드: KIND(신규상장·예심·공모) + OpenDART(신고서·재무·용처) + 네이버(현재가)."""
+from __future__ import annotations
+
+import os
+import re
+from datetime import datetime
+
+from common import Status, clean, get, load, now_kst, save, session, stamp, to_num, write_status
+from dart import Dart, dart_view, normname
+import kind
+
+TODAY = now_kst().strftime("%Y-%m-%d")
+MAX_ENRICH = int(os.environ.get("IPO_MAX_ENRICH", "160"))
+
+
+def col(row: dict, *keys: str) -> str:
+    for k in keys:
+        for rk, v in row.items():
+            if rk.startswith("_"):
+                continue
+            if k in rk and v:
+                return v
+    return ""
+
+
+def ymd(t: str) -> str:
+    m = re.search(r"(\d{4})[-./](\d{1,2})[-./](\d{1,2})", t or "")
+    return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else ""
+
+
+def is_spac(name: str) -> bool:
+    return bool(re.search(r"스팩|기업인수목적", name or ""))
+
+
+class Book:
+    def __init__(self):
+        self.m: dict[str, dict] = {}
+
+    def get(self, name: str) -> dict:
+        name = re.sub(r"\s*\((유가증권|코스닥|코넥스)\)\s*$", "", clean(name))
+        k = normname(name)
+        if k not in self.m:
+            self.m[k] = {"name": name, "stages": [], "kind": {}, "sources": [], "notes": [], "tags": []}
+        return self.m[k]
+
+
+def add_source(e: dict, label: str, url: str, at: str = ""):
+    if not any(x["label"] == label for x in e["sources"]):
+        e["sources"].append({"label": label, "url": url, "at": at or stamp()})
+
+
+def build_from_kind(book: Book, st: Status):
+    listing = kind.fetch_page("listing", st)
+    review = kind.fetch_page("review", st)
+    offering = kind.fetch_page("offering", st)
+    kurl = "https://kind.krx.co.kr/listinvstg/"
+
+    for r in listing:
+        name = col(r, "회사명", "기업명", "종목명")
+        if not name:
+            continue
+        e = book.get(name)
+        e["kind"]["신규상장"] = {k: v for k, v in r.items() if not k.startswith("_")}
+        d = ymd(col(r, "상장일"))
+        e["listing_date"] = d
+        e["market"] = e.get("market") or col(r, "시장", "구분")
+        e["industry"] = e.get("industry") or col(r, "업종")
+        e["underwriter"] = e.get("underwriter") or col(r, "주관사", "상장주선인")
+        p = to_num(col(r, "공모가"))
+        if p:
+            e.setdefault("offer", {})["price"] = p
+        e["stages"].append("상장완료" if d and d <= TODAY else "상장예정")
+        add_source(e, "KIND 신규상장기업 현황", kurl + "listingcompany.do?method=searchListingTypeMain")
+
+    for r in review:
+        name = col(r, "회사명", "기업명", "신청인")
+        if not name:
+            continue
+        e = book.get(name)
+        e["kind"]["상장예비심사"] = {k: v for k, v in r.items() if not k.startswith("_")}
+        e["review_filed"] = ymd(col(r, "청구일", "신청일", "접수일"))
+        res = col(r, "결과", "심사결과", "승인")
+        e["review_result"] = res
+        e["review_result_date"] = ymd(col(r, "결과확정일", "승인일", "심사결과일"))
+        e["market"] = e.get("market") or col(r, "시장", "구분")
+        e["industry"] = e.get("industry") or col(r, "업종")
+        e["underwriter"] = e.get("underwriter") or col(r, "주관사", "상장주선인")
+        if "철회" in res:
+            e["stages"].append("예심철회")
+        elif "미승인" in res or "부적격" in res:
+            e["stages"].append("예심미승인")
+        elif "승인" in res or "적격" in res:
+            e["stages"].append("예심승인")
+        else:
+            e["stages"].append("예심청구")
+        if "합병" in " ".join(v for k, v in r.items() if not k.startswith("_")) or is_spac(name):
+            e["tags"].append("스팩합병")
+        add_source(e, "KIND 상장예비심사기업 현황", kurl + "listinvstgcom.do?method=searchListInvstgCorpMain")
+
+    for r in offering:
+        name = col(r, "회사명", "기업명", "종목명")
+        if not name:
+            continue
+        e = book.get(name)
+        e["kind"]["공모"] = {k: v for k, v in r.items() if not k.startswith("_")}
+        off = e.setdefault("offer", {})
+        p = to_num(col(r, "확정공모가", "공모가"))
+        if p:
+            off["price"] = p
+        band = col(r, "희망공모가", "공모희망가")
+        if band:
+            off["band"] = band
+        sub = col(r, "청약일")
+        if sub:
+            off["subscription"] = sub
+        amt = col(r, "공모금액", "공모규모")
+        if amt:
+            off["amount"] = amt
+        e["underwriter"] = e.get("underwriter") or col(r, "주관사", "인수회사")
+        e["stages"].append("공모진행")
+        add_source(e, "KIND 공모기업 현황", kurl + "pubofrprogcom.do?method=searchPubofrProgComMain")
+
+    return bool(listing or review or offering)
+
+
+def build_from_corplist(book: Book, st: Status) -> dict:
+    """상장법인 목록: 주요제품·종목코드 보강 + KIND 신규상장 페이지 실패 시 상장일 기준 대체."""
+    df = kind.corp_list(st)
+    info = {}
+    if df is None:
+        return info
+    cols = {c: c for c in df.columns}
+    for _, r in df.iterrows():
+        name = clean(r.get(cols.get("회사명", "회사명"), ""))
+        info[normname(name)] = {
+            "code": clean(r.get("종목코드")),
+            "products": clean(r.get("주요제품", "")),
+            "industry": clean(r.get("업종", "")),
+            "listed": ymd(clean(r.get("상장일", ""))),
+            "market": "",
+        }
+    return info
+
+
+def build_from_dart(book: Book, dart: Dart, st: Status):
+    try:
+        rows = dart.filings("C001", days=300)
+        n = 0
+        for r in rows:
+            if r.get("corp_cls") not in ("E", "N", "K", "Y"):
+                continue
+            # 이미 상장된 회사(Y/K)의 유상증자는 제외 — 기업공개 신고서만
+            if r.get("corp_cls") in ("Y", "K") and normname(r["corp_name"]) not in book.m:
+                continue
+            e = book.get(r["corp_name"])
+            fl = e.setdefault("dart_filings", [])
+            if not any(f["rcept_no"] == r["rcept_no"] for f in fl):
+                fl.append({"rcept_no": r["rcept_no"], "date": ymd(r["rcept_dt"][:4] + "-" + r["rcept_dt"][4:6] + "-" + r["rcept_dt"][6:]),
+                           "title": clean(r["report_nm"])})
+            if not e["stages"]:
+                e["stages"].append("공모진행")
+            e["corp_code"] = r["corp_code"]
+            n += 1
+        st.ok("OpenDART 증권신고서(지분증권)", f"{n}건 (최근 300일)", "https://dart.fss.or.kr/")
+    except Exception as e:  # noqa: BLE001
+        st.fail("OpenDART 증권신고서(지분증권)", e)
+
+    try:
+        rows = dart.filings("C004", days=365)
+        n = 0
+        for r in rows:
+            if not is_spac(r["corp_name"]):
+                continue
+            e = book.get(r["corp_name"])
+            e["tags"].append("스팩합병")
+            if "스팩합병" not in e["stages"]:
+                e["stages"].append("스팩합병")
+            fl = e.setdefault("dart_filings", [])
+            if not any(f["rcept_no"] == r["rcept_no"] for f in fl):
+                fl.append({"rcept_no": r["rcept_no"], "date": r["rcept_dt"][:4] + "-" + r["rcept_dt"][4:6] + "-" + r["rcept_dt"][6:],
+                           "title": clean(r["report_nm"])})
+            e["corp_code"] = r["corp_code"]
+            n += 1
+        st.ok("OpenDART 증권신고서(합병) — 스팩", f"{n}건 (최근 1년)", "https://dart.fss.or.kr/")
+    except Exception as e:  # noqa: BLE001
+        st.fail("OpenDART 증권신고서(합병)", e)
+
+
+ESTK_KEYS = {
+    "증권의종류": {"stksen": "증권종류", "stkcnt": "수량", "fv": "액면가", "slprc": "모집가액", "slta": "모집총액", "slmthn": "모집방법"},
+    "인수인정보": {"actsen": "구분", "actnmn": "인수인", "udtcnt": "인수수량", "udtamt": "인수금액", "udtprc": "인수대가", "udtmth": "인수방법"},
+    "일반사항": {"sbd": "청약기일", "pymd": "납입기일", "sband": "청약공고일", "asand": "배정공고일", "asstd": "배정기준일"},
+}
+
+
+def enrich(e: dict, dart: Dart | None, corp_info: dict, st: Status):
+    key = normname(e["name"])
+    ci = corp_info.get(key)
+    if ci:
+        e["stock_code"] = ci["code"]
+        e["industry"] = e.get("industry") or ci["industry"]
+        if ci["products"]:
+            e["products"] = {"text": ci["products"], "source": "KIND 상장법인 목록 '주요제품'"}
+        if ci["listed"] and not e.get("listing_date"):
+            e["listing_date"] = ci["listed"]
+
+    if not dart:
+        e["notes"].append("DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요")
+        return
+
+    try:
+        if not e.get("corp_code"):
+            hit = dart.lookup(e["name"])
+            if hit:
+                e["corp_code"] = hit["corp_code"]
+                e["stock_code"] = e.get("stock_code") or hit["stock_code"]
+        cc = e.get("corp_code")
+        if not cc:
+            e["notes"].append("DART 고유번호 미확인(회사명 불일치 가능)")
+            return
+        if not e.get("dart_filings"):
+            fl = dart.corp_filings(cc, "C001") + (dart.corp_filings(cc, "C004") if "스팩합병" in e["tags"] else [])
+            e["dart_filings"] = [{"rcept_no": f["rcept_no"], "title": clean(f["report_nm"]),
+                                  "date": f["rcept_dt"][:4] + "-" + f["rcept_dt"][4:6] + "-" + f["rcept_dt"][6:]} for f in fl]
+        fl = sorted(e.get("dart_filings", []), key=lambda f: f["rcept_no"])
+        e["dart_filings"] = fl
+        if not fl:
+            e["notes"].append("증권신고서 미제출(예비심사 단계) — 예비심사신청서는 비공개라 재무·고객·용처는 공시 후 반영")
+        else:
+            first, last = fl[0], fl[-1]
+            # 최초 신고서 = '신청서 제출 당시' 실적, 최신 정정본 = 최근 실적·용처
+            sec_first = dart.doc_sections(first["rcept_no"])
+            sec_last = dart.doc_sections(last["rcept_no"]) if last["rcept_no"] != first["rcept_no"] else sec_first
+            if sec_first.get("financial"):
+                e["fin_filing"] = {**sec_first["financial"], "rcept_no": first["rcept_no"], "date": first["date"],
+                                   "source": "증권신고서(최초) 원문 발췌 · 요약재무정보", "url": dart_view(first["rcept_no"])}
+            if sec_last.get("financial") and last["rcept_no"] != first["rcept_no"]:
+                e["fin_latest_filing"] = {**sec_last["financial"], "rcept_no": last["rcept_no"], "date": last["date"],
+                                          "source": "증권신고서(최신 정정) 원문 발췌 · 요약재무정보", "url": dart_view(last["rcept_no"])}
+            prod = sec_last.get("products") or sec_first.get("products")
+            if prod:
+                e["products_doc"] = {**prod, "source": "증권신고서 원문 발췌", "url": dart_view(last["rcept_no"])}
+            cust = sec_last.get("customers") or sec_first.get("customers")
+            if cust:
+                e["customers"] = {"items": cust, "source": "증권신고서 원문 문장 발췌", "url": dart_view(last["rcept_no"])}
+            sales = sec_last.get("sales")
+            if sales:
+                e["sales_doc"] = {**sales, "source": "증권신고서 원문 발췌", "url": dart_view(last["rcept_no"])}
+            if sec_last.get("proceeds"):
+                e["proceeds_doc"] = {**sec_last["proceeds"], "source": "증권신고서 원문 발췌", "url": dart_view(last["rcept_no"])}
+            add_source(e, "DART 증권신고서", dart_view(last["rcept_no"]), last["date"])
+
+            es = dart.estk(cc)
+            if es:
+                use = es.get("자금의사용목적") or []
+                if use:
+                    e["proceeds"] = {"items": [{"구분": clean(u.get("se")), "금액": to_num(u.get("amt"))} for u in use],
+                                     "source": "OpenDART 증권신고서 주요정보(자금의 사용목적)", "url": dart_view(es.get("rcept_no"))}
+                for g, mp in ESTK_KEYS.items():
+                    if es.get(g):
+                        e.setdefault("estk", {})[g] = [{mp.get(k, k): clean(v) for k, v in r.items() if k in mp} for r in es[g]]
+                sec = (es.get("증권의종류") or [{}])[0]
+                price = to_num(sec.get("slprc"))
+                if price and not e.get("offer", {}).get("price"):
+                    e.setdefault("offer", {})["price_dart"] = price
+        if e.get("stock_code"):
+            f = dart.fin_periodic(cc)
+            if f:
+                f["url"] = dart_view(f.get("rcept_no"))
+                e["fin_3y"] = f
+    except Exception as ex:  # noqa: BLE001
+        e["notes"].append(f"DART 보강 실패: {clean(ex)[:120]}")
+
+
+def naver_price(e: dict, s, st: Status):
+    code = e.get("stock_code")
+    if not code or not re.fullmatch(r"\d{6}|[0-9A-Z]{6}", code):
+        return
+    url = f"https://m.stock.naver.com/api/stock/{code}/basic"
+    try:
+        j = get(s, url, tries=2).json()
+        close = to_num(j.get("closePrice"))
+        offer = e.get("offer", {}).get("price") or e.get("offer", {}).get("price_dart")
+        e["price"] = {
+            "close": close, "pct_day": to_num(j.get("fluctuationsRatio")),
+            "asof": clean(j.get("localTradedAt"))[:16].replace("T", " "),
+            "status": clean(j.get("marketStatus")),
+            "vs_offer": round((close / offer - 1) * 100, 2) if close and offer else None,
+            "offer_basis": "KIND 공모가" if e.get("offer", {}).get("price") else ("DART 신고서 모집가액" if offer else ""),
+            "source": "네이버 증권", "url": f"https://m.stock.naver.com/domestic/stock/{code}/total",
+        }
+    except Exception as ex:  # noqa: BLE001
+        e["notes"].append(f"네이버 시세 조회 실패: {clean(ex)[:80]}")
+
+
+STAGE_ORDER = ["상장완료", "상장예정", "공모진행", "스팩합병", "예심승인", "예심청구", "예심미승인", "예심철회"]
+
+
+def finalize(e: dict) -> dict:
+    stages = list(dict.fromkeys(e["stages"])) or ["기타"]
+    e["stages"] = stages
+    e["stage"] = next((s for s in STAGE_ORDER if s in stages), stages[0])
+    e["tags"] = list(dict.fromkeys(e["tags"] + (["스팩"] if is_spac(e["name"]) else [])))
+    e["key_date"] = e.get("listing_date") or (e.get("dart_filings") or [{}])[-1].get("date") or e.get("review_filed") or ""
+    return e
+
+
+def main():
+    st = Status("ipo")
+    book = Book()
+    kind_ok = build_from_kind(book, st)
+    corp_info = build_from_corplist(book, st)
+
+    # KIND 신규상장 화면이 막힌 경우: 상장법인 목록의 상장일로 최근 1년 신규상장 대체
+    if not any("상장완료" in e["stages"] for e in book.m.values()) and corp_info:
+        cutoff = (now_kst().replace(year=now_kst().year - 1)).strftime("%Y-%m-%d")
+        for k, ci in corp_info.items():
+            if ci["listed"] and ci["listed"] >= cutoff:
+                e = book.get(k)
+                e["name"] = next((n for n in [e["name"]] if n != k), k)
+                e["stages"].append("상장완료")
+                e["listing_date"] = ci["listed"]
+                e["notes"].append("KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)")
+                add_source(e, "KIND 상장법인 목록", "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage")
+
+    key = os.environ.get("DART_API_KEY", "").strip()
+    dart = Dart(key, st) if key else None
+    if dart:
+        build_from_dart(book, dart, st)
+    else:
+        st.fail("OpenDART", "DART_API_KEY 미설정 — 저장소 Secrets 에 추가 필요")
+
+    ents = list(book.m.values())
+    ents.sort(key=lambda e: max([e.get("listing_date") or "", e.get("review_filed") or ""] +
+                                [f["date"] for f in e.get("dart_filings", [])]), reverse=True)
+    ns = session(referer="https://m.stock.naver.com/")
+    for i, e in enumerate(ents):
+        if i < MAX_ENRICH:
+            enrich(e, dart, corp_info, st)
+        else:
+            e["notes"].append("이번 회차 보강 대상 초과 — 다음 갱신 때 반영")
+        if any(s in e["stages"] for s in ("상장완료", "상장예정")):
+            naver_price(e, ns, st)
+    if dart:
+        dart.flush()
+    ents = [finalize(e) for e in ents]
+    priced = sum(1 for e in ents if e.get("price"))
+    st.ok("네이버 증권 시세", f"{priced}개 종목")
+
+    counts = {}
+    for e in ents:
+        counts[e["stage"]] = counts.get(e["stage"], 0) + 1
+    save("ipo.json", {"updated": stamp(), "kind_ok": kind_ok, "dart": bool(dart), "counts": counts, "items": ents})
+    write_status("ipo", st.dump())
+    print(f"ipo: {len(ents)} companies {counts}")
+
+
+if __name__ == "__main__":
+    main()

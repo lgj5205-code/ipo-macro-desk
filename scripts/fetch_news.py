@@ -1,0 +1,199 @@
+"""뉴스: 브리핑(경제·증시·부동산·자본시장) + 규제/가이드라인(기술평가·IPO·상장).
+
+소스
+- Google 뉴스 RSS (한국어, 키워드 검색)
+- 금융위원회 보도자료 RSS, 금융감독원 보도자료 목록 (키워드 필터)
+- (선택) ANTHROPIC_API_KEY 가 있으면 섹션별 3줄 요약 생성 — 화면에 'AI 요약' 으로 표기
+"""
+from __future__ import annotations
+
+import email.utils
+import hashlib
+import os
+import re
+from datetime import timedelta
+from urllib.parse import quote
+
+from bs4 import BeautifulSoup
+
+from common import KST, Status, clean, get, load, now_kst, save, session, stamp
+
+BRIEF_TOPICS = {
+    "macro": ("경제·매크로", ["한국은행 기준금리", "소비자물가 OR 수출입동향 OR 경상수지", "미 연준 OR FOMC 금리", "환율 원달러"]),
+    "market": ("증시", ["코스피 마감", "코스닥 마감", "외국인 순매수 코스피", "뉴욕증시 마감"]),
+    "realestate": ("부동산", ["아파트 매매가격 한국부동산원", "부동산 대책 국토교통부", "주택담보대출 금리 가계대출", "PF 부동산 리스크"]),
+    "capital": ("IB·자본시장", ["IPO 수요예측", "공모주 청약 경쟁률", "회사채 수요예측", "유상증자 OR 블록딜 OR 메자닌"]),
+}
+
+REG_TOPICS = {
+    "tech": ("기술평가·기술특례", ["기술특례상장 가이드라인", "기술평가 전문평가기관 거래소", "기술특례상장 제도 개선", "성장성 추천 특례상장"]),
+    "ipo": ("IPO 제도·공모", ["IPO 제도 개선 금융위", "수요예측 의무보유확약 금감원", "증권신고서 정정 요구 금감원", "공모가 산정 주관사 책임"]),
+    "listing": ("상장심사·상장규정", ["상장예비심사 거래소 규정 개정", "코스닥 상장심사 기준", "상장폐지 요건 개선", "상장규정 시행세칙 개정"]),
+    "supervision": ("감독·제재", ["금감원 증권신고서 심사", "IPO 주관사 제재", "회계감리 상장 예정 기업", "파두 사태 OR 뻥튀기 상장"]),
+}
+
+REG_KEYWORDS = re.compile(
+    r"기술특례|기술평가|상장|IPO|공모|증권신고서|수요예측|주관사|코스닥|코넥스|스팩|SPAC|의무보유|예비심사|상장폐지|투자설명서"
+)
+
+MAX_AGE_DAYS = {"brief": 3, "reg": 45}
+
+
+def gnews(s, q: str, days: int) -> list[dict]:
+    url = f"https://news.google.com/rss/search?q={quote(q + f' when:{days}d')}&hl=ko&gl=KR&ceid=KR:ko"
+    r = get(s, url)
+    soup = BeautifulSoup(r.content, "xml")
+    out = []
+    for it in soup.find_all("item")[:15]:
+        title = clean(it.title.text if it.title else "")
+        src = clean(it.source.text if it.source else "")
+        if src and title.endswith(f" - {src}"):
+            title = title[: -len(src) - 3]
+        pub = it.pubDate.text if it.pubDate else ""
+        try:
+            dt = email.utils.parsedate_to_datetime(pub).astimezone(KST)
+        except Exception:  # noqa: BLE001
+            dt = None
+        out.append({
+            "title": title, "press": src or "Google 뉴스", "link": clean(it.link.text if it.link else ""),
+            "at": dt.strftime("%Y-%m-%d %H:%M") if dt else "", "ts": dt.timestamp() if dt else 0,
+            "via": "Google 뉴스 RSS",
+        })
+    return out
+
+
+def norm(t: str) -> str:
+    return re.sub(r"[^가-힣A-Za-z0-9]", "", t)[:28]
+
+
+def collect(s, topics: dict, days: int, st: Status, per: int) -> dict:
+    res = {}
+    for key, (label, queries) in topics.items():
+        seen, items = set(), []
+        for q in queries:
+            try:
+                for n in gnews(s, q, days):
+                    k = norm(n["title"])
+                    if k in seen:
+                        continue
+                    seen.add(k)
+                    n["query"] = q
+                    items.append(n)
+            except Exception as e:  # noqa: BLE001
+                st.fail(f"Google 뉴스 '{q}'", e)
+        items.sort(key=lambda x: x["ts"], reverse=True)
+        res[key] = {"label": label, "items": items[:per]}
+        st.ok(f"Google 뉴스 · {label}", f"{len(items[:per])}건")
+    return res
+
+
+def fsc_press(s, st: Status) -> list[dict]:
+    url = "https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+    try:
+        r = get(s, url)
+        soup = BeautifulSoup(r.content, "xml")
+        out = []
+        for it in soup.find_all("item")[:60]:
+            title = clean(it.title.text if it.title else "")
+            if not REG_KEYWORDS.search(title):
+                continue
+            pub = it.pubDate.text if it.pubDate else ""
+            try:
+                at = email.utils.parsedate_to_datetime(pub).astimezone(KST).strftime("%Y-%m-%d")
+            except Exception:  # noqa: BLE001
+                at = clean(pub)[:10]
+            desc = BeautifulSoup(it.description.text if it.description else "", "lxml").get_text(" ")
+            out.append({"title": title, "press": "금융위원회", "link": clean(it.link.text if it.link else ""),
+                        "at": at, "snippet": clean(desc)[:220], "via": "금융위원회 보도자료 RSS"})
+        st.ok("금융위원회 보도자료 RSS", f"관련 {len(out)}건")
+        return out
+    except Exception as e:  # noqa: BLE001
+        st.fail("금융위원회 보도자료 RSS", e, url)
+        return []
+
+
+def fss_press(s, st: Status) -> list[dict]:
+    base = "https://www.fss.or.kr"
+    url = f"{base}/fss/bbs/B0000188/list.do?menuNo=200218"
+    try:
+        r = get(s, url)
+        soup = BeautifulSoup(r.text, "lxml")
+        out = []
+        for tr in soup.select("table tbody tr"):
+            a = tr.find("a")
+            if not a:
+                continue
+            title = clean(a.get_text())
+            if not REG_KEYWORDS.search(title):
+                continue
+            tds = [clean(td.get_text()) for td in tr.find_all("td")]
+            date = next((t for t in tds if re.match(r"\d{4}[-.]\d{2}[-.]\d{2}", t)), "")
+            href = a.get("href", "")
+            link = href if href.startswith("http") else base + href if href.startswith("/") else url
+            out.append({"title": title, "press": "금융감독원", "link": link, "at": date.replace(".", "-"),
+                        "via": "금융감독원 보도자료"})
+        st.ok("금융감독원 보도자료", f"관련 {len(out)}건 (1페이지)")
+        return out
+    except Exception as e:  # noqa: BLE001
+        st.fail("금융감독원 보도자료", e, url)
+        return []
+
+
+def ai_digest(sections: dict, purpose: str, st: Status) -> dict:
+    key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
+    if not key:
+        return {}
+    import requests
+
+    out = {}
+    model = os.environ.get("SUMMARY_MODEL", "claude-haiku-5-5")
+    for k, sec in sections.items():
+        heads = "\n".join(f"- [{n['press']}] {n['title']}" for n in sec["items"][:20])
+        if not heads:
+            continue
+        prompt = (
+            f"다음은 '{sec['label']}' 관련 최근 한국어 뉴스 헤드라인이다({purpose}). "
+            "IB·증권사 실무자를 위해 핵심 흐름을 3개 이내 불릿으로 요약하라. "
+            "헤드라인에 없는 수치나 사실을 추가하지 말고, 투자 권유·전망 표현은 쓰지 마라. "
+            "각 불릿은 60자 이내, 불릿 기호 없이 줄바꿈으로만 구분.\n\n" + heads
+        )
+        try:
+            r = requests.post(
+                "https://api.anthropic.com/v1/messages",
+                headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+                json={"model": model, "max_tokens": 400, "messages": [{"role": "user", "content": prompt}]},
+                timeout=60,
+            )
+            r.raise_for_status()
+            text = "".join(b.get("text", "") for b in r.json().get("content", []))
+            out[k] = [clean(x.lstrip("-•· ")) for x in text.splitlines() if clean(x)][:3]
+        except Exception as e:  # noqa: BLE001
+            st.fail(f"AI 요약 · {sec['label']}", e)
+    if out:
+        st.ok("AI 요약 (Anthropic API)", f"{len(out)}개 섹션, 헤드라인 기반")
+    return out
+
+
+def main():
+    st = Status("news")
+    s = session()
+    brief = collect(s, BRIEF_TOPICS, MAX_AGE_DAYS["brief"], st, per=12)
+    reg = collect(s, REG_TOPICS, MAX_AGE_DAYS["reg"], st, per=14)
+    official = fsc_press(s, st) + fss_press(s, st)
+    save("news.json", {
+        "updated": stamp(),
+        "brief": brief,
+        "brief_digest": ai_digest(brief, "시장 브리핑", st),
+    })
+    save("regulation.json", {
+        "updated": stamp(),
+        "sections": reg,
+        "official": official,
+        "digest": ai_digest(reg, "IPO·상장·기술평가 규제 동향", st),
+    })
+    write_status("news", st.dump())
+    print("news done")
+
+
+if __name__ == "__main__":
+    main()
