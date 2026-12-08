@@ -36,7 +36,7 @@ REG_KEYWORDS = re.compile(
     r"기술특례|기술평가|상장|IPO|공모|증권신고서|수요예측|주관사|코스닥|코넥스|스팩|SPAC|의무보유|예비심사|상장폐지|투자설명서"
 )
 # 당국 보도자료는 범위를 넓혀 자본시장 전반 포함
-OFFICIAL_KEYWORDS = re.compile(REG_KEYWORDS.pattern + r"|자본시장|증권|공시|회계|감리|밸류업|거래소|발행시장|기업금융|IB|모험자본|벤처")
+OFFICIAL_KEYWORDS = re.compile(REG_KEYWORDS.pattern + r"|자본시장|증권|공시|회계(?!연도)|감리|밸류업|거래소|발행시장|기업금융|IB|모험자본|벤처")
 
 MAX_AGE_DAYS = {"brief": 3, "reg": 45}
 
