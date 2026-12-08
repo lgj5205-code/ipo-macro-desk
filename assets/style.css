@@ -64,7 +64,7 @@ table.grid{width:100%;border-collapse:collapse;font-size:13px}
 .grid .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .co{font-weight:600}
 .co{white-space:normal!important;min-width:180px}
-.co small{display:block;font-weight:400;color:var(--ink3);font-size:11.5px;max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.co small{display:block;font-weight:400;color:var(--ink3);font-size:11.5px;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap;border:1px solid transparent}
 .p-상장완료{background:#E3F0EA;color:#145A48}
 .p-상장예정{background:#E7F0FA;color:#1F4F86}
@@ -150,3 +150,5 @@ details.raw summary{cursor:pointer;font-size:12.5px;color:var(--ink2)}
   main{padding:18px 14px}
   .reg-layout{grid-template-columns:1fr}
 }
+main{min-width:0}
+#ipo-table td:nth-child(4){white-space:normal;min-width:140px;max-width:220px;font-size:12.5px}
