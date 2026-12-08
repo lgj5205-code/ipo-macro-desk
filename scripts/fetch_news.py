@@ -35,6 +35,8 @@ REG_TOPICS = {
 REG_KEYWORDS = re.compile(
     r"기술특례|기술평가|상장|IPO|공모|증권신고서|수요예측|주관사|코스닥|코넥스|스팩|SPAC|의무보유|예비심사|상장폐지|투자설명서"
 )
+# 당국 보도자료는 범위를 넓혀 자본시장 전반 포함
+OFFICIAL_KEYWORDS = re.compile(REG_KEYWORDS.pattern + r"|자본시장|증권|공시|회계|감리|밸류업|거래소|발행시장|기업금융|IB|모험자본|벤처")
 
 MAX_AGE_DAYS = {"brief": 3, "reg": 45}
 
@@ -66,7 +68,7 @@ def norm(t: str) -> str:
     return re.sub(r"[^가-힣A-Za-z0-9]", "", t)[:28]
 
 
-def collect(s, topics: dict, days: int, st: Status, per: int) -> dict:
+def collect(s, topics: dict, days: int, st: Status, per: int, must: re.Pattern | None = None) -> dict:
     res = {}
     for key, (label, queries) in topics.items():
         seen, items = set(), []
@@ -74,6 +76,8 @@ def collect(s, topics: dict, days: int, st: Status, per: int) -> dict:
             try:
                 for n in gnews(s, q, days):
                     k = norm(n["title"])
+                    if must is not None and not must.search(n["title"]):
+                        continue
                     if k in seen:
                         continue
                     seen.add(k)
@@ -90,52 +94,65 @@ def collect(s, topics: dict, days: int, st: Status, per: int) -> dict:
 def fsc_press(s, st: Status) -> list[dict]:
     base = "https://www.fsc.go.kr"
     url = f"{base}/no010101"
+    out, seen, scanned = [], set(), 0
     try:
-        r = get(s, url)
-        soup = BeautifulSoup(r.text, "lxml")
-        out, seen = [], set()
-        for a in soup.select("a[href*='/no010101/']"):
-            title = clean(a.get_text(" "))
-            href = a.get("href", "")
-            if len(title) < 8 or href in seen or not REG_KEYWORDS.search(title):
-                continue
-            seen.add(href)
-            box = a.find_parent(["li", "tr", "div"])
-            m = re.search(r"\d{4}-\d{2}-\d{2}", box.get_text(" ") if box else "")
-            out.append({"title": title, "press": "금융위원회", "link": href if href.startswith("http") else base + href,
-                        "at": m.group(0) if m else "", "via": "금융위원회 보도자료"})
-        st.ok("금융위원회 보도자료", f"관련 {len(out)}건 (1페이지)", url)
-        return out
+        for page in range(1, 6):
+            r = get(s, f"{url}?curPage={page}")
+            soup = BeautifulSoup(r.text, "lxml")
+            for a in soup.select("a[href*='/no010101/']"):
+                href = a.get("href", "").split("?")[0]
+                title = clean(a.get_text(" "))
+                if len(title) < 8 or href in seen:
+                    continue
+                seen.add(href)
+                scanned += 1
+                if not OFFICIAL_KEYWORDS.search(title):
+                    continue
+                box = a.find_parent(["li", "tr"]) or a.parent
+                txt = box.get_text(" ") if box else ""
+                m = re.search(r"(\d{4})[-.](\d{2})[-.](\d{2})", txt)
+                att = box.find("a", href=re.compile("getFile")) if box else None
+                at = f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
+                if not at and att:
+                    m2 = re.match(r"\(?(\d{2})(\d{2})(\d{2})", clean(att.get_text()))
+                    at = f"20{m2.group(1)}-{m2.group(2)}-{m2.group(3)}" if m2 else ""
+                out.append({"title": title.replace("> >", "›"), "press": "금융위원회", "link": base + href,
+                            "at": at, "via": "금융위원회 보도자료"})
+        st.ok("금융위원회 보도자료", f"{scanned}건 중 자본시장 관련 {len(out)}건 (최근 5페이지)", url)
     except Exception as e:  # noqa: BLE001
         st.fail("금융위원회 보도자료", e, url)
-        return []
+    return out
 
 
 def fss_press(s, st: Status) -> list[dict]:
     base = "https://www.fss.or.kr"
     url = f"{base}/fss/bbs/B0000188/list.do?menuNo=200218"
+    out, seen, scanned = [], set(), 0
     try:
-        r = get(s, url)
-        soup = BeautifulSoup(r.text, "lxml")
-        out = []
-        for tr in soup.select("table tbody tr"):
-            a = tr.find("a")
-            if not a:
-                continue
-            title = clean(a.get_text())
-            if not REG_KEYWORDS.search(title):
-                continue
-            tds = [clean(td.get_text()) for td in tr.find_all("td")]
-            date = next((t for t in tds if re.match(r"\d{4}[-.]\d{2}[-.]\d{2}", t)), "")
-            href = a.get("href", "")
-            link = href if href.startswith("http") else base + href if href.startswith("/") else url
-            out.append({"title": title, "press": "금융감독원", "link": link, "at": date.replace(".", "-"),
-                        "via": "금융감독원 보도자료"})
-        st.ok("금융감독원 보도자료", f"관련 {len(out)}건 (1페이지)")
-        return out
+        for page in range(1, 4):
+            r = get(s, f"{url}&pageIndex={page}")
+            soup = BeautifulSoup(r.text, "lxml")
+            for a in soup.select("a[href*='B0000188/view.do']"):
+                href = a.get("href", "")
+                title = clean(a.get_text(" "))
+                if len(title) < 6 or href in seen:
+                    continue
+                seen.add(href)
+                scanned += 1
+                if not OFFICIAL_KEYWORDS.search(title):
+                    continue
+                tr = a.find_parent("tr")
+                tds = [clean(td.get_text()) for td in tr.find_all("td")] if tr else []
+                date = next((t for t in tds if re.match(r"\d{4}[-.]\d{2}[-.]\d{2}", t)), "")
+                link = href if href.startswith("http") else base + (href if href.startswith("/") else "/fss/bbs/B0000188/" + href)
+                out.append({"title": title, "press": "금융감독원", "link": link, "at": date.replace(".", "-"),
+                            "via": "금융감독원 보도자료"})
+        if scanned == 0:
+            raise RuntimeError("목록 링크를 찾지 못함(화면 구조 변경 가능)")
+        st.ok("금융감독원 보도자료", f"{scanned}건 중 자본시장 관련 {len(out)}건 (최근 3페이지)", url)
     except Exception as e:  # noqa: BLE001
         st.fail("금융감독원 보도자료", e, url)
-        return []
+    return out
 
 
 def ai_digest(sections: dict, purpose: str, st: Status) -> dict:
@@ -177,8 +194,9 @@ def main():
     st = Status("news")
     s = session()
     brief = collect(s, BRIEF_TOPICS, MAX_AGE_DAYS["brief"], st, per=12)
-    reg = collect(s, REG_TOPICS, MAX_AGE_DAYS["reg"], st, per=14)
-    official = fsc_press(s, st) + fss_press(s, st)
+    reg = collect(s, REG_TOPICS, MAX_AGE_DAYS["reg"], st, per=14,
+                  must=re.compile(REG_KEYWORDS.pattern + r"|금감원|금융위|거래소|감리|제재|주관"))
+    official = sorted(fsc_press(s, st) + fss_press(s, st), key=lambda x: x.get("at", ""), reverse=True)
     save("news.json", {
         "updated": stamp(),
         "brief": brief,
