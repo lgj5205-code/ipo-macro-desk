@@ -1,15 +1,33 @@
 {
- "updated": "2026-12-08 09:21 KST",
+ "updated": "2026-12-08 09:29 KST",
  "brief": {
   "macro": {
    "label": "경제·매크로",
    "items": [
     {
+     "title": "금리가 움직이면 집값도 움직인다? 금리와 부동산 시장의 상관관계",
+     "press": "한국공공정책신문",
+     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1NZVBYZHBHcFpEeEpLUC12RVVYMG9Ga08zRkZnLVd4aVhVeERSUG8wYS0ydXB3TTJfbWI0c3VLSngtRTg?oc=5",
+     "at": "2026-12-08 09:18",
+     "ts": 1796689122.0,
+     "via": "Google 뉴스 RSS",
+     "query": "한국은행 기준금리"
+    },
+    {
+     "title": "원·달러 환율, 2원 내린 1312.4원",
+     "press": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHVRSUtKc3dsQVJrVkFYR1piSHVuTGwtRjhjM2IyOG9zeXUxSm9OSTA0TXg5VDh4V0NTeElhem85VklxS2dpTElOWkdLV3lmYUdyRUxyR0NkMHpFdFNwUFZSOHhTcUIxcUtFQS00N000WmxaTnN5RFJlQjg1MjlLYzdwMUNBUdIBmgFBVV95cUxPaTZJcElwTkpmOVBzR0pIZnF3dEM3VXAwR1J0d0U4YzlnQW44RmRNN2kzV2VaU2FBaWxxcC1zRkZKNVktbGROWWhTZWo4TkEtSlpOM2IySEs0Vlg3dUE5RHNLRVA4SnNyZ01OZllSSnBKWXdKQzc1T3VBazF0d2VudGktTlZ1N0d4c2ZDQTBBOFZUUm1VbVE5NFFn?oc=5",
+     "at": "2026-12-08 09:17",
+     "ts": 1796689020.0,
+     "via": "Google 뉴스 RSS",
+     "query": "환율 원달러"
+    },
+    {
      "title": "iM證 “반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입”",
      "press": "Chosunbiz",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE5iVDByRXRBWUtfUGVVamJVd3ZnbkVsT0hvaElLUGRBSTFZVjFKYW52ZnhLRmJab1c4M25MY1k3OXA1ejVyWTlzMnpjU1VIUkhKUWtVY041MUdSY25tQjFFQTRpYmdPaGR6dzMxbDQwWE5aLXQwb0czSnRIel9yak9VN3FCTXlZ0gGcAUFVX3lxTFBWSGlpT2VfVDlyQmRWV0ZnOFZPVWMyQTlxZUJYaHU3N2oxYzQtQVRLdmsta2hFcm5lbXlIVkF6cURzazRyeHJObGJsY3BrUUFlRVZmOXlnMDktN3lCWldGNGlma2o2cHRoYjQ4VFdHZnFqR0FXOExDSGxUOEEzdnBhQkRpOTlBUUhPbmJ1Rk5RTzlVdVV5dUU0QnZHNw?oc=5",
-     "at": "2026-12-08 09:02",
-     "ts": 1796688172.0,
+     "at": "2026-12-08 09:04",
+     "ts": 1796688251.0,
      "via": "Google 뉴스 RSS",
      "query": "환율 원달러"
     },
@@ -68,6 +86,15 @@
      "query": "환율 원달러"
     },
     {
+     "title": "10월 경상수지 503억달러 흑자…수출 2배 늘며 상품수지 견인",
+     "press": "뉴스로드",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZSjZmYks0M05VelM3dkVsVC1SMjV0STJHS242SUpIcDNwS3VnemZya3BaeS11cVNTOHVsZ1pBUXRDVnJaRHN2czZVVjJzUHBGV3k5eDlEUEptZksza3pSOW9UZ2ZwTW1scVZZSdIBb0FVX3lxTE10TVdXWWRlS2xaWmxsQnA3VGhnMGYwdjJQanhERGdDcEpJMnhLQi1jSE1VeDg5bjhtQUN4SHhvQ1NzcXkyZGh5bHZRV0FIUXlsdkdkSlZPX24zaGZZNDVDYlE0UUhZMkR1RFN1WllNaw?oc=5",
+     "at": "2026-12-08 08:36",
+     "ts": 1796686571.0,
+     "via": "Google 뉴스 RSS",
+     "query": "소비자물가 OR 수출입동향 OR 경상수지"
+    },
+    {
      "title": "원·달러 환율, 1313.6원…달러, 美 국채금리 하락에 약세",
      "press": "조세일보",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tdUdHOEZyZmV4RmtuQm1DTUFmbExGWTV5N2JyOFRva3JZTzdkTEphWDRYWHZTbzhYM3BJZDlxUEZtSWFHbWxZRlNpeUlGeFNOSm5lN2hGR256R1d3aVJn?oc=5",
@@ -77,38 +104,11 @@
      "query": "환율 원달러"
     },
     {
-     "title": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중",
-     "press": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKQlM1ZjQzT1VpY0JOdFI3bnhIRlp1bU5nbG84dUlYWjRhUDZ4ZDdhMlBvSjdCQkp3RlJXMlViSmxJa1duTlhpd1pydTAtQmVKc3g0dUVUM3JVZw?oc=5",
-     "at": "2026-12-08 08:25",
-     "ts": 1796685949.0,
-     "via": "Google 뉴스 RSS",
-     "query": "미 연준 OR FOMC 금리"
-    },
-    {
-     "title": "경상수지 2개월째 500억달러 흑자 돌파…상품수지도 ‘역대 2위’",
-     "press": "조세일보",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RZ3dMQVR6bTdxUHJ3dkZQc25OUnlHN2ZhT05fSzFRQ2xHXzc4LV81TEdvQ0tpVzJYUU1ZMUVaYlA1ZUppZkZlY3pqdC1UNUxqTWNjMDBYM1pQMG1qRkp5OVJKX2tIdXIxSzVjbVJMSEpzN0xo?oc=5",
-     "at": "2026-12-08 08:25",
-     "ts": 1796685928.0,
-     "via": "Google 뉴스 RSS",
-     "query": "소비자물가 OR 수출입동향 OR 경상수지"
-    },
-    {
-     "title": "반도체 호황에 10월 경상수지 503억달러 흑자…역대 2위",
-     "press": "강원도민일보",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14X3hBbXYwQW9nZHlKRGZOU3RRVTVQM3U3VkozbFloNUVYdFYtTGp2OVN5X0VEa2FZUVFvemVhMzRqeWN6RVR5RXVndHdScXZESjNVV2pVUnZqMkhrZHJ3YkVWTENab2M?oc=5",
-     "at": "2026-12-08 08:18",
-     "ts": 1796685495.0,
-     "via": "Google 뉴스 RSS",
-     "query": "소비자물가 OR 수출입동향 OR 경상수지"
-    },
-    {
-     "title": "반도체 호황에 10월 경상수지 503억 달러 흑자…역대 두 번째 규모",
-     "press": "중앙일보",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DRWRrVlFFbUx3ZDVaaHpZeGdQUEQxelJkNkhlb1NIcWlzRU1VYlRwVTB3NFNJeDVlVlVlMWpFRlNLdUdvaFozTlVNZjMtREhaZzU5YTdB?oc=5",
-     "at": "2026-12-08 08:10",
-     "ts": 1796685011.0,
+     "title": "경상수지 흑자 503.6억달러 ‘역대 2위’…반도체 수출 호조 영향",
+     "press": "한겨레",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Da1pDMjFJY0tsbWhZcjg5YmxsZ2NrNDFJQWhISVhMbkpPZHdib09uVnVDa0FpUTlYN2FFNGVtd1JmZkJWbVlNQmhzVThlY0gteUlfWE1sUWx6dTdpM3pXTzhaQ2hfR25EVlQ4cWxVS296Zw?oc=5",
+     "at": "2026-12-08 08:26",
+     "ts": 1796685960.0,
      "via": "Google 뉴스 RSS",
      "query": "소비자물가 OR 수출입동향 OR 경상수지"
     }
@@ -145,15 +145,6 @@
      "query": "뉴욕증시 마감"
     },
     {
-     "title": "미국증시 마감 직전..반도체ETF·엔비디아·브로드컴·마이크론 '급락'",
-     "press": "초이스경제",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zZWdDRURrVmhlWEZ0aWwxOFNhMHJIYUdfVlpCR3QwZkZzdGs0WGd2MlpWSTZOTkRMUVlVbjNaN1FMd2UtdFRHSnRPXzJ2RktGRktTNEE5d3d4X2JDYXgyOGtFUVJ6ekdsaklTcGFWZktTNUXSAXNBVV95cUxPM2VnQ0VEa1ZoZVhGdGlsMThTYTBySGFHX1ZaQkd0MGZGc3RrNFhndjJaVkk2Tk5ETFFZVW4zWjdRTHdlLXRUR0p0T18ydkZLRkZLUzRBOXd3eF9iQ2F4MjhrRVFSenpHbGpJU3BhVmZLUzVF?oc=5",
-     "at": "2026-12-08 08:02",
-     "ts": 1796684560.0,
-     "via": "Google 뉴스 RSS",
-     "query": "뉴욕증시 마감"
-    },
-    {
      "title": "뉴욕증시, 테슬라-스페이스X 합병 무산에 하락 마감",
      "press": "MBC 뉴스",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zbEg5a1g1MkotdU16X01RaGUzaHJTdlY4cW92S0JIZ3NiQ2JNMjJmQ2pDb01JN29Td2xtczBGaG1PM1REOFdoaGtEWTItZnZYRF9MdFl2WHluZEstRXdmVDFJbHRrZEVjN1VPS05TajVOT1lxdl9ibG5B0gF6QVVfeXFMTVhuZExqckFkUC1ZNGd5akZHcC1aSXpxcTNXci1CaTlWQ0xMWEVqTlNXcEFSc1REMFM5aldRbmpoRXlsTVFGcnYzc2F1eUF0bFVMdGdJUnAzVHljUWIzSlJ2NHdjd0dBY3ZiQkYxaXN6MjFvVXdCME12cEE?oc=5",
@@ -186,6 +177,15 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14Ul9mRmgweENQcjV1bmJDZWtTOE5ZMEc2X0hrZ2VJNmRhYzcxOC1wS1JMaEtxTU0tQ3JfdnZXMXhEdDZWX1BUSmdwSjVackN1eUc2THpiR2pUd9IBWEFVX3lxTE9Sa1N1c0ZpUnZOU3lIQk1KWFMteklBeXpOa0lMc0NwUDlxN0FsaUhtcmd5dDNpNUx0TTRCa1RTdjNsWWRIbHhfX0xUOFNFY003WlRDT0dmblc?oc=5",
      "at": "2026-12-08 07:19",
      "ts": 1796681969.0,
+     "via": "Google 뉴스 RSS",
+     "query": "뉴욕증시 마감"
+    },
+    {
+     "title": "엔비디아 내부통제, 테슬라 합병 무산에 뉴욕증시 AI·반도체 중심 하락",
+     "press": "글로벌E",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fcUU4UUN3VWM4Slp4bm1YbGdzdlBMQWZ1VnVZZzdGR2xhVG9zaFU0TTFrSHlkVmszUXg2LUM1d3FlX3AyeGRkRDFBMS1jUmhBdUJ6dFhSWkc1YW1YdVNMek9sZnh5NzZoM09V0gFvQVVfeXFMTWxpdktMZGFENDRYOVdiQ2hNWEMwUm1zbkUxQUJ1RnFJMzFTZm9BWEhLenRvamlrM1ItQV9uSU9YcjBqQXRRUWpSTEtmMVliUDZ1c2pVajRVRGNNVWV4aGdhQ3JwdkwycHB2bThMRjJB?oc=5",
+     "at": "2026-12-08 06:57",
+     "ts": 1796680622.0,
      "via": "Google 뉴스 RSS",
      "query": "뉴욕증시 마감"
     },
@@ -231,6 +231,15 @@
    "label": "부동산",
    "items": [
     {
+     "title": "2년 가까이 거침없이 오르던 서울 아파트값이 마침내 하락세로 돌아서",
+     "press": "정경시사 FOCUS",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rZTNxbEJmRENPSVZhd3NYYjQ2elZrTkRlSFQxS25zM284SW84dm1GTmtWeXRma0hIWFZWVDZYWmlpMTM5bHVzNzNRTzVjUDBfZGc3cm11dndwV0xKVVhXNWN6cU5rMmVC?oc=5",
+     "at": "2026-12-08 08:33",
+     "ts": 1796686405.0,
+     "via": "Google 뉴스 RSS",
+     "query": "아파트 매매가격 한국부동산원"
+    },
+    {
      "title": "[금융 직썰] 대출 문턱 높고 이자 부담 커지고…새해에도 가계대출 이중고",
      "press": "직썰",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9abzJXSmZhY3M1THc2S19NcXdiLUFPUVV1c3NCODRQSFhyOHVhaFhqOHA0Q1l0SGNlVnBieFIxSHFXbHE2ZUxRV1ZTWG1pUG9rZUJ2d0tnZjJnN3JQeVp3SzRIMS1UMTUx0gFsQVVfeXFMTlZ1dmFHZzFLZGVPWHJ2cWZURmg0dU9DR2JodFhPU0VXZWxOWVNLZzRxN3gwbXQzRFc1TWhCTThkWmk3dHF0eGp0ZzVsY1V6cmt6VFc1VVdPWFBYelRPdEVfOTlDTmFaNmpqem5t?oc=5",
@@ -264,7 +273,7 @@
      "at": "2026-12-07 23:55",
      "ts": 1796655300.0,
      "via": "Google 뉴스 RSS",
-     "query": "아파트 매매가격 한국부동산원"
+     "query": "부동산 대책 국토교통부"
     },
     {
      "title": "집은 남아도는데 전셋값은 오른다…대구에 무슨 일이",
@@ -328,15 +337,6 @@
      "ts": 1796632219.0,
      "via": "Google 뉴스 RSS",
      "query": "아파트 매매가격 한국부동산원"
-    },
-    {
-     "title": "“이제 전세 끼고 집 살 수 있나요?”…연말 토허제 만료에 쏠린 눈",
-     "press": "매일경제TV",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VRFRIaTQyRHo2b3NuajNTdVJ3SzNHUlI0YUJIVm1VZVpGM0VtME5BUW5aS21XZnhXQllfOWxGMEdoSjhnSmhEdXl0bUZabEl2Slh5cGNjc1pUeVdod0tMekRyWGxJeENa?oc=5",
-     "at": "2026-12-07 16:49",
-     "ts": 1796629740.0,
-     "via": "Google 뉴스 RSS",
-     "query": "부동산 대책 국토교통부"
     }
    ]
   },
@@ -349,6 +349,15 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqUTlMeFBadi11NFBseFM2dnZ6NXFpRnF4cktSSmMtd0RfR1lZUm1jTEZGUVNxVXRkd0xHN25yend0eGFIRm1CWTRScDNTR2F2TmRMSlJYUi1wQQ?oc=5",
      "at": "2026-12-08 09:18",
      "ts": 1796689091.0,
+     "via": "Google 뉴스 RSS",
+     "query": "유상증자 OR 블록딜 OR 메자닌"
+    },
+    {
+     "title": "폴라리스AI, 65억원 규모 유상증자 결정…산업 특화 AI 사업 확대",
+     "press": "팝콘뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JU0pROXo2NG44ODU2QXIwQzhkLUtkRTBGQUhhWmlLTHQwQmw4M3hMVTQ3X2t0VzBvd3E0S2Z0aThpVG91VnVMNDJZTzl0RG1QeVRxd25JUlNVQXdKVXNlRWJsS2t1Njc3MERtX0NxTdIBckFVX3lxTE1sc2hZeVFoT1dENWV0WjdOa3MxQnJrb0owRnJveWtYMzBaVkNfWGJkbjF1RnRaanYzOWRMbm5QN0NvUkNmYTcwbkczeU8xU1YwWFNwV2VoS2I2eG1vLV96aUlIVVU4STZZSlN5NEJ2STFiUQ?oc=5",
+     "at": "2026-12-08 09:12",
+     "ts": 1796688733.0,
      "via": "Google 뉴스 RSS",
      "query": "유상증자 OR 블록딜 OR 메자닌"
     },
@@ -430,15 +439,6 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5keFMxb3VFU1FJMnItdFNOUGlpT0gzNkR6TzVadjV4X3pvWXFvb05IcGdmMHo1cnhudFpybklaQ2hRVWpNSmdNOTZ0S1hjZURrc2M1YksxeTV5QWxQdWxDU3dwZjlnMFBNaXRCLXo2aURmcTA?oc=5",
      "at": "2026-12-07 18:32",
      "ts": 1796635920.0,
-     "via": "Google 뉴스 RSS",
-     "query": "유상증자 OR 블록딜 OR 메자닌"
-    },
-    {
-     "title": "이수앱지스, 600억 자금 수혈…㈜이수 200억 유증·기관 대상 400억 CB 발행",
-     "press": "더바이오",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jU05nclhLMXh4cUoyenk1b1ZOUVAtOVRWOUlYM0FUYkI3dTRoaXY1YUhvWGVwdW9DTnRPN2pCdE5YOWFOcWZsQzV3WndtalFyMzNEbzhqT0dJbHVWUUxvTjV4cGJzV1dTVTBTMdIBcEFVX3lxTE11VjdSVDI2MGxUNi1Tc1hQTURMd2s5cThNeVIyZElhZjZqaWVMbzllVDFyNTViM2pXek05TW05LVhCUjVyRkNEemEyTEZXYXNoeU5ZX0dmT0lhUGtEVF9xN1QtRWZ3ZlpLbkIzRHQzenM?oc=5",
-     "at": "2026-12-07 18:05",
-     "ts": 1796634307.0,
      "via": "Google 뉴스 RSS",
      "query": "유상증자 OR 블록딜 OR 메자닌"
     },
