@@ -1,0 +1,103 @@
+{
+ "market": {
+  "updated": "2026-12-08 09:11 KST",
+  "items": [
+   {
+    "source": "네이버 증권 지수",
+    "ok": true,
+    "note": "3건",
+    "url": "",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "한국은행 ECOS",
+    "ok": false,
+    "note": "ECOS_API_KEY 미설정 → 네이버 금융 금리로 대체",
+    "url": "",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "네이버 금리 국고채 3년",
+    "ok": false,
+    "note": "HTTP 410 https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_GOVT03Y&page=1",
+    "url": "https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_GOVT03Y&page=1",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "네이버 금리 회사채 AA- 3년",
+    "ok": false,
+    "note": "HTTP 410 https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CORP03Y&page=1",
+    "url": "https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CORP03Y&page=1",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "네이버 금리 CD 91일",
+    "ok": false,
+    "note": "HTTP 410 https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CD91&page=1",
+    "url": "https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CD91&page=1",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "네이버 금리 콜금리",
+    "ok": false,
+    "note": "HTTP 410 https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CALL&page=1",
+    "url": "https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CALL&page=1",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "Yahoo Finance",
+    "ok": true,
+    "note": "20건 / 실패 0건",
+    "url": "",
+    "at": "2026-12-08 09:11 KST"
+   }
+  ]
+ },
+ "ipo": {
+  "updated": "2026-12-08 09:11 KST",
+  "items": [
+   {
+    "source": "KIND 신규상장기업 현황",
+    "ok": false,
+    "note": "결과 표가 비어 있음(차단 또는 구조 변경 가능)",
+    "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "KIND 상장예비심사기업 현황",
+    "ok": false,
+    "note": "결과 표가 비어 있음(차단 또는 구조 변경 가능)",
+    "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "KIND 공모기업 현황",
+    "ok": false,
+    "note": "결과 표가 비어 있음(차단 또는 구조 변경 가능)",
+    "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "KIND 상장법인 목록",
+    "ok": true,
+    "note": "2768개사",
+    "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "OpenDART",
+    "ok": false,
+    "note": "DART_API_KEY 미설정 — 저장소 Secrets 에 추가 필요",
+    "url": "",
+    "at": "2026-12-08 09:11 KST"
+   },
+   {
+    "source": "네이버 증권 시세",
+    "ok": true,
+    "note": "104개 종목",
+    "url": "",
+    "at": "2026-12-08 09:11 KST"
+   }
+  ]
+ }
+}

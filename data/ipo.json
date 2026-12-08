@@ -1,0 +1,4010 @@
+{
+ "updated": "2026-12-08 09:11 KST",
+ "kind_ok": false,
+ "dart": false,
+ "counts": {
+  "상장완료": 104
+ },
+ "items": [
+  {
+   "name": "신영스팩12호",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-12-03",
+   "stock_code": "0231Y0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1879.0,
+    "pct_day": 0.05,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0231Y0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-12-03"
+  },
+  {
+   "name": "유캐스트",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-30",
+   "stock_code": "0175C0",
+   "industry": "통신 및 방송 장비 제조업",
+   "products": {
+    "text": "LTE 및 5G 통신장비",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 9760.0,
+    "pct_day": -3.56,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0175C0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-30"
+  },
+  {
+   "name": "에이치스틸",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-27",
+   "stock_code": "0061P0",
+   "industry": "기타 금속 가공제품 제조업",
+   "products": {
+    "text": "컬러강판",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2530.0,
+    "pct_day": 15.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0061P0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-27"
+  },
+  {
+   "name": "엠비디",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-24",
+   "stock_code": "498150",
+   "industry": "의료용 기기 제조업",
+   "products": {
+    "text": "3D 세포배양 플랫폼 및 서비스",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2910.0,
+    "pct_day": -3.64,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/498150/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-24"
+  },
+  {
+   "name": "하나에어로",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-20",
+   "stock_code": "271160",
+   "industry": "항공기,우주선 및 부품 제조업",
+   "products": {
+    "text": "항공기 치공구(39.52%), 항공기 조립(37.41%) 및 항공기부품(22.45%) 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 7140.0,
+    "pct_day": 2.73,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/271160/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-20"
+  },
+  {
+   "name": "에이엘로봇",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-18",
+   "stock_code": "471800",
+   "industry": "특수 목적용 기계 제조업",
+   "products": {
+    "text": "로봇용 힘/토크센서, 융합 제어장치",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 16050.0,
+    "pct_day": 13.27,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/471800/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-18"
+  },
+  {
+   "name": "옵토닉스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-17",
+   "stock_code": "493260",
+   "industry": "측정, 시험, 항해, 제어 및 기타 정밀기기 제조업; 광학기기 제외",
+   "products": {
+    "text": "링레이저 자이로스코프(RLG) 및 광섬유자이로스코프(FOG) 핵심 부품 제조",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 7240.0,
+    "pct_day": -4.61,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/493260/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-17"
+  },
+  {
+   "name": "영광와이케이엠씨",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-16",
+   "stock_code": "345290",
+   "industry": "기타 금속 가공제품 제조업",
+   "products": {
+    "text": "반도체 장비용 정밀부품, 디스플레이 장비용 정밀부품",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 6470.0,
+    "pct_day": -2.12,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/345290/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-16"
+  },
+  {
+   "name": "넥스아이",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-12",
+   "stock_code": "493410",
+   "industry": "자연과학 및 공학 연구개발업",
+   "products": {
+    "text": "면역항암제 불응암 치료제 개발",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 3425.0,
+    "pct_day": -4.06,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/493410/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-12"
+  },
+  {
+   "name": "바로팜",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-11",
+   "stock_code": "0153R0",
+   "industry": "기타 정보 서비스업",
+   "products": {
+    "text": "약국 통합 플랫폼",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 5310.0,
+    "pct_day": -1.48,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0153R0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-11"
+  },
+  {
+   "name": "동원파츠",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-10",
+   "stock_code": "0162D0",
+   "industry": "특수 목적용 기계 제조업",
+   "products": {
+    "text": "샤워헤드, 챔버부품 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 16010.0,
+    "pct_day": -0.25,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0162D0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-10"
+  },
+  {
+   "name": "아이엠스팩1호",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-11-04",
+   "stock_code": "0222E0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1881.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0222E0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-04"
+  },
+  {
+   "name": "이에스티",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-04",
+   "stock_code": "495910",
+   "industry": "특수 목적용 기계 제조업",
+   "products": {
+    "text": "디스플레이 및 반도체 제조공정용 정전척",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 3520.0,
+    "pct_day": -2.36,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/495910/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-04"
+  },
+  {
+   "name": "래블업",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-03",
+   "stock_code": "0147B0",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "Backend.AI(AI 인프라 운영플랫폼)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 11050.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0147B0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-03"
+  },
+  {
+   "name": "영광",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-11-02",
+   "stock_code": "359410",
+   "industry": "구조용 금속제품, 탱크 및 증기발생기 제조업",
+   "products": {
+    "text": "조선 기자재, 플랜트 기자재",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 6060.0,
+    "pct_day": -2.42,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/359410/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-11-02"
+  },
+  {
+   "name": "인텔리빅스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-30",
+   "stock_code": "420610",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "AI 관제 인프라, AI 관제 플랫폼 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 7610.0,
+    "pct_day": -4.16,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/420610/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-30"
+  },
+  {
+   "name": "크리에이츠",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-30",
+   "stock_code": "439270",
+   "industry": "그외 기타 제품 제조업",
+   "products": {
+    "text": "골프 론치모니터",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 4630.0,
+    "pct_day": -3.04,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/439270/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-30"
+  },
+  {
+   "name": "한화플러스제6호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-10-30",
+   "stock_code": "0127E0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1892.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0127E0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-30"
+  },
+  {
+   "name": "티앤이코리아",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-29",
+   "stock_code": "0053F0",
+   "industry": "일반 목적용 기계 제조업",
+   "products": {
+    "text": "친환경 산업용 터보기계, On-site 발전용 터보기계, 친환경 차량용 터보기계",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 18860.0,
+    "pct_day": -2.03,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0053F0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-29"
+  },
+  {
+   "name": "에스케이증권제14호기업인수목적",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-10-27",
+   "stock_code": "0205H0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수목적",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1875.0,
+    "pct_day": -0.16,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0205H0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-27"
+  },
+  {
+   "name": "이스트엔드",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-26",
+   "stock_code": "0230E0",
+   "industry": "섬유, 의복, 신발 및 가죽제품 소매업",
+   "products": {
+    "text": "패션잡화 및 화장품",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 10640.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0230E0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-26"
+  },
+  {
+   "name": "디티에스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-23",
+   "stock_code": "0015M0",
+   "industry": "특수 목적용 기계 제조업",
+   "products": {
+    "text": "산업용 공랭식 열교환기 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 8280.0,
+    "pct_day": -1.19,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0015M0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-23"
+  },
+  {
+   "name": "모비콘텐츠테크",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-23",
+   "stock_code": "0077H0",
+   "industry": "생활용품 도매업",
+   "products": {
+    "text": "K-POP Goods, MD",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 60000.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0077H0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-23"
+  },
+  {
+   "name": "엠에스바이오",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-22",
+   "stock_code": "0013Y0",
+   "industry": "의료용 기기 제조업",
+   "products": {
+    "text": "의료용 인체조직 이식재 및 생체재료 기반 의료기기",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 4550.0,
+    "pct_day": -2.26,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0013Y0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-22"
+  },
+  {
+   "name": "엘리스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-20",
+   "stock_code": "0158S0",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "AX, AI클라우드",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 53700.0,
+    "pct_day": 4.47,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0158S0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-20"
+  },
+  {
+   "name": "멜콘",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-15",
+   "stock_code": "179880",
+   "industry": "특수 목적용 기계 제조업",
+   "products": {
+    "text": "THC, XPS",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 8720.0,
+    "pct_day": -0.11,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/179880/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-15"
+  },
+  {
+   "name": "진코스텍",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-15",
+   "stock_code": "250030",
+   "industry": "기타 화학제품 제조업",
+   "products": {
+    "text": "하이드로겔 패치 및 마스크팩 ODM/OEM",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 10380.0,
+    "pct_day": -2.63,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/250030/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-15"
+  },
+  {
+   "name": "브릴스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-10-01",
+   "stock_code": "468670",
+   "industry": "특수 목적용 기계 제조업",
+   "products": {
+    "text": "로봇 모듈화 플랫폼 솔루션",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 12210.0,
+    "pct_day": 9.51,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/468670/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-10-01"
+  },
+  {
+   "name": "덕산넵코어스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-09-30",
+   "stock_code": "266690",
+   "industry": "항공기,우주선 및 부품 제조업",
+   "products": {
+    "text": "위성항법장치, 항재밍장치, 통합항법장치, 데이터링크 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 5400.0,
+    "pct_day": -0.74,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/266690/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-09-30"
+  },
+  {
+   "name": "글로벌테크놀로지",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-09-29",
+   "stock_code": "486510",
+   "industry": "반도체 제조업",
+   "products": {
+    "text": "LED Driver IC(LDI), 투명 LED Display, Micro LED IC&Module, 자동차용 시스템 반도체",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 4765.0,
+    "pct_day": 3.81,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/486510/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-09-29"
+  },
+  {
+   "name": "빅웨이브로보틱스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-09-29",
+   "stock_code": "0035S0",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "로봇 플랫폼 (마로솔, 솔링크)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 24000.0,
+    "pct_day": 26.78,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0035S0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-09-29"
+  },
+  {
+   "name": "와이즈플래닛컴퍼니",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-09-23",
+   "stock_code": "0010S0",
+   "industry": "기타 생활용품 소매업",
+   "products": {
+    "text": "샤워기 필터 및 수전, 토퍼 매트리스, 광고대행 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 5170.0,
+    "pct_day": -0.96,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0010S0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-09-23"
+  },
+  {
+   "name": "kb제34호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-09-22",
+   "stock_code": "0209J0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1898.0,
+    "pct_day": 0.16,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0209J0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-09-22"
+  },
+  {
+   "name": "한국제17호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-09-22",
+   "stock_code": "0200G0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1890.0,
+    "pct_day": -0.42,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0200G0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-09-22"
+  },
+  {
+   "name": "네오사피엔스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-09-21",
+   "stock_code": "0161M0",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "Typecast",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 5000.0,
+    "pct_day": 4.6,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0161M0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-09-21"
+  },
+  {
+   "name": "엔에이치스팩34호",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-09-10",
+   "stock_code": "0197V0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1891.0,
+    "pct_day": -0.79,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0197V0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-09-10"
+  },
+  {
+   "name": "스카이랩스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-09-04",
+   "stock_code": "386380",
+   "industry": "의료용 기기 제조업",
+   "products": {
+    "text": "커프리스 연속혈압 모니터링 의료기기 (CART)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 6170.0,
+    "pct_day": -0.64,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/386380/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-09-04"
+  },
+  {
+   "name": "한화머시너리앤서비스홀딩스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-08-25",
+   "stock_code": "0220W0",
+   "industry": "기타 금융업",
+   "products": {
+    "text": "비금융지주회사",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 7540.0,
+    "pct_day": 1.21,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0220W0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-08-25"
+  },
+  {
+   "name": "해치텍",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-08-25",
+   "stock_code": "0155E0",
+   "industry": "반도체 제조업",
+   "products": {
+    "text": "지자기센서, 디지털 자기센서, 아날로그 자기센서, 온/습도센서, 기타",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 5470.0,
+    "pct_day": -0.73,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0155E0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-08-25"
+  },
+  {
+   "name": "니어스랩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-08-24",
+   "stock_code": "417030",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "KAiDEN, XAiDEN, 풍력발전기 점검 솔루션",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 8390.0,
+    "pct_day": -2.78,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/417030/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-08-24"
+  },
+  {
+   "name": "기도산업",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-08-21",
+   "stock_code": "282620",
+   "industry": "봉제의복 제조업",
+   "products": {
+    "text": "하이테크 아웃도어 및 모터사이클 전문복 제조",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 11660.0,
+    "pct_day": -1.1,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/282620/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-08-21"
+  },
+  {
+   "name": "인제니아테라퓨틱스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-08-18",
+   "stock_code": "950260",
+   "industry": "자연과학 및 공학 연구개발업",
+   "products": {
+    "text": "IGT-427(안구망막질환 치료제), IGT-302(녹내장 치료제), IGT-303(만성신장질환치료제)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 28150.0,
+    "pct_day": -5.38,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/950260/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-08-18"
+  },
+  {
+   "name": "케이앤에스아이앤씨",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-08-13",
+   "stock_code": "487400",
+   "industry": "통신 및 방송 장비 제조업",
+   "products": {
+    "text": "군용 위성통신안테나(잠수함용, 수상함용, 무인항공기용 등), 해상용 위성통신안테나(VSAT, TVRO), ESA 평판안테나",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 4055.0,
+    "pct_day": -0.25,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/487400/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-08-13"
+  },
+  {
+   "name": "딜리셔스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-08-12",
+   "stock_code": "483350",
+   "industry": "무점포 소매업",
+   "products": {
+    "text": "패션 B2B 플랫폼(신상마켓)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2095.0,
+    "pct_day": -0.71,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/483350/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-08-12"
+  },
+  {
+   "name": "나노솔루션",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-07-28",
+   "stock_code": "238540",
+   "industry": "기타 화학제품 제조업",
+   "products": {
+    "text": "SWCNT, SAHD30",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 119300.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/238540/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-07-28"
+  },
+  {
+   "name": "네오뷰",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-07-27",
+   "stock_code": "0218L0",
+   "industry": "영상 및 음향기기 제조업",
+   "products": {
+    "text": "카지노 모니터, 자동차 전장 모니터",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 9670.0,
+    "pct_day": -2.91,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0218L0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-07-27"
+  },
+  {
+   "name": "에이치엘지노믹스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-07-24",
+   "stock_code": "0156T0",
+   "industry": "기초 의약물질 제조업",
+   "products": {
+    "text": "원료의약품(피타바스타틴칼슘, 에스암로디핀니코틴산염, 베포타스틴베실산염 등)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 6280.0,
+    "pct_day": -0.95,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0156T0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-07-24"
+  },
+  {
+   "name": "송우인포텍",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-07-21",
+   "stock_code": "0203K0",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "AI 지능형 교통체계 솔루션 및 관련 시스템",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 10850.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0203K0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-07-21"
+  },
+  {
+   "name": "레메디",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-07-13",
+   "stock_code": "387690",
+   "industry": "의료용 기기 제조업",
+   "products": {
+    "text": "의료용 휴대용 엑스선 영상촬영장치",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 8660.0,
+    "pct_day": -2.91,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/387690/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-07-13"
+  },
+  {
+   "name": "레몬헬스케어",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-07-06",
+   "stock_code": "365660",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "LDB-H(스마트병원중계플랫폼), LDB-E(의료데이터-ECO 중계플랫폼), LDB-D(맞춤형 헬스데이터 중계플랫폼)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2250.0,
+    "pct_day": -1.53,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/365660/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-07-06"
+  },
+  {
+   "name": "매드업",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-07-01",
+   "stock_code": "0039P0",
+   "industry": "광고업",
+   "products": {
+    "text": "디지털 마케팅 AI 에이전트, 솔루션 기반 광고대행",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 8740.0,
+    "pct_day": -2.13,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0039P0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-07-01"
+  },
+  {
+   "name": "스트라드비젼",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-06-30",
+   "stock_code": "475040",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "딥러닝 기반 인공지능(AI) 카메라 영상인식 소프트웨어",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2255.0,
+    "pct_day": -1.74,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/475040/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-06-30"
+  },
+  {
+   "name": "한국제16호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-06-30",
+   "stock_code": "0164H0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1917.0,
+    "pct_day": -0.52,
+    "asof": "2026-12-08 09:05",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0164H0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-06-30"
+  },
+  {
+   "name": "져스텍",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-06-29",
+   "stock_code": "153890",
+   "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
+   "products": {
+    "text": "반도체 및 디스플레이 모션시스템",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 6110.0,
+    "pct_day": -1.29,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/153890/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-06-29"
+  },
+  {
+   "name": "메리츠제2호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-06-19",
+   "stock_code": "0165X0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "금융 지원 서비스업",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1924.0,
+    "pct_day": 0.21,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0165X0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-06-19"
+  },
+  {
+   "name": "세미티에스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-06-10",
+   "stock_code": "0017J0",
+   "industry": "특수 목적용 기계 제조업",
+   "products": {
+    "text": "클린컨베이어시스템, 질소퍼지시스템",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1869.0,
+    "pct_day": -1.58,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0017J0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-06-10"
+  },
+  {
+   "name": "피스피스스튜디오",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-06-08",
+   "stock_code": "0117P0",
+   "industry": "섬유, 의복, 신발 및 가죽제품 소매업",
+   "products": {
+    "text": "의류, 모자, 신발, 액세서리, 기타, 여자용 겉옷",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 3615.0,
+    "pct_day": -0.96,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0117P0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-06-08"
+  },
+  {
+   "name": "대신밸런스제20호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-06-05",
+   "stock_code": "0134X0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "금융 지원 서비스업",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1977.0,
+    "pct_day": -0.2,
+    "asof": "2026-12-08 09:06",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0134X0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-06-05"
+  },
+  {
+   "name": "마키나락스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-05-20",
+   "stock_code": "477850",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "Runway Platform (산업특화 인공지능 개발 및 운영 체계 구축 플랫폼)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 14020.0,
+    "pct_day": -2.3,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/477850/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-05-20"
+  },
+  {
+   "name": "케이피항공산업",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-05-19",
+   "stock_code": "288180",
+   "industry": "항공기,우주선 및 부품 제조업",
+   "products": {
+    "text": "항공기 및 우주 방산 구조물 제작",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 5510.0,
+    "pct_day": -1.78,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/288180/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-05-19"
+  },
+  {
+   "name": "폴레드",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-05-14",
+   "stock_code": "487580",
+   "industry": "가정용 기기 제조업",
+   "products": {
+    "text": "유아용품(카시트 및 관련 악세서리, 유아가전 등)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2455.0,
+    "pct_day": -0.2,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/487580/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-05-14"
+  },
+  {
+   "name": "코스모로보틱스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-05-11",
+   "stock_code": "439960",
+   "industry": "의료용 기기 제조업",
+   "products": {
+    "text": "웨어러블 로봇",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 5950.0,
+    "pct_day": 4.57,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/439960/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-05-11"
+  },
+  {
+   "name": "신한제18호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-04-30",
+   "stock_code": "0129K0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "금융 지원 서비스업",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1954.0,
+    "pct_day": -0.61,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0129K0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-04-30"
+  },
+  {
+   "name": "채비",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-04-29",
+   "stock_code": "0011T0",
+   "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
+   "products": {
+    "text": "전기차 충전 서비스, 전기차 충전기",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 3875.0,
+    "pct_day": -0.26,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0011T0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-04-29"
+  },
+  {
+   "name": "에스테크엠",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-04-27",
+   "stock_code": "0070X0",
+   "industry": "특수 목적용 기계 제조업",
+   "products": {
+    "text": "이차전지 장비",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 12600.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0070X0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-04-27"
+  },
+  {
+   "name": "키움히어로제2호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-04-23",
+   "stock_code": "0131D0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업 인수 합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1965.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0131D0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-04-23"
+  },
+  {
+   "name": "보원케미칼",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-04-03",
+   "stock_code": "0010F0",
+   "industry": "플라스틱제품 제조업",
+   "products": {
+    "text": "차량 내장재용 표면소재, SPC바닥재 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2305.0,
+    "pct_day": -0.86,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0010F0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-04-03"
+  },
+  {
+   "name": "교보20호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-04-02",
+   "stock_code": "0132G0",
+   "industry": "기타 금융업",
+   "products": {
+    "text": "기업 인수 및 합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1976.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0132G0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-04-02"
+  },
+  {
+   "name": "인벤테라",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-04-02",
+   "stock_code": "0007J0",
+   "industry": "자연과학 및 공학 연구개발업",
+   "products": {
+    "text": "철(Fe) 기반 질환 특이성 나노-MRI 조영제 신약",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 8130.0,
+    "pct_day": 0.87,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0007J0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-04-02"
+  },
+  {
+   "name": "신한제17호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-04-01",
+   "stock_code": "0130D0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "금융지원 서비스업",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1959.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0130D0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-04-01"
+  },
+  {
+   "name": "리센스메디컬",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-03-31",
+   "stock_code": "394420",
+   "industry": "의료용 기기 제조업",
+   "products": {
+    "text": "피부 냉각마취 의료기기, 경피약물전달 의료기기, 동물용 경피약물전달 의료기기, 안구 냉각마취 의료기기",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 3690.0,
+    "pct_day": -1.6,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/394420/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-03-31"
+  },
+  {
+   "name": "엔에이치스팩33호",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-03-27",
+   "stock_code": "0130H0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1973.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0130H0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-03-27"
+  },
+  {
+   "name": "메쥬",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-03-26",
+   "stock_code": "0088M0",
+   "industry": "의료용 기기 제조업",
+   "products": {
+    "text": "웨어러블 패치형 환자 감시장치(HiCardi)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 13180.0,
+    "pct_day": -2.08,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0088M0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-03-26"
+  },
+  {
+   "name": "한패스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-03-25",
+   "stock_code": "408470",
+   "industry": "기타 금융업",
+   "products": {
+    "text": "디지털 송금 서비스, 전자지갑 서비스, 선불카드 서비스",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 3985.0,
+    "pct_day": -6.24,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/408470/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-03-25"
+  },
+  {
+   "name": "아이엠바이오로직스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-03-20",
+   "stock_code": "493280",
+   "industry": "자연과학 및 공학 연구개발업",
+   "products": {
+    "text": "IMB-101 (OX40L/TNF 타깃 자가면역질환 치료용 이중항체), IMB-102 (OX40L 타깃 자가면역질환 치료용 단일항체)",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 14250.0,
+    "pct_day": -4.94,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/493280/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-03-20"
+  },
+  {
+   "name": "카나프테라퓨틱스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-03-16",
+   "stock_code": "0082N0",
+   "industry": "자연과학 및 공학 연구개발업",
+   "products": {
+    "text": "항암제 및 안과 질환 치료제 개발",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 8980.0,
+    "pct_day": -4.97,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0082N0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-03-16"
+  },
+  {
+   "name": "액스비스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-03-09",
+   "stock_code": "0011A0",
+   "industry": "기타 전기장비 제조업",
+   "products": {
+    "text": "지능형 고출력 레이저 솔루션 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 7830.0,
+    "pct_day": -1.39,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0011A0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-03-09"
+  },
+  {
+   "name": "에스팀",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-03-06",
+   "stock_code": "458350",
+   "industry": "기타 사업지원 서비스업",
+   "products": {
+    "text": "콘텐츠, 매니지먼트",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2420.0,
+    "pct_day": -1.43,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/458350/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-03-06"
+  },
+  {
+   "name": "케이뱅크",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-03-05",
+   "stock_code": "279570",
+   "industry": "은행 및 저축기관",
+   "products": {
+    "text": "은행 및 저축기관",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 5110.0,
+    "pct_day": -0.2,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/279570/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-03-05"
+  },
+  {
+   "name": "덕양에너젠",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-01-30",
+   "stock_code": "0001A0",
+   "industry": "연료용 가스 제조 및 배관공급업",
+   "products": {
+    "text": "수소가스, 고순도 수소가스",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 6440.0,
+    "pct_day": -0.31,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0001A0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-01-30"
+  },
+  {
+   "name": "삼성스팩13호",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2026-01-21",
+   "stock_code": "0115H0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1985.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:00",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0115H0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-01-21"
+  },
+  {
+   "name": "엔비알모션",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-01-14",
+   "stock_code": "0004V0",
+   "industry": "기타 금속 가공제품 제조업",
+   "products": {
+    "text": "강구 및 테이퍼롤러",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 4330.0,
+    "pct_day": -1.37,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0004V0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-01-14"
+  },
+  {
+   "name": "지에프아이",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2026-01-14",
+   "stock_code": "493330",
+   "industry": "일반 목적용 기계 제조업",
+   "products": {
+    "text": "2차전지소화안전제품, 일반소화안전제품",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 9800.0,
+    "pct_day": -2.68,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/493330/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2026-01-14"
+  },
+  {
+   "name": "삼미금속",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-29",
+   "stock_code": "012210",
+   "industry": "기타 금속 가공제품 제조업",
+   "products": {
+    "text": "자동차부품, 중장비부품, 선박부품, 방산부품 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 6730.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/012210/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-29"
+  },
+  {
+   "name": "세미파이브",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-29",
+   "stock_code": "490470",
+   "industry": "건축기술, 엔지니어링 및 관련 기술 서비스업",
+   "products": {
+    "text": "반도체 설계 서비스",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 13290.0,
+    "pct_day": 1.3,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/490470/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-29"
+  },
+  {
+   "name": "리브스메드",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-24",
+   "stock_code": "491000",
+   "industry": "의료용 기기 제조업",
+   "products": {
+    "text": "다관절 다자유도 복강경 수술기구인 ArtiSential, ArtiSeal, ArtiStapler, LivsCam, Stark",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 45200.0,
+    "pct_day": -2.38,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/491000/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-24"
+  },
+  {
+   "name": "미래에셋비전스팩10호",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2025-12-23",
+   "stock_code": "0097F0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1989.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0097F0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-23"
+  },
+  {
+   "name": "미래에셋비전스팩11호",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2025-12-22",
+   "stock_code": "0099W0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1979.0,
+    "pct_day": 0.2,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0099W0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-22"
+  },
+  {
+   "name": "삼진식품",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-22",
+   "stock_code": "0013V0",
+   "industry": "수산물 가공 및 저장 처리업",
+   "products": {
+    "text": "반찬용 어묵, 국탕용 어묵 등 어묵관련 제품 판매",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 4525.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:09",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0013V0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-22"
+  },
+  {
+   "name": "엔더블유시",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-22",
+   "stock_code": "059180",
+   "industry": "통신 및 방송 장비 제조업",
+   "products": {
+    "text": "FTTH Drop, FTTH 커넥터류, 5G CPRI, MDU, 광접속함체",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 4315.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/059180/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-22"
+  },
+  {
+   "name": "하나36호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2025-12-22",
+   "stock_code": "0101C0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1981.0,
+    "pct_day": 0.3,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0101C0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-22"
+  },
+  {
+   "name": "ibks제25호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2025-12-19",
+   "stock_code": "0099X0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수 및 합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1688.0,
+    "pct_day": 1.38,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0099X0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-19"
+  },
+  {
+   "name": "알지노믹스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-18",
+   "stock_code": "476830",
+   "industry": "자연과학 및 공학 연구개발업",
+   "products": {
+    "text": "인체질환치료제 및 진단제, 진단용 유전자재조합 의약품",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 27200.0,
+    "pct_day": -4.23,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/476830/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-18"
+  },
+  {
+   "name": "나라스페이스테크놀로지",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-17",
+   "stock_code": "478340",
+   "industry": "항공기,우주선 및 부품 제조업",
+   "products": {
+    "text": "초소형 인공위성 및 위성 데이터 서비스",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 8510.0,
+    "pct_day": -4.17,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/478340/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-17"
+  },
+  {
+   "name": "아크릴",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-16",
+   "stock_code": "0007C0",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "통합 인공지능 플랫폼 조나단, 의료특화 인공지능 플랫폼 나디아",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 13060.0,
+    "pct_day": 1.48,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0007C0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-16"
+  },
+  {
+   "name": "메리츠제1호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2025-12-15",
+   "stock_code": "0088D0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2030.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0088D0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-15"
+  },
+  {
+   "name": "티엠씨",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-15",
+   "stock_code": "217590",
+   "industry": "절연선 및 케이블 제조업",
+   "products": {
+    "text": "선박용케이블, 해양용케이블, 전력용케이블, 광케이블 등",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 9240.0,
+    "pct_day": -1.6,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/217590/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-15"
+  },
+  {
+   "name": "교보19호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2025-12-12",
+   "stock_code": "0098T0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "기업인수 및 합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1980.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0098T0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-12"
+  },
+  {
+   "name": "쿼드메디슨",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-12",
+   "stock_code": "464490",
+   "industry": "기초 의약물질 제조업",
+   "products": {
+    "text": "마이크로니들 의약품",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 4105.0,
+    "pct_day": -2.26,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/464490/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-12"
+  },
+  {
+   "name": "키움히어로제1호스팩",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2025-12-12",
+   "stock_code": "466690",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "다른 회사와 인수합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2025.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/466690/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-12"
+  },
+  {
+   "name": "유진스팩12호",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [
+    "스팩"
+   ],
+   "listing_date": "2025-12-11",
+   "stock_code": "0105P0",
+   "industry": "금융 지원 서비스업",
+   "products": {
+    "text": "합병",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 1989.0,
+    "pct_day": 0.2,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0105P0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-11"
+  },
+  {
+   "name": "이지스",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-11",
+   "stock_code": "261520",
+   "industry": "소프트웨어 개발 및 공급업",
+   "products": {
+    "text": "디지털트윈 플랫폼",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 4350.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/261520/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-11"
+  },
+  {
+   "name": "페스카로",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-10",
+   "stock_code": "0015S0",
+   "industry": "그외 기타 전문, 과학 및 기술 서비스업",
+   "products": {
+    "text": "임베디드 보안 솔루션, 차량전장 소프트웨어",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 7670.0,
+    "pct_day": 1.99,
+    "asof": "2026-12-08 09:10",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/0015S0/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-10"
+  },
+  {
+   "name": "테라뷰",
+   "stages": [
+    "상장완료"
+   ],
+   "kind": {},
+   "sources": [
+    {
+     "label": "KIND 상장법인 목록",
+     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
+     "at": "2026-12-08 09:11 KST"
+    }
+   ],
+   "notes": [
+    "KIND 신규상장 화면 수집 실패 → 상장법인 목록의 상장일 기준으로 대체(공모가 정보 없음)",
+    "DART API 키 미설정: 재무·주요제품·고객·용처는 DART 원문 링크로 확인 필요"
+   ],
+   "tags": [],
+   "listing_date": "2025-12-09",
+   "stock_code": "950250",
+   "industry": "기타 금융업",
+   "products": {
+    "text": "테라헤르츠 전자기파 발생 및 응용 검사장비",
+    "source": "KIND 상장법인 목록 '주요제품'"
+   },
+   "price": {
+    "close": 2150.0,
+    "pct_day": -2.49,
+    "asof": "2026-12-08 09:11",
+    "status": "OPEN",
+    "vs_offer": null,
+    "offer_basis": "",
+    "source": "네이버 증권",
+    "url": "https://m.stock.naver.com/domestic/stock/950250/total"
+   },
+   "stage": "상장완료",
+   "key_date": "2025-12-09"
+  }
+ ]
+}
