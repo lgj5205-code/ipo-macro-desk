@@ -1,17 +1,26 @@
 {
- "updated": "2026-12-08 09:29 KST",
+ "updated": "2026-12-08 20:08 KST",
  "sections": {
   "tech": {
    "label": "기술평가·기술특례",
    "items": [
     {
-     "title": "약가인하에 중복상장 규제까지…제약 R&D '이중고'",
-     "press": "메디파나뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOd1dmc0hsSUhmMGZ0VXBHVlFfOGxwOGlQUHdNS29FRjJUQWxER2tLR0x0SW9ZVGU4dlhENWlrVVBhdVNfUy05UDcySFlmck41VnJKc0NaSl9pTUs5ZkFVbXBsYjJfNm1VMk5j?oc=5",
-     "at": "2026-12-08 06:04",
-     "ts": 1796677440.0,
+     "title": "코스닥협회, 거래소에 “기술특례기업 시총·주가 미달 퇴출 기준 5년 유예해달라”",
+     "press": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tTmdXTGU4clhnWE1KR0hsLWp2ZjN3Q3RCcjYzb2UxaTBxand6d09NQW5aWXNtTmE4Q0ZoYjlhWXpacnFXOVd0aHo4d0huVkxlbWfSAVNBVV95cUxOaUZtZXh2cnFRdmFHeEVKWjgzazVJc3NhLTBGc3F2TTFmM2RZUkJYWVk1R0YtZUs5dkloalFLY1dzeTBTWXJwUDdzTzhROGtZSGFaWQ?oc=5",
+     "at": "2026-12-08 09:53",
+     "ts": 1796691221.0,
      "via": "Google 뉴스 RSS",
-     "query": "기술특례상장 가이드라인"
+     "query": "성장성 추천 특례상장"
+    },
+    {
+     "title": "기술특례기업 10곳 중 9곳, 코스닥 상폐 구제 기준 미달",
+     "press": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtNlFndmRZT091OXUzdHE2UkxPUEpiRU1ET3BWUFg2LV8tWDRGYnZMUkJkTFViYUIwbnNfSjNnMDY0bENwYnNFQV9BdzBKUQ?oc=5",
+     "at": "2026-12-06 16:31",
+     "ts": 1796542260.0,
+     "via": "Google 뉴스 RSS",
+     "query": "기술특례상장 제도 개선"
     },
     {
      "title": "[사설] 기술특례株, 선별 심사하라",
@@ -19,15 +28,6 @@
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xTkFweC1GWjQzZUY3WlRvY0FmRWdNalhrR0VjZldiOTdSRGxqdlF3QTBER1A4M1drQnFEYnRCcEg3NkdEd2hDX1M4Z2puZw?oc=5",
      "at": "2026-12-06 16:31",
      "ts": 1796542260.0,
-     "via": "Google 뉴스 RSS",
-     "query": "성장성 추천 특례상장"
-    },
-    {
-     "title": "[IR큐더스 IPO] 성장성 한계로 사실상 상장 거절…5개월 만에 예심 철회 : 네이버 블로그",
-     "press": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUHpjZ3lMTUR5eVZ0dUxVRU9zWGVaU0xKN09MNzl5aVhTenNjQjRqVUlnd2h3SkFNa3BwTVA2NWVjdktDYmg4LWtWU2tTVm10QUFHRU1DMFF5Y0RDUmsyLUNHclZyME1KRVlycmZ3cTcxVnNQbVBwLUNYTlpKOURzS25EVFRoZjFubnRuX1psWQ?oc=5",
-     "at": "2026-12-05 10:14",
-     "ts": 1796433297.0,
      "via": "Google 뉴스 RSS",
      "query": "성장성 추천 특례상장"
     },
@@ -47,25 +47,7 @@
      "at": "2026-12-02 15:02",
      "ts": 1796191320.0,
      "via": "Google 뉴스 RSS",
-     "query": "기술특례상장 제도 개선"
-    },
-    {
-     "title": "코스닥 상폐 위기 100곳 구제 전망…기술특례상장 '사각지대'",
-     "press": "서울경제TV",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uR3ZvcTA1YzJhOEZxMkU0cGtQd1RjOVlpNG5KTWtSV1c3ZnlscjZFNEI3QzJJTWZsQlRlVGYzb1d2V19pNHhjSHFPREU2SVZlbzhHZG1uQWk5VXJkNm5mTUFUcFQ?oc=5",
-     "at": "2026-12-01 15:08",
-     "ts": 1796105302.0,
-     "via": "Google 뉴스 RSS",
-     "query": "기술특례상장 제도 개선"
-    },
-    {
-     "title": "코스닥 상폐 위기 100여개사 구제 전망…중기부, 기술특례상장 보완책도 검토",
-     "press": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjTGNwSGhrSHJOQ2pNRllmdlBPa2F0SHNJb2pHV2w4a1U0c1E0ZkF0elNXX3pyTFVUeWpRblpTUHREMG5lTEFKWEQ4cGl2UQ?oc=5",
-     "at": "2026-12-01 14:30",
-     "ts": 1796103046.0,
-     "via": "Google 뉴스 RSS",
-     "query": "기술특례상장 제도 개선"
+     "query": "성장성 추천 특례상장"
     },
     {
      "title": "이소영 장관, 코스닥 상폐 기준에 수익성 반영…100여개 기업 구제 전망",
@@ -75,15 +57,6 @@
      "ts": 1796101560.0,
      "via": "Google 뉴스 RSS",
      "query": "성장성 추천 특례상장"
-    },
-    {
-     "title": "코스닥 상폐 복합기준 적용·회복기간 확대에도…기특기업 구제는 ‘사각지대’",
-     "press": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40SGc0Unhwa0VMSF9ibGIycXJyTWRhcjdqWGNUT0M2dTM3VHJGX2xjWW5LS1o2NFRtN3BSRzR5R1Fwa0xLNkxDa01pSWE0aU1aZDRuMi0wU0FWN19iT2VEcFNoel8?oc=5",
-     "at": "2026-12-01 13:21",
-     "ts": 1796098878.0,
-     "via": "Google 뉴스 RSS",
-     "query": "기술특례상장 제도 개선"
     },
     {
      "title": "\"코스닥 상폐기준에 수익 반영…시총 300억 미만 20∼30% 구제\"",
@@ -104,13 +77,13 @@
      "query": "기술특례상장 가이드라인"
     },
     {
-     "title": "“기술평가와 상장심사는 별도…바이오기업 IPO, 현금흐름 입증해야”",
-     "press": "더바이오",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FaERyQlRLWlF0YlNkSndDZ00yWk8yZnNHdVVqMV96NERrR3hjRnNua1ZUbU9lTi1VX0hSYzk4VVVrTDBZdFRuSDBRWldvMmtUSnFiM2c0Y1phdVQ3Y0tHMXFScVRJOE9yak1LcNIBcEFVX3lxTE9zTnpXQlFvTXhPdHNzaDlxbW5wWFl4Yk5yUEV0dHBtd3ozcTZkRWxxQWRGMGk5THNiRUl4cms3YzZubnRod3JUanhNYTV1clFXeGhQbkZpR3FqaE5Fem95NzJSM0p5c0E5NEJvWWhXNEs?oc=5",
-     "at": "2026-11-19 17:00",
-     "ts": 1795075200.0,
+     "title": "“코스닥 살리려다 양극화 키울라”…상장사 44%의 경고",
+     "press": "쿠키뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NSTY5NUZTTEhlV01ESzNtY0RaYTh5cWk0RHZpNTJucTRZYUpRUHRyM2wtWjBHc3VOaFpXY3pFQ0dUVFBVbHlQcHlJd0pfMmFWU09RNDJsNlMtUWkyUmNBTDZ1Yw?oc=5",
+     "at": "2026-11-21 17:00",
+     "ts": 1795248000.0,
      "via": "Google 뉴스 RSS",
-     "query": "기술평가 전문평가기관 거래소"
+     "query": "기술특례상장 가이드라인"
     },
     {
      "title": "[IPO 뜯어보기] [데스틴파워] 기술특례 잔혹사 '데자뷰'…거래소 책임론",
@@ -129,6 +102,33 @@
      "ts": 1794816000.0,
      "via": "Google 뉴스 RSS",
      "query": "기술특례상장 제도 개선"
+    },
+    {
+     "title": "[유니콘 돋보기] 기술특례상장 제도의 두 얼굴",
+     "press": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUTlad21PMGVLMUZlcTd2VVBnOWNwSndHTmJ3Wm9uUkpXUS1JVUpFaXc3YWxjSThlcEZQRjc1VjBMUVAwM1NqNE10d0gzOHNaaFJCcXM1ZXlMcXdpZkx3OVJkeHBUek9CWlljRXBCUXNJWlpfRGFQOEs1dnZSY2JYdE01S29XZWFHNUJF0gGfAUFVX3lxTE1mUk9WU1FybEtKUEpvUllvTF93ckE2OHBGTENjXzRlZmlHSlRGbTBEeWlIRzlmTEFhWE1kekl6UDh6bmZqTjNiTzdJcXZRM0hsMUl1WDFBRGxiZWZyYXhYbkFEcUEydUxCWmE2dDRWSHk0VXd5R29hcTh3b0lpMzZvbmlYUVNUN0sxSldDcC15Yy0xa0JodEdwS0YwMFBmdw?oc=5",
+     "at": "2026-11-15 17:00",
+     "ts": 1794729600.0,
+     "via": "Google 뉴스 RSS",
+     "query": "기술평가 전문평가기관 거래소"
+    },
+    {
+     "title": "기술 믿었는데… 특례상장사 절반 공모가서 '반토막'",
+     "press": "매일경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJNU5OWDRhZWZhOExmeUhyWnpjTXNTNDNlNDd6dWE4OXIwcHhKRFNyWGl5eEdGM24tZTNvcHlLekx6U01VRmpRWVhHVGZFNUZZQ1B5VDlQem1iZmlyU2NPOW14OE15aXg1?oc=5",
+     "at": "2026-11-15 17:00",
+     "ts": 1794729600.0,
+     "via": "Google 뉴스 RSS",
+     "query": "성장성 추천 특례상장"
+    },
+    {
+     "title": "엔라이튼, 기술성평가 통과…내년 코스닥 상장 예고",
+     "press": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Xb2d5T0RjT1E2VVp1d1E3RWIxNEcxRExEd20xM2t6SWVPbGJSY3lHRElxQ21PT3ZXbHAzdEtXTktHeFdFSS1Gb0p6Ty1hVzFCOHpOcXRn?oc=5",
+     "at": "2026-11-13 17:00",
+     "ts": 1794556800.0,
+     "via": "Google 뉴스 RSS",
+     "query": "기술평가 전문평가기관 거래소"
     }
    ]
   },
@@ -136,11 +136,29 @@
    "label": "IPO 제도·공모",
    "items": [
     {
-     "title": "3조 유증인데 정정 없이 '속전속결'…삼바, 금감원 문턱 넘었다",
-     "press": "데일리팜",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LQ2hHVUhDMGJ6QXFZSVhoeXVjN3l5NzFzUXFncXJLM1VJSDFNVURoVzMzakpzTEcwdFUzSFN1WGV2UnFVcHFDblFRZnRJbnBza2xZ?oc=5",
-     "at": "2026-12-07 14:04",
-     "ts": 1796619857.0,
+     "title": "코스닥 상장사 주주 대면 간담회, 연 1회 의무화 추진 [시그널]",
+     "press": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42VGxhLW1tODZFaGdzREZoNW94dWdTSExZcG1tQVlDZ0V1cjY1dVRQSzRtZ044Vng0UlZLNmtWNjFUWnFnZjlPOXhKbmR5Ymtaa0HSAVNBVV95cUxOY2JsWC1ITWNPczV4VnUzX2ZDWU1iSUtteFVLaU1RZ21mSnVsV280eWdwMUF0a1VkMzAwbnRQTWZMelhLRk1JNGt2Z2VmVk93T1NGSQ?oc=5",
+     "at": "2026-12-08 18:15",
+     "ts": 1796721315.0,
+     "via": "Google 뉴스 RSS",
+     "query": "IPO 제도 개선 금융위"
+    },
+    {
+     "title": "몸값 낮춰 상장해도 주가 반토막···커지는 주관사 책임론",
+     "press": "뉴스웨이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Qczk1dUt3cVR1WmFVZkhOWjkwcDBmamp3R1V4VnVZY3dONWpDSkplOG5XcHh6UVhNSmxjd1IyeVpGZkpZbDM3V3VpUi1BTFNBdzN1WTlUU3B4N3BNdEo0UTVxb2ZVZUZL?oc=5",
+     "at": "2026-12-08 17:19",
+     "ts": 1796717974.0,
+     "via": "Google 뉴스 RSS",
+     "query": "공모가 산정 주관사 책임"
+    },
+    {
+     "title": "알테오젠, 자회사 흡수합병 정정공시…금감원 요구 반영",
+     "press": "데일리한국",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wYmJzWmJDVFJ6VFJrbW1rYnV1aDBkbXlreDRGWU5rcVJteERzUTR0cmYtYkc2eUtvSTRPSmZwRDF3SE9Ucm5QNkFub1lFa3R5enVEMzNqZkxHQU9acmFlVVNHM1BpcFB5YWhwUmVJa9IBc0FVX3lxTE5fb3pEY2M1aGxpSkZ0cjd5SDJqZVBJOTNHTEZ4UjItZm5zOXg2RTNfZnVjOHZBOFBXUkpSMC1Wb1RvZlpnTFRrazFENFREd1BDWlFWUTlZZjhoWUFGTnpJTi01Mm1yZl9aejVJT0QwTUpiUGc?oc=5",
+     "at": "2026-12-08 10:43",
+     "ts": 1796694194.0,
      "via": "Google 뉴스 RSS",
      "query": "증권신고서 정정 요구 금감원"
     },
@@ -190,18 +208,36 @@
      "query": "수요예측 의무보유확약 금감원"
     },
     {
-     "title": "유캐스트 공모주 청약 : 낮춘 밴드에서도 하단 19,000원, 확약은 0.57%",
-     "press": "네이버 프리미엄콘텐츠",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzFtTnJySHExSUtXQzg0U0p1M09sZ2hGTWxkZW92MnBfOGpRX05oS2JVbnhFZ0VXd2Rxa3l0ZVJGempscDlVQWdGZWxTWl9DRjd5b0RSeEJWXzZpSjRKem5wd0w4cDVxV2p2WWk5UXVLVi1zeWpBNFNUSlZRdnZ0QWNJOEd1c3AwZW1HM1RGVQ?oc=5",
+     "title": "주관사 SK증권도 손 뗐다… 판타지오 169억 유증, 자동철회 시한 앞두고 좌초 위기",
+     "press": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazAyaE45NUxzQU1yWEVsdjFacUluZVNBcEQ5cmgzSXNqR2dfeTVRY0xuWHhJbTlXWjBjMzZHMUpBeVc4d3JRSm9DbWhxYmpKaURadXhkYzZZbnVvU3Y2YnZwd3lSNmQ4d0RNaEh5SWllUG56V2VYLWE1SGZVMV9yVEVyMkxiU2tr0gGcAUFVX3lxTE11a2hTcHhQOHdyUGtpQUtkZEJwdnNBQmlNVjczQzhJSWlkMk9HdGwzS3ExS0hmcmtPMXFEM21MaWxaQk5tbF9SMnpCWVNFYlJleG55aVBJdS1maTMxVC1ucTZobk9YYi1FMWRpT2g4M2M4VFp0UUo2WnlKOWVZMUxELTI5blV6U083aUdyRGNObm5tSVk1ZU5sVjBPWA?oc=5",
+     "at": "2026-11-20 17:00",
+     "ts": 1795161600.0,
+     "via": "Google 뉴스 RSS",
+     "query": "증권신고서 정정 요구 금감원"
+    },
+    {
+     "title": "샘표 \"금감원 정정 요구, 크게 우려할 사안 아냐\"…주주간담회서 합병 설명 By EBN",
+     "press": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvanJXQU5mQ3pxSGM0aHc0dk5lWTVfVDVCdXpJckx1aWlmY3BFRkJiMEVUOXpSMHRjZVFuM1BPZURlaVpFbkQ4OE1GLUN4aDVlNFdZSU4yX2VFN2s3b3VySXdSVExkWFJBX1U4OG1veWw?oc=5",
+     "at": "2026-11-18 17:00",
+     "ts": 1794988800.0,
+     "via": "Google 뉴스 RSS",
+     "query": "증권신고서 정정 요구 금감원"
+    },
+    {
+     "title": "유캐스트, 상장 강행에…기관 \"시장 훼손하는 결정\"",
+     "press": "더스탁(The Stock)",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03bFdDM2VuWjhKZEZBeXpOWm1ZcGI5VW92VV9XZEk5S2pTbGhHRlZFZ190X3F2MlpSbmtmOFJtMDBHZVJEV2VyZFhlN0VlSGFhOWVxeE45ZjF5NlhnNzVaMDAtcGIyWmxNNmc?oc=5",
      "at": "2026-11-17 17:00",
      "ts": 1794902400.0,
      "via": "Google 뉴스 RSS",
      "query": "수요예측 의무보유확약 금감원"
     },
     {
-     "title": "유캐스트, 상장 강행에…기관 \"시장 훼손하는 결정\"",
-     "press": "더스탁(The Stock)",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03bFdDM2VuWjhKZEZBeXpOWm1ZcGI5VW92VV9XZEk5S2pTbGhHRlZFZ190X3F2MlpSbmtmOFJtMDBHZVJEV2VyZFhlN0VlSGFhOWVxeE45ZjF5NlhnNzVaMDAtcGIyWmxNNmc?oc=5",
+     "title": "유캐스트 공모주 청약 : 낮춘 밴드에서도 하단 19,000원, 확약은 0.57%",
+     "press": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzFtTnJySHExSUtXQzg0U0p1M09sZ2hGTWxkZW92MnBfOGpRX05oS2JVbnhFZ0VXd2Rxa3l0ZVJGempscDlVQWdGZWxTWl9DRjd5b0RSeEJWXzZpSjRKem5wd0w4cDVxV2p2WWk5UXVLVi1zeWpBNFNUSlZRdnZ0QWNJOEd1c3AwZW1HM1RGVQ?oc=5",
      "at": "2026-11-17 17:00",
      "ts": 1794902400.0,
      "via": "Google 뉴스 RSS",
@@ -224,48 +260,30 @@
      "ts": 1794470400.0,
      "via": "Google 뉴스 RSS",
      "query": "증권신고서 정정 요구 금감원"
-    },
-    {
-     "title": "꼬여버린 뷰노의 자금 조달 계획…금감원 정정 요구에 유증 일정 '올스톱'",
-     "press": "www.ebn.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1STURta2xHalU1Q0JYWmpGekF0Z2Q0dWZHZ3oyVEV6SGFGdHlhY0NDYnRJMzJuc0NMUkhzUzUyWHZGdGVCcF9lREZEZlFwX25ZRVNJWEpPTTRjOGpPdFlwX3BWT2tPQmd2?oc=5",
-     "at": "2026-11-12 17:00",
-     "ts": 1794470400.0,
-     "via": "Google 뉴스 RSS",
-     "query": "증권신고서 정정 요구 금감원"
-    },
-    {
-     "title": "[이슈추적] 금감원, 샘표식품-SK이노 합병안에 잇따라 제동....이유는?",
-     "press": "https://www.moneystorm.kr/",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrY1BTMXV0N3BRYmZNd2ZmSVBnaUpuUmRHeG45M1VXMEZybGxUc3ZLZU9HWTZIQ2RDaF80c0gtM09YUGd5MVhiQU1OQ2R4Q1FJTU1ldFdSV1QyUlo2dlppSDBFeExJcGlfUXc?oc=5",
-     "at": "2026-11-12 17:00",
-     "ts": 1794470400.0,
-     "via": "Google 뉴스 RSS",
-     "query": "증권신고서 정정 요구 금감원"
-    },
-    {
-     "title": "'SK이노·IET 합병' 금감원 심사 우려 커진다…“합병비율 공정성보다 고가 구주매출 후 저가 인수합병 구조가 문제”",
-     "press": "필드뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wYzVxbkRhRUx3OWZUMF9sSl9Rc2xjdjFnQk1Ec21qaEk5eG8ydVl4Qk16QnFjUEpVb3JMMGxZeWtZeTJaeHc1QS00UVJTanJHb1ZVWVFBZi02Sm5SaEVkZnZxWkwtdDE30gFsQVVfeXFMUHltdnN3dXJsdVpUeEtIb0RIa0RLYmY4NGsyNjl1RkxDVGVoU05zZmtwb1dTb3NaUV9PZlU1dzEtM0IzOUlhV016dy1paGtaQkpXMnE1SkRnYVoxTHM2Q2l4cmxaajd6QnVuT1ll?oc=5",
-     "at": "2026-11-12 17:00",
-     "ts": 1794470400.0,
-     "via": "Google 뉴스 RSS",
-     "query": "증권신고서 정정 요구 금감원"
-    },
-    {
-     "title": "공모 전부터 '큰손' 잡는다···코너스톤에 달라지는 IPO 셈법",
-     "press": "뉴스웨이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMQnFSWjhyWHAyNU0wd1BQS0R2cGFFTGZKSjZxZmR0YUc1ZlZqUndlVDlkaWk1UE5WdXc3bEp2LWFoWVk5Z3dyazhMNmZnbGw5bER1QnEzMV9BdGZfOG85YmRfSmtRZHRILXc?oc=5",
-     "at": "2026-11-12 17:00",
-     "ts": 1794470400.0,
-     "via": "Google 뉴스 RSS",
-     "query": "공모가 산정 주관사 책임"
     }
    ]
   },
   "listing": {
    "label": "상장심사·상장규정",
    "items": [
+    {
+     "title": "게임업계 규제 개선 논의…AI 생성물 표시 예외부터 상장 심사까지",
+     "press": "조세금융신문",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xb1ZlQ01sVWlJczJ1V1luR1V5S3dQbUFjX1Y0VXZfYWxQclVqeHpGNXdJN19PeFdpRWVxckQtcVg0V2JoajdlakVBNm1sRGl4aGxCUmhxRmdZYW9MaWJDb0dTWQ?oc=5",
+     "at": "2026-12-08 14:40",
+     "ts": 1796708447.0,
+     "via": "Google 뉴스 RSS",
+     "query": "코스닥 상장심사 기준"
+    },
+    {
+     "title": "코스닥협회, 거래소에 “기술특례기업 시총·주가 미달 퇴출 기준 5년 유예해달라”",
+     "press": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tTmdXTGU4clhnWE1KR0hsLWp2ZjN3Q3RCcjYzb2UxaTBxand6d09NQW5aWXNtTmE4Q0ZoYjlhWXpacnFXOVd0aHo4d0huVkxlbWfSAVNBVV95cUxOaUZtZXh2cnFRdmFHeEVKWjgzazVJc3NhLTBGc3F2TTFmM2RZUkJYWVk1R0YtZUs5dkloalFLY1dzeTBTWXJwUDdzTzhROGtZSGFaWQ?oc=5",
+     "at": "2026-12-08 09:53",
+     "ts": 1796691221.0,
+     "via": "Google 뉴스 RSS",
+     "query": "상장예비심사 거래소 규정 개정"
+    },
     {
      "title": "더에스엠씨, 코스닥 상장예비심사 청구",
      "press": "스마트투데이",
@@ -305,20 +323,11 @@
     {
      "title": "‘상장 철회’까지…증시 급락에 IPO도 ‘꽁꽁’",
      "press": "KBS 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xZm5kMmJMbXlLZ1Q2amJsNjhoa05OZVJVcHctSmVCM2VOdVNUakpxdlVZeVVnczdKMXJORVdIcU00T3lXdXgzWFpDekxTazZkcHlYbVJKbzRPZG8?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fTWZrMGxSU0VWRWRHeHVOTG5OZlJrM2c4b3dvb3UyQ2M3aVFkRHBqdnN6b2ExYk5QVW12cWtDa0VXaWl4NFRLSnFXZXVaNXVYY0hJd1BhbXFMbkZ4RXo4NWY5Sjhvdw?oc=5",
      "at": "2026-12-02 19:22",
      "ts": 1796206920.0,
      "via": "Google 뉴스 RSS",
      "query": "코스닥 상장심사 기준"
-    },
-    {
-     "title": "코스닥 상폐 위기 100여개사 구제 전망…중기부, 기술특례상장 보완책도 검토",
-     "press": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjTGNwSGhrSHJOQ2pNRllmdlBPa2F0SHNJb2pHV2w4a1U0c1E0ZkF0elNXX3pyTFVUeWpRblpTUHREMG5lTEFKWEQ4cGl2UQ?oc=5",
-     "at": "2026-12-01 14:30",
-     "ts": 1796103046.0,
-     "via": "Google 뉴스 RSS",
-     "query": "상장폐지 요건 개선"
     },
     {
      "title": "이소영 장관, 코스닥 상폐 기준에 수익성 반영…100여개 기업 구제 전망",
@@ -330,15 +339,6 @@
      "query": "상장폐지 요건 개선"
     },
     {
-     "title": "코스닥 상폐 복합기준 적용·회복기간 확대에도…기특기업 구제는 ‘사각지대’",
-     "press": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40SGc0Unhwa0VMSF9ibGIycXJyTWRhcjdqWGNUT0M2dTM3VHJGX2xjWW5LS1o2NFRtN3BSRzR5R1Fwa0xLNkxDa01pSWE0aU1aZDRuMi0wU0FWN19iT2VEcFNoel8?oc=5",
-     "at": "2026-12-01 13:21",
-     "ts": 1796098878.0,
-     "via": "Google 뉴스 RSS",
-     "query": "상장폐지 요건 개선"
-    },
-    {
      "title": "\"코스닥 상폐기준에 수익 반영…시총 300억 미만 20∼30% 구제\"",
      "press": "매일경제 마켓",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XckZvZmpBY2ZwRm1LZ3p3RGw3QXFvay16X2xZZjZNMG1BTTdEd0lVbW9OcVlrUjJhMmRoZEFzMFlueHdWX1FGS3lBb0pscHY5SlE?oc=5",
@@ -346,15 +346,6 @@
      "ts": 1796091529.0,
      "via": "Google 뉴스 RSS",
      "query": "상장폐지 요건 개선"
-    },
-    {
-     "title": "이소영 장관의 적극 행정…코스닥 퇴출위기 100여곳 구제",
-     "press": "유니콘팩토리",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42LV8wMUdETXRjLXBJaXVVZVFVa3hwczFwR0s5MzNqYkRITTdLRGgyVFFETmY4bHBKbkdqOG1wV0RtSm5PeDJJTl9ObWxrQVB2MVBCT0xVSHdJMjB0OUdTby1XV3dXVTAwa1JZRg?oc=5",
-     "at": "2026-12-01 11:10",
-     "ts": 1796091037.0,
-     "via": "Google 뉴스 RSS",
-     "query": "코스닥 상장심사 기준"
     },
     {
      "title": "[범한메카텍 IPO] 소액주주 보호 약속한 이사회, 넉 달 전까지 사외이사 '0명'",
@@ -375,28 +366,46 @@
      "query": "상장폐지 요건 개선"
     },
     {
-     "title": "'흑자기업 퇴출' 막는다…한국거래소, 상장폐지 요건 완화",
-     "press": "글로벌이코노믹",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3JCWURSTmdESllJN3pocFRXUVpCMUhfOEQ5S0Voa1FjRnhFdm9oenN6OFNnTUZsbFZKRDBvWTBfMFBzOVhpSXItVU9OVlY0WGRLNmV1V0JKaXBCVTBmQXdIUHV3SmdnWUZNb3FsSjUwSlk4YklYM3V2ckFPeHBFbjNBTVVyajZ3?oc=5",
-     "at": "2026-11-29 16:19",
-     "ts": 1795936796.0,
+     "title": "한국거래소, 시총 미달 상장폐지 요건 완화",
+     "press": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5palFaRlI1UWJ2QkJhRS1WSjE0bGFUUUJLQWtkRWxxcVhsOWYzZjMzWElyLTJUaVZvVFJ5WTRKclBCcE9xLTR4LWtERQ?oc=5",
+     "at": "2026-11-29 17:00",
+     "ts": 1795939200.0,
      "via": "Google 뉴스 RSS",
      "query": "상장폐지 요건 개선"
     },
     {
-     "title": "한국거래소, 상장폐지 요건 완화…흑자기업 퇴출 막는다",
-     "press": "법치뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TZGh6WkhvWEI3d3VEeFpDZG9KRnNsLThrMzlNNUNELUFyaDUzVUR6NllTcnJSSDhaR3Q3aDMxOGRDbTdLZ2o1OWU3SGtQZUU4NUNjNXdvZE9Zb1pKWW5leGNzRnnSAWhBVV95cUxNaE1ONkltNGxNRGhIUHViVmhVSTA0YTVPTmllcVBqejBWdHNsVXdWblBvUmVycm5pV2F2N0FVU1kyX2NTNi1oTW5yWFZjZ3lPcjdpSXlZM0tOckZOcmFVX09rdXVQUlJPcg?oc=5",
-     "at": "2026-11-29 15:29",
-     "ts": 1795933798.0,
+     "title": "“코스피 30억·코스닥 10억 이상 이익 내면 상장폐지 벗어난다”",
+     "press": "마켓인",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RanVadU10Mjd0ZjVTNnZET1UwZExhTFFuMlJOSW9haGt2WVNIYUNoYWJxUVB2WnJOY05VSGstTjgweGNmbG5CTjRWeWI4VlZWWGVQRmdOUnlXa20tOFNVblZzRS1ibXo2aWhnaWFlZHRieHM?oc=5",
+     "at": "2026-11-29 12:00",
+     "ts": 1795921210.0,
      "via": "Google 뉴스 RSS",
      "query": "상장폐지 요건 개선"
+    },
+    {
+     "title": "‘코스닥 경쟁력 강화’ 위한 발걸음…“기술특례상장 고도화·건전성 제고 뒷받침”",
+     "press": "쿠키뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nb0JuTEJ5SU9oZUVoWVpobzNoNUtKNWdKazdIMTlDY1F2UWt5SGhPYVJzTkQ3bmN6dzd0Nk1HRGVDbkVCeGlVc2JnQ0I5Z2Q1WXl4ZFhYaHZjQ0thQW9Lbm1kbw?oc=5",
+     "at": "2026-11-28 21:24",
+     "ts": 1795868655.0,
+     "via": "Google 뉴스 RSS",
+     "query": "코스닥 상장심사 기준"
     }
    ]
   },
   "supervision": {
    "label": "감독·제재",
    "items": [
+    {
+     "title": "[엠디에스코리아 IPO] 주관사 의무보유 1년 결정…매도 압력 최소화",
+     "press": "딜사이트",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5QWc2RTMyZXZWMXJ0NlhKNWQzRmdNLUZFaC1mWnFnV0VuREJfVlJMdnp1NGtfZENCd29YSFRNZHRZQm9Rdk5PclE2YjZyUlU?oc=5",
+     "at": "2026-12-08 18:20",
+     "ts": 1796721644.0,
+     "via": "Google 뉴스 RSS",
+     "query": "IPO 주관사 제재"
+    },
     {
      "title": "SK이노·SKIET 합병, 금감원 ‘삼수’ 끝 재시동…내년 2월 신주 상장",
      "press": "뉴스로드",
@@ -407,18 +416,9 @@
      "query": "금감원 증권신고서 심사"
     },
     {
-     "title": "뤼튼, 모건스탠리 영입해 IPO 해외 투자자 공략 : 기업·산업",
-     "press": "재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91c3ZRZEQ4TlRyOFJDS2RiMFNpLTJidFUwc29Md0hXLTlYc1NsRWZKcjV2ZXFRSm96WFhBWnpOazF3aGJCQ2VBLUZoWQ?oc=5",
-     "at": "2026-12-04 09:19",
-     "ts": 1796343541.0,
-     "via": "Google 뉴스 RSS",
-     "query": "IPO 주관사 제재"
-    },
-    {
      "title": "금감원, ‘2026년 회계법인·감사반 설명회’ 개최…내년 중점 회계이슈 점검",
-     "press": "마켓인",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRVUdCS2JVSzdDQi0wVDdDOFA4TDJzSnRnaHFwcGRTajNrMkNGZ0xDSmxZVFJmLVBGUHhIeUY2eFpFVVNKT05xQjdzOUp6RjlIR2JDLU1WeG1FbFg3dWs2el9weElSQUdoOVlBLWJxcEhhclE?oc=5",
+     "press": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZnRVc2hhanM2WXQzWWZfSDFLLTFUQ0VjVHFyRmw4dFpLVkVxcHVqY1l4OWNCTDMwUDdnWFF3SUpPdEVDcEhJeGFKdFNxUzRFN1BQRzBLcHRjOXdPMUtlSmVnZTRjNGJzeHZOYUpXdVFoc21FcWJNRHBUMUZoMDdRNw?oc=5",
      "at": "2026-12-03 06:00",
      "ts": 1796245207.0,
      "via": "Google 뉴스 RSS",
@@ -488,15 +488,6 @@
      "query": "금감원 증권신고서 심사"
     },
     {
-     "title": "[단독] 금감원, 공개매수신고서 심사 강화한다…일반주주 보호 포석",
-     "press": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xdE12djd5ODhnZEJrSm5KR2JHV0pBNzJtTjgzSkVGbUxTdkhSejVMamxwSE1NOFhrQktMZURxUFl5VUdHeDh3cElNdnRZOTVLOHc?oc=5",
-     "at": "2026-11-26 17:00",
-     "ts": 1795680000.0,
-     "via": "Google 뉴스 RSS",
-     "query": "금감원 증권신고서 심사"
-    },
-    {
      "title": "앤트로픽, IPO 주관사에 경쟁사 업무 금지 요구 : 기업·산업",
      "press": "재경일보",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BQkJ3bFNPODlIdlZLRUdxVFp3ajlCUk1Vb0Z3WFdZSEVfVDVDYk1NdEVpTFZSMk4xV0traFFhVm4yeUJJX0YyZm9Udw?oc=5",
@@ -504,6 +495,15 @@
      "ts": 1795376700.0,
      "via": "Google 뉴스 RSS",
      "query": "IPO 주관사 제재"
+    },
+    {
+     "title": "주관사 SK증권도 손 뗐다… 판타지오 169억 유증, 자동철회 시한 앞두고 좌초 위기",
+     "press": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazAyaE45NUxzQU1yWEVsdjFacUluZVNBcEQ5cmgzSXNqR2dfeTVRY0xuWHhJbTlXWjBjMzZHMUpBeVc4d3JRSm9DbWhxYmpKaURadXhkYzZZbnVvU3Y2YnZwd3lSNmQ4d0RNaEh5SWllUG56V2VYLWE1SGZVMV9yVEVyMkxiU2tr0gGcAUFVX3lxTE11a2hTcHhQOHdyUGtpQUtkZEJwdnNBQmlNVjczQzhJSWlkMk9HdGwzS3ExS0hmcmtPMXFEM21MaWxaQk5tbF9SMnpCWVNFYlJleG55aVBJdS1maTMxVC1ucTZobk9YYi1FMWRpT2g4M2M4VFp0UUo2WnlKOWVZMUxELTI5blV6U083aUdyRGNObm5tSVk1ZU5sVjBPWA?oc=5",
+     "at": "2026-11-20 17:00",
+     "ts": 1795161600.0,
+     "via": "Google 뉴스 RSS",
+     "query": "금감원 증권신고서 심사"
     },
     {
      "title": "[IPO프리즘] [케이엠에프] 지분 투자에 주관사 의무인수까지…IBK증권, 투자금 3배",
@@ -527,6 +527,13 @@
   }
  },
  "official": [
+  {
+   "title": "보험회사의 경영공시를 개선하여 시장에 대한 충실한 정보제공과 이를 통한 스스로의 위험관리 역량 강화를 유도하겠습니다",
+   "press": "금융감독원",
+   "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250376&menuNo=200218&pageIndex=1",
+   "at": "2026-12-08",
+   "via": "금융감독원 보도자료"
+  },
   {
    "title": "2025사업연도 회계법인 사업보고서 분석 결과",
    "press": "금융감독원",
@@ -563,13 +570,6 @@
    "via": "금융감독원 보도자료"
   },
   {
-   "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
-   "press": "금융위원회",
-   "link": "https://www.fsc.go.kr/no010101/88308",
-   "at": "2026-12-03",
-   "via": "금융위원회 보도자료"
-  },
-  {
    "title": "대전환위 보도참고 › 자본시장 대전환위원회 출범, 글로벌 스탠더드에 부합하고 우리 경제 위상에 걸맞는 자본시장 도약 계기 마련",
    "press": "금융위원회",
    "link": "https://www.fsc.go.kr/no010101/88306",
@@ -579,7 +579,7 @@
   {
    "title": "2026년 회계법인, 감사반 회계현안 설명회 개최",
    "press": "금융감독원",
-   "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250299&menuNo=200218&pageIndex=2",
+   "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250299&menuNo=200218&pageIndex=3",
    "at": "2026-12-03",
    "via": "금융감독원 보도자료"
   },
@@ -622,13 +622,6 @@
    "title": "합병 등 기업조직개편의 공정성을 제고하기 위한 「자본시장법 시행령」 개정안 국무회의 의결(12.1)",
    "press": "금융감독원",
    "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250125&menuNo=200218&pageIndex=3",
-   "at": "2026-12-01",
-   "via": "금융감독원 보도자료"
-  },
-  {
-   "title": "내부회계관리제도 관련 법규 적용에 유의하세요",
-   "press": "금융감독원",
-   "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250117&menuNo=200218&pageIndex=3",
    "at": "2026-12-01",
    "via": "금융감독원 보도자료"
   },
