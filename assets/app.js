@@ -40,6 +40,8 @@
     $("#ipo-stamp").innerHTML = `파이프라인 <b>${esc(d.updated)}</b>${d.price_updated ? `<br>시세 <b>${esc(d.price_updated)}</b>` : ""}`;
     const al = [];
     if (!d.dart) al.push("<b>OpenDART API 키 미설정</b> — 주요제품·재무·주요고객·자금용처는 DART 원문 링크로만 제공됩니다. 저장소 Settings → Secrets 에 <code>DART_API_KEY</code> 추가 시 자동 반영.");
+    if (d.fetch_failed_at) al.push(`<b>${esc(d.fetch_failed_at)} 수집 실패</b> — 소스 접속이 차단되어 ${esc(d.updated)} 기준 데이터를 유지 중입니다.`);
+    if (d.kind_stale && Object.keys(d.kind_stale).length) al.push(`<b>KIND 일시 차단</b> — 이번 회차에 거래소 서버가 접속을 거부해 직전 성공 수집분을 표시합니다 (${Object.values(d.kind_stale).map(esc).join(", ")} 기준). 다음 회차에 자동 재시도합니다.`);
     if (!d.kind_ok) al.push("<b>KIND 화면 수집 실패</b> — 거래소 측 차단 또는 화면 구조 변경 가능. 상장법인 목록 기반 대체값만 표시됩니다.");
     $("#ipo-alert").innerHTML = al.map((a) => `<div class="alert">${a}</div>`).join("");
 

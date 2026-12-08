@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import os
 import re
+import time
 from datetime import datetime
 
 from common import Status, clean, get, load, now_kst, save, session, stamp, to_num, write_status
@@ -249,12 +250,14 @@ def kind_details(e: dict):
             # 심사 진행 중이면 결과가 바뀔 수 있으므로 매 회차 재조회
             if ck not in KCACHE or e.get("review_result", "") in ("", "심사중"):
                 KCACHE[ck] = kind.review_detail(rid)
+                time.sleep(0.6)
             e["kind_review_detail"] = KCACHE[ck]
         ids = e.pop("_kind_listing_ids", None)
         if ids:
             ck = f"listing:{ids[0]}:{ids[1]}"
             if ck not in KCACHE:
                 KCACHE[ck] = kind.listing_detail(ids[0], ids[1])
+                time.sleep(0.6)
             e["kind_listing_detail"] = KCACHE[ck]
     except Exception as ex:  # noqa: BLE001
         e["notes"].append(f"KIND 상세 조회 실패: {clean(ex)[:100]}")
@@ -432,10 +435,18 @@ def main():
     priced = sum(1 for e in ents if e.get("price"))
     st.ok("네이버 증권 시세", f"{priced}개 종목")
 
+    if not ents:
+        prev = load("ipo.json")
+        if prev and prev.get("items"):
+            prev["fetch_failed_at"] = stamp()
+            save("ipo.json", prev)
+            write_status("ipo", st.dump())
+            print("ipo: 전체 수집 실패 → 직전 데이터 유지")
+            return
     counts = {}
     for e in ents:
         counts[e["stage"]] = counts.get(e["stage"], 0) + 1
-    save("ipo.json", {"updated": stamp(), "kind_ok": kind_ok, "dart": bool(dart), "counts": counts, "items": ents})
+    save("ipo.json", {"updated": stamp(), "kind_ok": kind_ok, "kind_stale": kind.STALE, "dart": bool(dart), "counts": counts, "items": ents})
     write_status("ipo", st.dump())
     print(f"ipo: {len(ents)} companies {counts}")
 

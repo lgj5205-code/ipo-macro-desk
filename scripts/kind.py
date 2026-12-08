@@ -18,9 +18,11 @@ from datetime import timedelta
 import pandas as pd
 from bs4 import BeautifulSoup
 
-from common import Status, clean, get, now_kst, post, session
+from common import Status, clean, get, load, now_kst, post, save, session, stamp
 
 BASE = "https://kind.krx.co.kr"
+from common import DATA  # noqa: E402
+DATA_CSV = DATA / "kind_corp_list.csv"
 DEBUG = os.environ.get("KIND_DEBUG") == "1"
 
 PAGES = {
@@ -136,7 +138,25 @@ def _parse_table(html: str) -> list[dict]:
     return rows
 
 
+STALE: dict = {}
+
+
 def fetch_page(key: str, st: Status, months: int = 12) -> list[dict]:
+    """KIND 화면 수집. 차단(403 등) 시 직전 성공분을 재사용하고 그 사실을 기록."""
+    cache = load("kind_rows.json", {}) or {}
+    rows = _fetch_page(key, st, months)
+    if rows:
+        cache[key] = {"at": stamp(), "rows": rows}
+        save("kind_rows.json", cache)
+        return rows
+    if key in cache:
+        STALE[key] = cache[key]["at"]
+        st.ok(f"KIND {PAGES[key]['label']} (직전 성공분 재사용)", f"{len(cache[key]['rows'])}건 · 수집시각 {cache[key]['at']}")
+        return cache[key]["rows"]
+    return []
+
+
+def _fetch_page(key: str, st: Status, months: int = 12) -> list[dict]:
     cfg = PAGES[key]
     s = session(referer=BASE + "/")
     url_main = f"{BASE}{cfg['path']}?method={cfg['main']}"
@@ -188,8 +208,19 @@ def fetch_page(key: str, st: Status, months: int = 12) -> list[dict]:
 
 
 def corp_list(st: Status) -> pd.DataFrame | None:
-    """상장법인 목록: 회사명·종목코드·업종·주요제품·상장일."""
+    """상장법인 목록: 회사명·종목코드·업종·주요제품·상장일. 실패 시 직전 저장본 사용."""
     url = f"{BASE}/corpgeneral/corpList.do?method=download&searchType=13"
+    df = _corp_list(st, url)
+    if df is not None:
+        df.to_csv(DATA_CSV, index=False)
+        return df
+    if DATA_CSV.exists():
+        st.ok("KIND 상장법인 목록 (직전 저장본)", "")
+        return pd.read_csv(DATA_CSV, dtype=str).fillna("")
+    return None
+
+
+def _corp_list(st: Status, url: str):
     try:
         s = session(referer=BASE)
         r = get(s, url, timeout=60)
