@@ -3,7 +3,7 @@
 소스
 - 네이버 증권 모바일 API (KOSPI/KOSDAQ/KOSPI200)
 - Yahoo Finance chart API (해외지수, 환율, 미 국채, 원자재, VIX)
-- 네이버 금융 시장지표 (국고채 3년, 회사채 AA- 3년, CD 91일) — ECOS_API_KEY 가 있으면 한국은행 ECOS 우선
+- 네이버 증권 채권 (국고채 1·3·5·10년) — ECOS_API_KEY 가 있으면 한국은행 ECOS 우선
 """
 from __future__ import annotations
 
@@ -40,11 +40,11 @@ YAHOO = [
     ("BTC-USD", "비트코인", "가상자산", "$"),
 ]
 
-NAVER_RATES = [
-    ("IRR_GOVT03Y", "국고채 3년"),
-    ("IRR_CORP03Y", "회사채 AA- 3년"),
-    ("IRR_CD91", "CD 91일"),
-    ("IRR_CALL", "콜금리"),
+NAVER_BONDS = [
+    ("KR1YT=RR", "국고채 1년"),
+    ("KR3YT=RR", "국고채 3년"),
+    ("KR5YT=RR", "국고채 5년"),
+    ("KR10YT=RR", "국고채 10년"),
 ]
 
 # ECOS 통계코드 (한국은행 시장금리 일별 817Y002)
@@ -153,33 +153,27 @@ def ecos(s, st: Status, key: str) -> list[dict]:
 
 def naver_rates(s, st: Status) -> list[dict]:
     out = []
-    for code, name in NAVER_RATES:
-        url = f"https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd={code}&page=1"
+    for code, name in NAVER_BONDS:
+        url = f"https://m.stock.naver.com/front-api/marketIndex/prices?category=bond&reutersCode={code}&page=1"
         try:
-            r = get(s, url)
-            r.encoding = "euc-kr"
-            soup = BeautifulSoup(r.text, "lxml")
-            rows = []
-            for tr in soup.select("table tbody tr"):
-                tds = [clean(td.get_text()) for td in tr.find_all("td")]
-                if len(tds) >= 2 and to_num(tds[1]) is not None:
-                    rows.append((tds[0], to_num(tds[1])))
-            if not rows:
-                raise RuntimeError("표 파싱 실패")
-            (d0, v0) = rows[0]
-            v1 = rows[1][1] if len(rows) > 1 else None
+            rows = get(s, url).json().get("result") or []
+            vals = [(clean(r.get("localTradedAt"))[:16].replace("T", " "), to_num(r.get("closePrice"))) for r in rows]
+            vals = [v for v in vals if v[1] is not None]
+            if not vals:
+                raise RuntimeError("빈 응답")
+            (d0, v0) = vals[0]
+            v1 = vals[1][1] if len(vals) > 1 else None
             out.append({
                 "name": name, "group": "국내 금리", "unit": "%", "value": v0,
                 "chg": round((v0 - v1) * 100, 1) if v1 is not None else None, "chg_unit": "bp",
-                "pct": None, "asof": d0.replace(".", "-"),
-                "source": "네이버 금융(금융투자협회 고시 기반)",
-                "url": f"https://finance.naver.com/marketindex/interestDetail.naver?marketindexCd={code}",
-                "spark": [v for _, v in reversed(rows)],
+                "pct": None, "asof": d0, "source": "네이버 증권(채권)",
+                "url": f"https://m.stock.naver.com/marketindex/bond/{code}",
+                "spark": [v for _, v in reversed(vals)],
             })
         except Exception as e:  # noqa: BLE001
-            st.fail(f"네이버 금리 {name}", e, url)
+            st.fail(f"네이버 채권 {name}", e, url)
     if out:
-        st.ok("네이버 금융 금리", f"{len(out)}건")
+        st.ok("네이버 증권 국고채 금리", f"{len(out)}건")
     return out
 
 
@@ -192,7 +186,7 @@ def main():
     rates = ecos(s, st, key) if key else []
     if not rates:
         if not key:
-            st.fail("한국은행 ECOS", "ECOS_API_KEY 미설정 → 네이버 금융 금리로 대체")
+            st.fail("한국은행 ECOS", "ECOS_API_KEY 미설정 → 네이버 증권 국고채 금리로 대체(기준금리·CD·회사채 제외)")
         rates = naver_rates(s, st)
     items += rates
     items += yahoo(session(), st)

@@ -111,10 +111,22 @@
       <div><span>희망공모가</span><b>${esc(offer.band || "–")}</b></div>
       <div><span>확정공모가</span><b>${offer.price ? won(offer.price) : offer.price_dart ? won(offer.price_dart) + " (신고서)" : "–"}</b></div>
       <div><span>공모규모</span><b>${esc(offer.amount || "–")}</b></div>
+      <div><span>수요예측</span><b>${esc(offer.bookbuilding || "–")}</b></div>
       <div><span>청약일</span><b>${esc(offer.subscription || "–")}</b></div>
       <div><span>종목코드</span><b>${esc(e.stock_code || "–")}</b></div></div>`;
 
     if (e.notes?.length) html += `<ul class="notes">${e.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
+
+    // KIND 상세
+    const kd = (obj, title) => {
+      if (!obj || (!Object.keys(obj.fields || {}).length && !(obj.tables || []).length)) return "";
+      const kvs = Object.entries(obj.fields || {});
+      return `<div class="blk"><h3>${title}<span class="src">KIND 상세 화면 · <a href="${esc(obj.url)}" target="_blank" rel="noopener">원문</a></span></h3>
+        ${kvs.length ? `<div class="kv">${kvs.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div>` : ""}
+        ${(obj.tables || []).map(miniTable).join("")}</div>`;
+    };
+    html += kd(e.kind_review_detail, "예비심사 청구 정보 (청구 당시 기재 실적 포함)");
+    html += kd(e.kind_listing_detail, "신규상장 기업 개요");
 
     // 시세
     if (p) {

@@ -54,7 +54,6 @@ def build_from_kind(book: Book, st: Status):
     review = kind.fetch_page("review", st)
     offering = kind.fetch_page("offering", st)
     merge = kind.fetch_page("merge", st)
-    pubprc = kind.fetch_page("pubprc", st)
     kurl = "https://kind.krx.co.kr/listinvstg/"
 
     for r in merge:
@@ -63,29 +62,21 @@ def build_from_kind(book: Book, st: Status):
             continue
         e = book.get(name)
         e["kind"]["합병상장"] = {k: v for k, v in r.items() if not k.startswith("_")}
-        e["listing_date"] = e.get("listing_date") or ymd(col(r, "상장일", "합병기일"))
-        e["market"] = e.get("market") or col(r, "시장", "구분")
+        e["listing_date"] = e.get("listing_date") or ymd(col(r, "합병상장일", "상장일"))
+        e["market"] = r.get("_market") or e.get("market") or ""
+        e["underwriter"] = e.get("underwriter") or col(r, "상장주선인")
+        prod = col(r, "주요제품")
+        if prod:
+            e["products"] = {"text": prod, "source": "KIND 합병상장기업 현황 '주요제품'"}
         e["industry"] = e.get("industry") or col(r, "업종")
         blob = " ".join(v for k, v in r.items() if not k.startswith("_"))
-        if is_spac(blob):
+        if is_spac(blob) or "스팩" in col(r, "상장유형") or "합병" in col(r, "상장유형"):
             e["tags"].append("스팩합병")
             e["stages"].append("스팩합병")
         else:
             e["tags"].append("합병상장")
             e["stages"].append("상장완료")
         add_source(e, "KIND 합병상장기업 현황", kurl + "mergeListingCompany.do?method=searchMergeListingCompMain")
-
-    for r in pubprc:
-        name = col(r, "회사명", "기업명", "종목명")
-        if not name:
-            continue
-        e = book.get(name)
-        e["kind"]["공모가대비주가"] = {k: v for k, v in r.items() if not k.startswith("_")}
-        p = to_num(col(r, "공모가"))
-        if p:
-            e.setdefault("offer", {})["price"] = p
-        e["listing_date"] = e.get("listing_date") or ymd(col(r, "상장일"))
-        add_source(e, "KIND 공모가 대비 주가정보", kurl + "pubprcCmpStkprcByIssue.do?method=pubprcCmpStkprcByIssueMain")
 
     for r in listing:
         name = col(r, "회사명", "기업명", "종목명")
@@ -95,12 +86,24 @@ def build_from_kind(book: Book, st: Status):
         e["kind"]["신규상장"] = {k: v for k, v in r.items() if not k.startswith("_")}
         d = ymd(col(r, "상장일"))
         e["listing_date"] = d
-        e["market"] = e.get("market") or col(r, "시장", "구분")
+        e["market"] = r.get("_market") or e.get("market") or ""
         e["industry"] = e.get("industry") or col(r, "업종")
         e["underwriter"] = e.get("underwriter") or col(r, "주관사", "상장주선인")
+        e["list_type"] = col(r, "상장유형")
         p = to_num(col(r, "공모가"))
+        off = e.setdefault("offer", {})
         if p:
-            e.setdefault("offer", {})["price"] = p
+            off["price"] = p
+        amt = to_num(col(r, "공모금액"))
+        if amt:
+            off["amount"] = f"{amt / 1e5:,.1f}억원"
+        prod = col(r, "주요제품")
+        if prod:
+            e["products"] = {"text": prod, "source": "KIND 신규상장기업 현황 '주요제품'"}
+        if r.get("_ids") and len(r["_ids"]) >= 2:
+            e["_kind_listing_ids"] = r["_ids"][:2]
+        if "이전" in e["list_type"]:
+            e["tags"].append("이전상장")
         e["stages"].append("상장완료" if d and d <= TODAY else "상장예정")
         add_source(e, "KIND 신규상장기업 현황", kurl + "listingcompany.do?method=searchListingTypeMain")
 
@@ -110,6 +113,10 @@ def build_from_kind(book: Book, st: Status):
             continue
         e = book.get(name)
         e["kind"]["상장예비심사"] = {k: v for k, v in r.items() if not k.startswith("_")}
+        e["market"] = r.get("_market") or e.get("market") or ""
+        e["list_type"] = e.get("list_type") or col(r, "상장유형")
+        if r.get("_ids"):
+            e["_kind_review_id"] = r["_ids"][0]
         e["review_filed"] = ymd(col(r, "청구일", "신청일", "접수일"))
         res = col(r, "결과", "심사결과", "승인")
         e["review_result"] = res
@@ -125,7 +132,7 @@ def build_from_kind(book: Book, st: Status):
             e["stages"].append("예심승인")
         else:
             e["stages"].append("예심청구")
-        if "합병" in " ".join(v for k, v in r.items() if not k.startswith("_")) or is_spac(name):
+        if "스팩" in col(r, "상장유형") or "합병" in col(r, "상장유형") or is_spac(name):
             e["tags"].append("스팩합병")
         add_source(e, "KIND 상장예비심사기업 현황", kurl + "listinvstgcom.do?method=searchListInvstgCorpMain")
 
@@ -136,23 +143,28 @@ def build_from_kind(book: Book, st: Status):
         e = book.get(name)
         e["kind"]["공모"] = {k: v for k, v in r.items() if not k.startswith("_")}
         off = e.setdefault("offer", {})
-        p = to_num(col(r, "확정공모가", "공모가"))
+        e["market"] = r.get("_market") or e.get("market") or ""
+        e["filing_date"] = ymd(col(r, "신고서제출일"))
+        e["listing_date"] = e.get("listing_date") or ymd(col(r, "상장예정일"))
+        if col(r, "수요예측"):
+            e.setdefault("offer", {})["bookbuilding"] = col(r, "수요예측")
+        p = to_num(col(r, "확정", "공모가"))
         if p:
             off["price"] = p
         band = col(r, "희망공모가", "공모희망가")
         if band:
             off["band"] = band
-        sub = col(r, "청약일")
+        sub = col(r, "청약")
         if sub:
             off["subscription"] = sub
-        amt = col(r, "공모금액", "공모규모")
+        amt = to_num(col(r, "공모금액", "공모규모"))
         if amt:
-            off["amount"] = amt
+            off["amount"] = f"{amt / 100:,.1f}억원"
         e["underwriter"] = e.get("underwriter") or col(r, "주관사", "인수회사")
         e["stages"].append("공모진행")
         add_source(e, "KIND 공모기업 현황", kurl + "pubofrprogcom.do?method=searchPubofrProgComMain")
 
-    return bool(listing or review or offering or merge or pubprc)
+    return bool(listing or review or offering or merge)
 
 
 def build_from_corplist(book: Book, st: Status) -> dict:
@@ -225,7 +237,31 @@ ESTK_KEYS = {
 }
 
 
+KCACHE: dict = {}
+
+
+def kind_details(e: dict):
+    """KIND 상세 팝업: 예비심사 청구 당시 정보 / 신규상장 기업 개요."""
+    try:
+        rid = e.pop("_kind_review_id", None)
+        if rid:
+            ck = f"review:{rid}"
+            # 심사 진행 중이면 결과가 바뀔 수 있으므로 매 회차 재조회
+            if ck not in KCACHE or e.get("review_result", "") in ("", "심사중"):
+                KCACHE[ck] = kind.review_detail(rid)
+            e["kind_review_detail"] = KCACHE[ck]
+        ids = e.pop("_kind_listing_ids", None)
+        if ids:
+            ck = f"listing:{ids[0]}:{ids[1]}"
+            if ck not in KCACHE:
+                KCACHE[ck] = kind.listing_detail(ids[0], ids[1])
+            e["kind_listing_detail"] = KCACHE[ck]
+    except Exception as ex:  # noqa: BLE001
+        e["notes"].append(f"KIND 상세 조회 실패: {clean(ex)[:100]}")
+
+
 def enrich(e: dict, dart: Dart | None, corp_info: dict, st: Status):
+    kind_details(e)
     key = normname(e["name"])
     ci = corp_info.get(key)
     if ci:
@@ -339,6 +375,7 @@ def finalize(e: dict) -> dict:
 
 def main():
     st = Status("ipo")
+    KCACHE.update(load("kind_cache.json", {}) or {})
     book = Book()
     kind_ok = build_from_kind(book, st)
     corp_info = build_from_corplist(book, st)
@@ -375,6 +412,10 @@ def main():
             naver_price(e, ns, st)
     if dart:
         dart.flush()
+    save("kind_cache.json", dict(list(KCACHE.items())[-500:]))
+    for e in ents:
+        e.pop("_kind_review_id", None)
+        e.pop("_kind_listing_ids", None)
     ents = [finalize(e) for e in ents]
     priced = sum(1 for e in ents if e.get("price"))
     st.ok("네이버 증권 시세", f"{priced}개 종목")

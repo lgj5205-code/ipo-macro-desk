@@ -88,27 +88,26 @@ def collect(s, topics: dict, days: int, st: Status, per: int) -> dict:
 
 
 def fsc_press(s, st: Status) -> list[dict]:
-    url = "https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+    base = "https://www.fsc.go.kr"
+    url = f"{base}/no010101"
     try:
         r = get(s, url)
-        soup = BeautifulSoup(r.content, "xml")
-        out = []
-        for it in soup.find_all("item")[:60]:
-            title = clean(it.title.text if it.title else "")
-            if not REG_KEYWORDS.search(title):
+        soup = BeautifulSoup(r.text, "lxml")
+        out, seen = [], set()
+        for a in soup.select("a[href*='/no010101/']"):
+            title = clean(a.get_text(" "))
+            href = a.get("href", "")
+            if len(title) < 8 or href in seen or not REG_KEYWORDS.search(title):
                 continue
-            pub = it.pubDate.text if it.pubDate else ""
-            try:
-                at = email.utils.parsedate_to_datetime(pub).astimezone(KST).strftime("%Y-%m-%d")
-            except Exception:  # noqa: BLE001
-                at = clean(pub)[:10]
-            desc = BeautifulSoup(it.description.text if it.description else "", "lxml").get_text(" ")
-            out.append({"title": title, "press": "금융위원회", "link": clean(it.link.text if it.link else ""),
-                        "at": at, "snippet": clean(desc)[:220], "via": "금융위원회 보도자료 RSS"})
-        st.ok("금융위원회 보도자료 RSS", f"관련 {len(out)}건")
+            seen.add(href)
+            box = a.find_parent(["li", "tr", "div"])
+            m = re.search(r"\d{4}-\d{2}-\d{2}", box.get_text(" ") if box else "")
+            out.append({"title": title, "press": "금융위원회", "link": href if href.startswith("http") else base + href,
+                        "at": m.group(0) if m else "", "via": "금융위원회 보도자료"})
+        st.ok("금융위원회 보도자료", f"관련 {len(out)}건 (1페이지)", url)
         return out
     except Exception as e:  # noqa: BLE001
-        st.fail("금융위원회 보도자료 RSS", e, url)
+        st.fail("금융위원회 보도자료", e, url)
         return []
 
 

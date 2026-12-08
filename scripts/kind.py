@@ -42,12 +42,6 @@ PAGES = {
         "main": "searchMergeListingCompMain",
         "subs": ["searchMergeListingCompSub"],
     },
-    "pubprc": {
-        "label": "공모가 대비 주가정보",
-        "path": "/listinvstg/pubprcCmpStkprcByIssue.do",
-        "main": "pubprcCmpStkprcByIssueMain",
-        "subs": ["pubprcCmpStkprcByIssueSub"],
-    },
     "offering": {
         "label": "공모기업 현황",
         "path": "/listinvstg/pubofrprogcom.do",
@@ -94,33 +88,50 @@ def _method_forward(html: str) -> list[tuple[str, str]]:
 
 def _parse_table(html: str) -> list[dict]:
     soup = BeautifulSoup(html, "lxml")
-    table = None
+    best = None
     for t in soup.find_all("table"):
-        if t.find("tbody") and t.find("th"):
-            table = t
-            break
-    if table is None:
+        body = t.find("tbody")
+        if body and len(body.find_all("tr")) >= 1 and (t.get("summary") or t.find("th")):
+            n = len(body.find_all("tr"))
+            if not best or n > best[0]:
+                best = (n, t)
+    if best is None:
         return []
-    heads = [clean(th.get_text()) for th in (table.find("thead") or table).find_all("th")]
+    table = best[1]
+    body = table.find("tbody")
+    first = next((tr for tr in body.find_all("tr") if len(tr.find_all("td")) >= 2), None)
+    if first is None:
+        return []
+    ncol = len(first.find_all("td"))
+    # 헤더: 화면은 JS 로 thead 를 그리므로 table summary 속성을 우선 사용
+    summ = [clean(x) for x in re.split(r",\s*", table.get("summary", "")) if clean(x)]
+    ths = [clean(th.get_text()) for th in (table.find("thead") or table).find_all("th")]
+    if len(summ) == ncol:
+        heads = summ
+    elif len(ths) == ncol:
+        heads = ths
+    else:
+        heads = summ if len(summ) >= len(ths) else ths
     rows = []
-    for tr in table.find("tbody").find_all("tr"):
+    for tr in body.find_all("tr"):
         tds = tr.find_all("td")
         if len(tds) < 2:
             continue
         row = {}
         for i, td in enumerate(tds):
             key = heads[i] if i < len(heads) and heads[i] else f"col{i}"
-            row[key] = clean(td.get_text(" "))
-            # 회사명 셀의 onclick / title 에서 KIND 회사코드·상세키 추출
-            for tag in [td, *td.find_all(["a", "img", "span"])]:
-                oc = (tag.get("onclick") or "") + " " + (tag.get("href") or "")
-                m = re.findall(r"'([0-9A-Za-z]{4,})'", oc)
-                if m and "_ids" not in row:
-                    row["_ids"] = m
-                if tag.get("title") and key and "_title_" + key not in row:
-                    row["_title_" + key] = clean(tag.get("title"))
+            row[key] = clean(td.get("title") or td.get_text(" ")) if i == 0 else clean(td.get_text(" "))
+            img = td.find("img")
+            if img and img.get("alt") and "_market" not in row:
+                row["_market"] = clean(img.get("alt"))
+        for tag in [tr, *tr.find_all(["a", "td"])]:
+            oc = (tag.get("onclick") or "") + " " + (tag.get("href") or "")
+            m = re.findall(r"'([0-9A-Za-z]{4,})'", oc)
+            if m:
+                row["_ids"] = m
+                break
         rows.append(row)
-    if len(rows) == 1 and len(rows[0]) <= 3 and any("없" in v for v in rows[0].values() if isinstance(v, str)):
+    if len(rows) == 1 and any("없" in v for v in rows[0].values() if isinstance(v, str)):
         return []
     return rows
 
@@ -193,3 +204,46 @@ def corp_list(st: Status) -> pd.DataFrame | None:
     except Exception as e:  # noqa: BLE001
         st.fail("KIND 상장법인 목록", e, url)
         return None
+
+
+def _kv(html: str) -> dict:
+    """상세 팝업의 th/td 쌍과 표를 사전으로."""
+    soup = BeautifulSoup(html, "lxml")
+    kv, tables = {}, []
+    for tr in soup.find_all("tr"):
+        cells = tr.find_all(["th", "td"])
+        i = 0
+        while i < len(cells) - 1:
+            if cells[i].name == "th" and cells[i + 1].name == "td":
+                k, v = clean(cells[i].get_text(" ")), clean(cells[i + 1].get_text(" "))
+                if k and v and k not in kv:
+                    kv[k] = v[:400]
+                i += 2
+            else:
+                i += 1
+    for t in soup.find_all("table"):
+        if t.find("thead") and t.find("tbody"):
+            heads = [clean(x.get_text(" ")) for x in t.find("thead").find_all("th")]
+            body = [[clean(td.get_text(" ")) for td in tr.find_all(["td", "th"])] for tr in t.find("tbody").find_all("tr")]
+            body = [r for r in body if any(r)]
+            if heads and body:
+                tables.append([heads] + body[:12])
+    return {"fields": kv, "tables": tables[:3]}
+
+
+def review_detail(biz_proc_no: str) -> dict:
+    url = f"{BASE}/listinvstg/listinvstgcom.do?method=searchListInvstgCorpDetail&bizProcNo={biz_proc_no}"
+    s = session(referer=f"{BASE}/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain")
+    r = get(s, url, tries=2)
+    d = _kv(r.text)
+    d["url"] = url
+    return d
+
+
+def listing_detail(isur_cd: str, bz_procs_no: str) -> dict:
+    url = f"{BASE}/listinvstg/listcomdetail.do?method=searchListComDetailMain"
+    s = session(referer=f"{BASE}/listinvstg/listingcompany.do?method=searchListingTypeMain")
+    r = post(s, url, {"scrnGb": "new", "isurCd": isur_cd, "bzProcsNo": bz_procs_no}, tries=2)
+    d = _kv(r.text)
+    d["url"] = url
+    return d
