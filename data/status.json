@@ -1,116 +1,163 @@
 {
  "market": {
-  "updated": "2026-12-08 09:19 KST",
+  "updated": "2026-12-08 09:22 KST",
   "items": [
    {
     "source": "네이버 증권 지수",
     "ok": true,
     "note": "3건",
     "url": "",
-    "at": "2026-12-08 09:18 KST"
+    "at": "2026-12-08 09:22 KST"
    },
    {
     "source": "한국은행 ECOS",
     "ok": false,
-    "note": "ECOS_API_KEY 미설정 → 네이버 금융 금리로 대체",
+    "note": "ECOS_API_KEY 미설정 → 네이버 증권 국고채 금리로 대체(기준금리·CD·회사채 제외)",
     "url": "",
-    "at": "2026-12-08 09:18 KST"
+    "at": "2026-12-08 09:22 KST"
    },
    {
-    "source": "네이버 금리 국고채 3년",
-    "ok": false,
-    "note": "HTTP 410 https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_GOVT03Y&page=1",
-    "url": "https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_GOVT03Y&page=1",
-    "at": "2026-12-08 09:18 KST"
-   },
-   {
-    "source": "네이버 금리 회사채 AA- 3년",
-    "ok": false,
-    "note": "HTTP 410 https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CORP03Y&page=1",
-    "url": "https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CORP03Y&page=1",
-    "at": "2026-12-08 09:18 KST"
-   },
-   {
-    "source": "네이버 금리 CD 91일",
-    "ok": false,
-    "note": "HTTP 410 https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CD91&page=1",
-    "url": "https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CD91&page=1",
-    "at": "2026-12-08 09:18 KST"
-   },
-   {
-    "source": "네이버 금리 콜금리",
-    "ok": false,
-    "note": "HTTP 410 https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CALL&page=1",
-    "url": "https://finance.naver.com/marketindex/interestDailyQuote.naver?marketindexCd=IRR_CALL&page=1",
-    "at": "2026-12-08 09:19 KST"
+    "source": "네이버 증권 국고채 금리",
+    "ok": true,
+    "note": "4건",
+    "url": "",
+    "at": "2026-12-08 09:22 KST"
    },
    {
     "source": "Yahoo Finance",
     "ok": true,
     "note": "20건 / 실패 0건",
     "url": "",
-    "at": "2026-12-08 09:19 KST"
+    "at": "2026-12-08 09:22 KST"
    }
   ]
  },
  "ipo": {
-  "updated": "2026-12-08 09:18 KST",
+  "updated": "2026-12-08 09:22 KST",
   "items": [
    {
     "source": "KIND 신규상장기업 현황",
-    "ok": false,
-    "note": "결과 표가 비어 있음(차단 또는 구조 변경 가능)",
+    "ok": true,
+    "note": "101건 (최근 12개월)",
     "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-    "at": "2026-12-08 09:18 KST"
+    "at": "2026-12-08 09:21 KST"
    },
    {
     "source": "KIND 상장예비심사기업 현황",
-    "ok": false,
-    "note": "결과 표가 비어 있음(차단 또는 구조 변경 가능)",
+    "ok": true,
+    "note": "132건 (최근 12개월)",
     "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-    "at": "2026-12-08 09:18 KST"
+    "at": "2026-12-08 09:21 KST"
    },
    {
     "source": "KIND 공모기업 현황",
-    "ok": false,
-    "note": "결과 표가 비어 있음(차단 또는 구조 변경 가능)",
+    "ok": true,
+    "note": "76건 (최근 12개월)",
     "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-    "at": "2026-12-08 09:18 KST"
+    "at": "2026-12-08 09:21 KST"
    },
    {
     "source": "KIND 합병상장기업 현황(스팩합병 등)",
-    "ok": false,
-    "note": "결과 표가 비어 있음(차단 또는 구조 변경 가능)",
-    "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
-    "at": "2026-12-08 09:18 KST"
-   },
-   {
-    "source": "KIND 공모가 대비 주가정보",
     "ok": true,
-    "note": "92건 (최근 12개월)",
-    "url": "https://kind.krx.co.kr/listinvstg/pubprcCmpStkprcByIssue.do?method=pubprcCmpStkprcByIssueMain",
-    "at": "2026-12-08 09:18 KST"
+    "note": "6건 (최근 12개월)",
+    "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
+    "at": "2026-12-08 09:21 KST"
    },
    {
     "source": "KIND 상장법인 목록",
     "ok": true,
     "note": "2768개사",
     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
-    "at": "2026-12-08 09:18 KST"
+    "at": "2026-12-08 09:21 KST"
    },
    {
     "source": "OpenDART",
     "ok": false,
     "note": "DART_API_KEY 미설정 — 저장소 Secrets 에 추가 필요",
     "url": "",
-    "at": "2026-12-08 09:18 KST"
+    "at": "2026-12-08 09:21 KST"
    },
    {
     "source": "네이버 증권 시세",
     "ok": true,
-    "note": "104개 종목",
+    "note": "75개 종목",
     "url": "",
-    "at": "2026-12-08 09:18 KST"
+    "at": "2026-12-08 09:22 KST"
+   }
+  ]
+ },
+ "news": {
+  "updated": "2026-12-08 09:21 KST",
+  "items": [
+   {
+    "source": "Google 뉴스 · 경제·매크로",
+    "ok": true,
+    "note": "12건",
+    "url": "",
+    "at": "2026-12-08 09:20 KST"
+   },
+   {
+    "source": "Google 뉴스 · 증시",
+    "ok": true,
+    "note": "12건",
+    "url": "",
+    "at": "2026-12-08 09:21 KST"
+   },
+   {
+    "source": "Google 뉴스 · 부동산",
+    "ok": true,
+    "note": "12건",
+    "url": "",
+    "at": "2026-12-08 09:21 KST"
+   },
+   {
+    "source": "Google 뉴스 · IB·자본시장",
+    "ok": true,
+    "note": "12건",
+    "url": "",
+    "at": "2026-12-08 09:21 KST"
+   },
+   {
+    "source": "Google 뉴스 · 기술평가·기술특례",
+    "ok": true,
+    "note": "14건",
+    "url": "",
+    "at": "2026-12-08 09:21 KST"
+   },
+   {
+    "source": "Google 뉴스 · IPO 제도·공모",
+    "ok": true,
+    "note": "14건",
+    "url": "",
+    "at": "2026-12-08 09:21 KST"
+   },
+   {
+    "source": "Google 뉴스 · 상장심사·상장규정",
+    "ok": true,
+    "note": "14건",
+    "url": "",
+    "at": "2026-12-08 09:21 KST"
+   },
+   {
+    "source": "Google 뉴스 · 감독·제재",
+    "ok": true,
+    "note": "14건",
+    "url": "",
+    "at": "2026-12-08 09:21 KST"
+   },
+   {
+    "source": "금융위원회 보도자료",
+    "ok": true,
+    "note": "관련 0건 (1페이지)",
+    "url": "https://www.fsc.go.kr/no010101",
+    "at": "2026-12-08 09:21 KST"
+   },
+   {
+    "source": "금융감독원 보도자료",
+    "ok": true,
+    "note": "관련 0건 (1페이지)",
+    "url": "",
+    "at": "2026-12-08 09:21 KST"
    }
   ]
  }

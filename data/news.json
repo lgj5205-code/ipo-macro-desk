@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 09:11 KST",
+ "updated": "2026-12-08 09:21 KST",
  "brief": {
   "macro": {
    "label": "경제·매크로",
@@ -21,6 +21,15 @@
      "ts": 1796688000.0,
      "via": "Google 뉴스 RSS",
      "query": "소비자물가 OR 수출입동향 OR 경상수지"
+    },
+    {
+     "title": "\"미 달러, 내년 하반기까지 강세...연준 3연속 금리 인상\"",
+     "press": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZNElrM0RxNE9ZdmwwVFVNSnQ1dnBqTEV5YmhuQjdyT3lDcmhKNFdUMHZIMWdLUVpNVkJNUmNIendYVUZ1U0dkRXc3OVZJcnNibF8zN1NtSFp1cXRuWFE?oc=5",
+     "at": "2026-12-08 08:53",
+     "ts": 1796687580.0,
+     "via": "Google 뉴스 RSS",
+     "query": "미 연준 OR FOMC 금리"
     },
     {
      "title": "트럼프, FOMC 사흘 앞두고 연준에 ‘대폭 금리 인하’ 압박… 물가 지표와 정면 배치",
@@ -102,15 +111,6 @@
      "ts": 1796685011.0,
      "via": "Google 뉴스 RSS",
      "query": "소비자물가 OR 수출입동향 OR 경상수지"
-    },
-    {
-     "title": "반도체 호황에 수출 1년 새 두 배…10월 경상수지 흑자 500억달러, 역대 2위",
-     "press": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10REItQk02N19pNzVjYldnVjRUcllINkdKbmY3bHh6bkNzTWY1Y1g5VzRZWjk0MkNHTTRUdzhpb0xYUW1ndmhUc04zMnp5ZmlUMXc?oc=5",
-     "at": "2026-12-08 08:10",
-     "ts": 1796685005.0,
-     "via": "Google 뉴스 RSS",
-     "query": "소비자물가 OR 수출입동향 OR 경상수지"
     }
    ]
   },
@@ -163,6 +163,15 @@
      "query": "뉴욕증시 마감"
     },
     {
+     "title": "[굿모닝 마켓] 뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감",
+     "press": "SBS Biz",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUOFVLMFNyMG5aOTF4Q1I4YW1KWUJwNkZKOFM2YzFfbFJMem5fQVdqYk55RGNtR3haNHV4QnVmUm93aXZhZkV6QjBqT2Nnby1JUHp30gFYQVVfeXFMTURERkRwQUoyYkpkWUowR2F2ZFViRVRHSmpFY2I4X3BKZ3dKMWJWMTY4QUtkakE5amhoYVpmT3VYeDhHVVV4UjBleHNfRjRvdFBLLU5PWmtILQ?oc=5",
+     "at": "2026-12-08 07:43",
+     "ts": 1796683380.0,
+     "via": "Google 뉴스 RSS",
+     "query": "뉴욕증시 마감"
+    },
+    {
      "title": "[오늘의 글로벌마켓] 뉴욕증시, 대형 기술주 급락...3대지수 하락세",
      "press": "오피니언뉴스",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RMTNBRVdyNHBqQWVORWNjMzFxSUZxQkpBdkxFV0k2czRTN3JwWC1iT0l0a2J3c2xGcUsxNkYzMlVUaXBPYUVhSFQ1dUJJNmM4bTNGQmpEWi1yMU0tdmRCcGV4RTNLeWlCTzRnY3dod3g1QQ?oc=5",
@@ -177,15 +186,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14Ul9mRmgweENQcjV1bmJDZWtTOE5ZMEc2X0hrZ2VJNmRhYzcxOC1wS1JMaEtxTU0tQ3JfdnZXMXhEdDZWX1BUSmdwSjVackN1eUc2THpiR2pUd9IBWEFVX3lxTE9Sa1N1c0ZpUnZOU3lIQk1KWFMteklBeXpOa0lMc0NwUDlxN0FsaUhtcmd5dDNpNUx0TTRCa1RTdjNsWWRIbHhfX0xUOFNFY003WlRDT0dmblc?oc=5",
      "at": "2026-12-08 07:19",
      "ts": 1796681969.0,
-     "via": "Google 뉴스 RSS",
-     "query": "뉴욕증시 마감"
-    },
-    {
-     "title": "엔비디아 내부통제, 테슬라 합병 무산에 뉴욕증시 AI·반도체 중심 하락",
-     "press": "글로벌E",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fcUU4UUN3VWM4Slp4bm1YbGdzdlBMQWZ1VnVZZzdGR2xhVG9zaFU0TTFrSHlkVmszUXg2LUM1d3FlX3AyeGRkRDFBMS1jUmhBdUJ6dFhSWkc1YW1YdVNMek9sZnh5NzZoM09V0gFvQVVfeXFMTWxpdktMZGFENDRYOVdiQ2hNWEMwUm1zbkUxQUJ1RnFJMzFTZm9BWEhLenRvamlrM1ItQV9uSU9YcjBqQXRRUWpSTEtmMVliUDZ1c2pVajRVRGNNVWV4aGdhQ3JwdkwycHB2bThMRjJB?oc=5",
-     "at": "2026-12-08 06:57",
-     "ts": 1796680622.0,
      "via": "Google 뉴스 RSS",
      "query": "뉴욕증시 마감"
     },
@@ -344,6 +344,15 @@
    "label": "IB·자본시장",
    "items": [
     {
+     "title": "폴라리스AI, 65억원 유상증자…산업 특화 AI 사업 확대",
+     "press": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqUTlMeFBadi11NFBseFM2dnZ6NXFpRnF4cktSSmMtd0RfR1lZUm1jTEZGUVNxVXRkd0xHN25yend0eGFIRm1CWTRScDNTR2F2TmRMSlJYUi1wQQ?oc=5",
+     "at": "2026-12-08 09:18",
+     "ts": 1796689091.0,
+     "via": "Google 뉴스 RSS",
+     "query": "유상증자 OR 블록딜 OR 메자닌"
+    },
+    {
      "title": "폴라리스AI, 65억원 규모 유상증자 결정…\"산업 특화 AI 강화\"",
      "press": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XVXMxVkd0dEstTC13WWdsNmswSjZWcVhBOE5KcmcxeXhDNGxlY3RiXzBPdmpMeFJwSWVxR3paak1RVm03NXM1VGpzWlhkbjdDak5JNnpYVnJwdDg0?oc=5",
@@ -425,29 +434,20 @@
      "query": "유상증자 OR 블록딜 OR 메자닌"
     },
     {
+     "title": "이수앱지스, 600억 자금 수혈…㈜이수 200억 유증·기관 대상 400억 CB 발행",
+     "press": "더바이오",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jU05nclhLMXh4cUoyenk1b1ZOUVAtOVRWOUlYM0FUYkI3dTRoaXY1YUhvWGVwdW9DTnRPN2pCdE5YOWFOcWZsQzV3WndtalFyMzNEbzhqT0dJbHVWUUxvTjV4cGJzV1dTVTBTMdIBcEFVX3lxTE11VjdSVDI2MGxUNi1Tc1hQTURMd2s5cThNeVIyZElhZjZqaWVMbzllVDFyNTViM2pXek05TW05LVhCUjVyRkNEemEyTEZXYXNoeU5ZX0dmT0lhUGtEVF9xN1QtRWZ3ZlpLbkIzRHQzenM?oc=5",
+     "at": "2026-12-07 18:05",
+     "ts": 1796634307.0,
+     "via": "Google 뉴스 RSS",
+     "query": "유상증자 OR 블록딜 OR 메자닌"
+    },
+    {
      "title": "폴라리스AI, 65억원 유상증자…㈜폴라리스세원에 제3자배정",
      "press": "연합뉴스",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vNmlXaDhDWFNoNFdrQ2tLcFVwemlNWC1LaFlsdHlQMUpza1lXVWRsbjRiN3dQR1NVY3lQbEl3UXRnWWdiUUVXbEptUUFwLXdjVmhKOHNNc0tGdW_SAWBBVV95cUxPUWZGQVNyVjlzX0VaV3Rnc0FDWkhtUXgzeUxGa3ZqdlpJZTdzS1dBdUowbEl2OHFobldFRWZlOGJlUkNPYW4tQ3ZIVXlvZ3lYcHF2MWgyS1FYMlYtcGxRaTk?oc=5",
      "at": "2026-12-07 17:53",
      "ts": 1796633611.0,
-     "via": "Google 뉴스 RSS",
-     "query": "유상증자 OR 블록딜 OR 메자닌"
-    },
-    {
-     "title": "폴라리스AI, 최대주주 폴라리스세원에 65억 원 유상증자…보통주 1,590,798주 발행",
-     "press": "파이낸스투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XUTlVNlBDQ0VOcU1QM2hCSUNUZFM5R0lIbTN3aHAyRlhnd1RRRmFWNVJlOFhaYXN5SXJYbnQ4emw4VDBRUE1QUXhCdERZbHVjejJoNnEwaFFEc0JYRTlEQUFrUjdVUm5na2hkMQ?oc=5",
-     "at": "2026-12-07 17:46",
-     "ts": 1796633189.0,
-     "via": "Google 뉴스 RSS",
-     "query": "유상증자 OR 블록딜 OR 메자닌"
-    },
-    {
-     "title": "프롬바이오, 26억 원 소액공모 유상증자 철회…신주 2,831,000주 발행 취소",
-     "press": "파이낸스투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wTGdsYW5fMGJMeThvTzduQU9JaVItelpXYzZmVDJkWDRVQTRFS09aeTExZmJlMHlmSU9uLUJXRFhtZGxzek5fTHQxc2tDQ0Q2NlpSajl6QmVCVEV2Z1JsM3hOLTFFXzRhQTdQQw?oc=5",
-     "at": "2026-12-07 17:36",
-     "ts": 1796632618.0,
      "via": "Google 뉴스 RSS",
      "query": "유상증자 OR 블록딜 OR 메자닌"
     }
