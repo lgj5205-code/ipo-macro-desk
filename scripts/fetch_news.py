@@ -16,7 +16,7 @@ from urllib.parse import quote
 
 from bs4 import BeautifulSoup
 
-from common import KST, Status, clean, get, load, now_kst, save, session, stamp
+from common import KST, Status, clean, get, load, now_kst, save, session, stamp, write_status
 
 BRIEF_TOPICS = {
     "macro": ("경제·매크로", ["한국은행 기준금리", "소비자물가 OR 수출입동향 OR 경상수지", "미 연준 OR FOMC 금리", "환율 원달러"]),
