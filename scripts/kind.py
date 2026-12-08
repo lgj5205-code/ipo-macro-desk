@@ -36,6 +36,18 @@ PAGES = {
         "main": "searchListInvstgCorpMain",
         "subs": ["searchListInvstgCorpSub"],
     },
+    "merge": {
+        "label": "합병상장기업 현황(스팩합병 등)",
+        "path": "/listinvstg/mergeListingCompany.do",
+        "main": "searchMergeListingCompMain",
+        "subs": ["searchMergeListingCompSub"],
+    },
+    "pubprc": {
+        "label": "공모가 대비 주가정보",
+        "path": "/listinvstg/pubprcCmpStkprcByIssue.do",
+        "main": "pubprcCmpStkprcByIssueMain",
+        "subs": ["pubprcCmpStkprcByIssueSub"],
+    },
     "offering": {
         "label": "공모기업 현황",
         "path": "/listinvstg/pubofrprogcom.do",
@@ -62,7 +74,22 @@ def _form_fields(html: str) -> dict:
                 fields[name] = inp.get("value", "")
         else:
             fields[name] = inp.get("value", "")
+    # 'xxxArrStr' 은 화면 JS 가 체크박스 'xxxArr' 값을 '|' 로 이어 붙여 보냄 → 전체 선택으로 재현
+    for name in list(fields):
+        if name.endswith("ArrStr"):
+            base = name[:-3]
+            vals = [i.get("value", "") for i in soup.find_all("input", attrs={"name": base})]
+            if vals:
+                fields[name] = "|".join(vals) + "|"
+            fields.pop(base, None)
     return fields
+
+
+def _method_forward(html: str) -> list[tuple[str, str]]:
+    """fnSearch 안의 method/forward 값 쌍 추출 (예: searchListingTypeSub / listingtype_sub)."""
+    pairs = re.findall(r'#method"\)\.val\("(\w+)"\);\s*\$\("#searchForm > #forward"\)\.val\("(\w+)"\)', html)
+    subs = [p for p in pairs if p[1].endswith("_sub")]
+    return subs or pairs
 
 
 def _parse_table(html: str) -> list[dict]:
@@ -100,13 +127,19 @@ def _parse_table(html: str) -> list[dict]:
 
 def fetch_page(key: str, st: Status, months: int = 12) -> list[dict]:
     cfg = PAGES[key]
-    s = session(referer=BASE + cfg["path"])
+    s = session(referer=BASE + "/")
     url_main = f"{BASE}{cfg['path']}?method={cfg['main']}"
     try:
+        try:
+            s.get(BASE + "/main.do?method=loadInitPage", timeout=25)
+        except Exception:  # noqa: BLE001
+            pass
         r = get(s, url_main)
         html = r.text
+        s.headers["Referer"] = url_main
         fields = _form_fields(html)
-        subs = list(dict.fromkeys(re.findall(r"(search\w*Sub)\b", html) + cfg["subs"]))
+        pairs = _method_forward(html) or [(m, "") for m in cfg["subs"]]
+        subs = pairs
         if DEBUG:
             print(f"[KIND {key}] fields={fields}\n subs={subs}")
         start = (now_kst() - timedelta(days=31 * months)).strftime("%Y-%m-%d")
@@ -121,10 +154,12 @@ def fetch_page(key: str, st: Status, months: int = 12) -> list[dict]:
         fields.setdefault("fromDate", start)
         fields.setdefault("toDate", end)
         last_err = None
-        for sub in subs:
+        for sub, fwd in subs:
             fields["method"] = sub
+            if fwd:
+                fields["forward"] = fwd
             try:
-                rr = post(s, BASE + cfg["path"], fields)
+                rr = post(s, BASE + cfg["path"], fields, headers={"X-Requested-With": "XMLHttpRequest"})
                 rows = _parse_table(rr.text)
                 if DEBUG:
                     print(f"[KIND {key}] {sub}: {len(rows)} rows; sample={rows[:2]}")

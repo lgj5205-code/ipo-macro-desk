@@ -53,7 +53,39 @@ def build_from_kind(book: Book, st: Status):
     listing = kind.fetch_page("listing", st)
     review = kind.fetch_page("review", st)
     offering = kind.fetch_page("offering", st)
+    merge = kind.fetch_page("merge", st)
+    pubprc = kind.fetch_page("pubprc", st)
     kurl = "https://kind.krx.co.kr/listinvstg/"
+
+    for r in merge:
+        name = col(r, "회사명", "기업명", "존속", "합병법인")
+        if not name:
+            continue
+        e = book.get(name)
+        e["kind"]["합병상장"] = {k: v for k, v in r.items() if not k.startswith("_")}
+        e["listing_date"] = e.get("listing_date") or ymd(col(r, "상장일", "합병기일"))
+        e["market"] = e.get("market") or col(r, "시장", "구분")
+        e["industry"] = e.get("industry") or col(r, "업종")
+        blob = " ".join(v for k, v in r.items() if not k.startswith("_"))
+        if is_spac(blob):
+            e["tags"].append("스팩합병")
+            e["stages"].append("스팩합병")
+        else:
+            e["tags"].append("합병상장")
+            e["stages"].append("상장완료")
+        add_source(e, "KIND 합병상장기업 현황", kurl + "mergeListingCompany.do?method=searchMergeListingCompMain")
+
+    for r in pubprc:
+        name = col(r, "회사명", "기업명", "종목명")
+        if not name:
+            continue
+        e = book.get(name)
+        e["kind"]["공모가대비주가"] = {k: v for k, v in r.items() if not k.startswith("_")}
+        p = to_num(col(r, "공모가"))
+        if p:
+            e.setdefault("offer", {})["price"] = p
+        e["listing_date"] = e.get("listing_date") or ymd(col(r, "상장일"))
+        add_source(e, "KIND 공모가 대비 주가정보", kurl + "pubprcCmpStkprcByIssue.do?method=pubprcCmpStkprcByIssueMain")
 
     for r in listing:
         name = col(r, "회사명", "기업명", "종목명")
@@ -120,7 +152,7 @@ def build_from_kind(book: Book, st: Status):
         e["stages"].append("공모진행")
         add_source(e, "KIND 공모기업 현황", kurl + "pubofrprogcom.do?method=searchPubofrProgComMain")
 
-    return bool(listing or review or offering)
+    return bool(listing or review or offering or merge or pubprc)
 
 
 def build_from_corplist(book: Book, st: Status) -> dict:
