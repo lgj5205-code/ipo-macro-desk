@@ -19,10 +19,11 @@
   }
 
   /* ---------------- 라우팅 ---------------- */
-  const VIEWS = ["ipo", "brief", "reg", "status"];
+  const VIEWS = ["home", "ipo", "brief", "reg", "status"];
   function route() {
-    const v = (location.hash || "#ipo").slice(1).split("/")[0];
-    const view = VIEWS.includes(v) ? v : "ipo";
+    const v = (location.hash || "#home").slice(1).split("/")[0];
+    const view = VIEWS.includes(v) ? v : "home";
+    window.scrollTo(0, 0);
     VIEWS.forEach((x) => { $(`#view-${x}`).hidden = x !== view; });
     document.querySelectorAll(".rail nav a").forEach((a) => a.classList.toggle("on", a.dataset.view === view));
     const id = decodeURIComponent((location.hash.split("/")[1] || ""));
@@ -278,13 +279,123 @@
       </tbody></table></div>`).join("");
   }
 
+
+  /* ---------------- 홈 ---------------- */
+  const TICK = ["코스피", "코스닥", "USD/KRW", "국고채 3년", "미 국채 10년", "S&P 500", "나스닥 종합", "WTI"];
+  const chgText = (it) => it.chg_unit === "bp"
+    ? { v: it.chg, t: `${arrow(it.chg)} ${fmt(Math.abs(it.chg ?? 0), 1)}bp` }
+    : { v: it.pct, t: it.pct != null ? `${arrow(it.pct)} ${fmt(Math.abs(it.pct))}%` : "" };
+  const findM = (name) => (DATA.market?.items || []).find((x) => x.name === name);
+  const hhmm = (at) => (at || "").slice(11, 16);
+  const isToday = (at) => (at || "").slice(0, 10) === new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  const minsAgo = (ts) => ts ? Math.round((Date.now() / 1000 - ts) / 60) : null;
+
+  function marketSentence() {
+    const parts = [];
+    const p = (nm, label = nm) => { const it = findM(nm); if (!it || it.value == null) return; const c = chgText(it); parts.push(`${label} ${fmt(it.value, it.unit === "%" ? 3 : 2)}${it.unit === "%" ? "%" : ""}(<span class="${sign(c.v)}">${c.t}</span>)`); };
+    p("코스피"); p("코스닥"); p("USD/KRW", "원/달러"); p("국고채 3년", "국고 3년"); p("미 국채 10년", "미 10년");
+    return parts.join(" · ");
+  }
+
+  function issueCard(key, sec, ai, kws, label) {
+    const items = sec?.items || [];
+    let body = "";
+    if (ai?.length) {
+      body += ai.map((line) => `<li class="ai-line">${esc(line)}</li>`).join("");
+    }
+    body += (kws || []).map((k) => `<li><details><summary><span class="kw">${esc(k.kw)} ${k.count}건</span><span class="ttl">${esc(k.title)}</span></summary>
+        <div class="rel"><div class="meta">${esc(k.press)} · ${esc(k.at)} · <a href="${esc(k.link)}" target="_blank" rel="noopener">원문 보기</a></div>
+        ${(k.related || []).length ? `<div class="meta" style="margin-top:6px">관련 기사</div><ul>${k.related.map((r) => `<li><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title)}</a> <span class="meta">${esc(r.press)} · ${esc(hhmm(r.at) || r.at)}</span></li>`).join("")}</ul>` : ""}</div></details></li>`).join("");
+    if (!body) body = items.slice(0, 3).map((n) => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span class="meta">${esc(n.press)}</span></li>`).join("") || '<li class="na">수집된 기사 없음</li>';
+    return `<div class="issue"><h3>${esc(label || sec?.label || key)}<a href="#${label ? "reg" : "brief"}">기사 ${items.length}건 →</a></h3><ul>${body}</ul></div>`;
+  }
+
+  let tlFilter = "";
+  function renderTimeline() {
+    const tl = DATA.news?.timeline || [];
+    const secs = [...new Set(tl.map((n) => n.section))];
+    $("#tl-filter").innerHTML = ["", ...secs].map((x) => `<button class="${tlFilter === x ? "on" : ""}" data-x="${esc(x)}">${esc(x || "전체")}</button>`).join("");
+    document.querySelectorAll("#tl-filter button").forEach((b) => b.onclick = () => { tlFilter = b.dataset.x; renderTimeline(); });
+    $("#home-timeline").innerHTML = tl.filter((n) => !tlFilter || n.section === tlFilter).map((n) => {
+      const m = minsAgo(n.ts);
+      return `<li><div class="t"><b>${esc(hhmm(n.at))}</b>${isToday(n.at) ? "오늘" : esc((n.at || "").slice(5, 10))}</div>
+        <div><span class="sec-tag">${esc(n.section)}</span><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a>${m != null && m < 90 ? '<span class="new">NEW</span>' : ""}
+        <div class="meta">${esc(n.press)}${m != null ? ` · ${m < 60 ? m + "분 전" : m < 1440 ? Math.round(m / 60) + "시간 전" : Math.round(m / 1440) + "일 전"}` : ""}</div></div></li>`;
+    }).join("") || '<li class="na">뉴스 데이터 없음</li>';
+  }
+
+  function renderHome() {
+    const kst = new Date(Date.now() + 9 * 3600e3);
+    $("#home-date").textContent = `${kst.getUTCFullYear()}.${kst.getUTCMonth() + 1}.${kst.getUTCDate()} (${"일월화수목금토"[kst.getUTCDay()]}) · 시황 한눈에 보기`;
+    $("#home-stamp").innerHTML = [DATA.market && `시세 <b>${esc(DATA.market.updated)}</b>`, DATA.news && `뉴스 <b>${esc(DATA.news.updated)}</b>`, DATA.ipo && `IPO <b>${esc(DATA.ipo.price_updated || DATA.ipo.updated)}</b>`].filter(Boolean).join("<br>");
+
+    // 티커
+    $("#home-ticker").innerHTML = TICK.map(findM).filter(Boolean).map((it) => { const c = chgText(it);
+      return `<a class="tk" href="${esc(it.url)}" target="_blank" rel="noopener" title="${esc(it.source)} · ${esc(it.asof)}"><span class="nm">${esc(it.name)}</span><span class="v">${fmt(it.value, it.unit === "%" ? 3 : 2)}${it.unit === "%" ? "%" : ""}</span><span class="c ${sign(c.v)}">${c.t}</span></a>`; }).join("")
+      || '<div class="tk na">시세 데이터 없음</div>';
+
+    // 이슈
+    const n = DATA.news, r = DATA.reg;
+    const hasAI = n && Object.keys(n.brief_digest || {}).length;
+    $("#digest-basis").textContent = hasAI ? "AI 요약(헤드라인 기반) + 반복 키워드 · 원문 확인 필요" : "최근 3일 헤드라인에서 반복 등장한 키워드 순 · 항목을 누르면 원문·관련 기사";
+    let issues = "";
+    const ms = marketSentence();
+    if (ms) issues += `<div class="issue" style="grid-column:1/-1;border-top-color:var(--amber)"><h3>시장 스냅샷<a href="#brief">지표 전체 →</a></h3><ul><li class="ai-line">${ms}</li></ul></div>`;
+    if (n) for (const [k, sec] of Object.entries(n.brief)) issues += issueCard(k, sec, n.brief_digest?.[k], n.brief_keywords?.[k]);
+    if (r) {
+      const merged = { items: Object.values(r.sections).flatMap((x) => x.items) };
+      const kws = Object.values(r.keywords || {}).flat().sort((a, b) => b.count - a.count).filter((k, i, arr) => arr.findIndex((x) => x.link === k.link) === i).slice(0, 4);
+      const ai = Object.values(r.digest || {}).flat().slice(0, 3);
+      issues += issueCard("reg", merged, ai, kws, "규제·상장 제도").replace('<div class="issue"', '<div class="issue" style="grid-column:1/-1;border-top-color:#5B3A7E"');
+    }
+    $("#home-issues").innerHTML = issues || '<div class="alert">뉴스 데이터가 아직 없습니다.</div>';
+    renderTimeline();
+
+    // IPO
+    const d = DATA.ipo;
+    if (d) {
+      const cnt = {}; d.items.forEach((e) => { cnt[e.stage] = (cnt[e.stage] || 0) + 1; });
+      $("#home-stages").innerHTML = ["공모진행", "예심승인", "예심청구", "상장완료", "스팩합병", "예심철회"].filter((x) => cnt[x]).map((x) => `<a href="#ipo" data-stage="${x}"><b>${cnt[x]}</b><span>${x}</span></a>`).join("");
+      document.querySelectorAll("#home-stages a").forEach((a) => a.onclick = () => { stageFilter = a.dataset.stage; setTimeout(renderIPO, 0); });
+      const today = kst.toISOString().slice(0, 10), lim = new Date(kst.getTime() + 14 * 864e5).toISOString().slice(0, 10);
+      const ev = [];
+      d.items.forEach((e) => {
+        const add = (type, raw) => { const m = (raw || "").match(/\d{4}-\d{2}-\d{2}/); if (m && m[0] >= today && m[0] <= lim) ev.push({ d: m[0], type, e }); };
+        add("수요예측", e.offer?.bookbuilding); add("청약", e.offer?.subscription);
+        if (e.stage !== "상장완료") add("상장", e.listing_date);
+      });
+      ev.sort((a, b) => a.d.localeCompare(b.d));
+      $("#home-cal").innerHTML = ev.slice(0, 10).map((x) => `<li><span><span class="ev ev-${x.type}">${x.type}</span><a href="#ipo/${encodeURIComponent(x.e.name)}">${esc(x.e.name)}</a></span><span class="d">${x.d.slice(5).replace("-", "/")}</span></li>`).join("") || '<li class="na">14일 내 예정 일정 없음</li>';
+      const recent = d.items.filter((e) => e.stage === "상장완료" && e.price?.vs_offer != null && !(e.tags || []).includes("스팩")).sort((a, b) => (b.listing_date || "").localeCompare(a.listing_date || "")).slice(0, 6);
+      $("#home-recent").innerHTML = recent.map((e) => `<li><span><a href="#ipo/${encodeURIComponent(e.name)}">${esc(e.name)}</a> <span class="meta">${esc((e.listing_date || "").slice(5))}</span></span><span class="r ${sign(e.price.vs_offer)}">${arrow(e.price.vs_offer)} ${fmt(Math.abs(e.price.vs_offer), 1)}%</span></li>`).join("") || '<li class="na">데이터 없음</li>';
+      const rv = d.items.filter((e) => e.review_filed && ["예심청구", "예심승인"].includes(e.stage)).sort((a, b) => b.review_filed.localeCompare(a.review_filed)).slice(0, 5);
+      $("#home-review").innerHTML = rv.map((e) => `<li><span><a href="#ipo/${encodeURIComponent(e.name)}">${esc(e.name)}</a> <span class="meta">${esc((e.underwriter || "").split(",")[0].replace(/\(주\)|주식회사/g, "").trim())}</span></span><span class="d">${esc(e.review_filed.slice(5).replace("-", "/"))}</span></li>`).join("");
+    }
+
+    // 규제
+    if (r) {
+      const off = (r.official || []).slice(0, 4).map((o) => ({ ...o, tag: o.press }));
+      const news = (r.timeline || []).slice(0, 5).map((o) => ({ ...o, tag: o.section }));
+      $("#home-reg").innerHTML = [...off, ...news].map((o) => `<li><span><span class="meta" style="font-weight:700;color:var(--amber)">${esc(o.tag)}</span><br><a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(String(o.title).replace(/\.?\s*금일 등록된 게시글/, ""))}</a></span><span class="d meta">${esc((o.at || "").slice(5, 10))}</span></li>`).join("");
+    }
+
+    // 상태
+    const st = DATA.status;
+    if (st) {
+      const all = Object.values(st).flatMap((v) => v.items);
+      const bad = all.filter((i) => !i.ok);
+      $("#home-status").innerHTML = `<div class="st-sum"><span class="ok-dot">● 정상 ${all.length - bad.length}</span><span class="bad-dot">✕ 실패·미설정 ${bad.length}</span></div>${bad.length ? `<div class="meta" style="margin-top:4px">${bad.slice(0, 3).map((b) => esc(b.source)).join(", ")}${bad.length > 3 ? " 외" : ""}</div>` : ""}`;
+    }
+  }
+
   /* ---------------- 부트 ---------------- */
   (async () => {
     const [ipo, market, news, reg, status] = await Promise.all(["ipo", "market", "news", "regulation", "status"].map(load));
     Object.assign(DATA, { ipo, market, news, reg, status });
     const ups = [ipo?.updated, market?.updated, news?.updated].filter(Boolean).sort();
     $("#rail-updated").textContent = ups.length ? `최근 갱신 ${ups[ups.length - 1]}` : "아직 수집 전";
-    renderIPO(); renderBrief(); renderReg(); renderStatus();
+    renderIPO(); renderBrief(); renderReg(); renderStatus(); renderHome();
+    setInterval(async () => { const [m, n2] = await Promise.all(["market", "news"].map(load)); if (m) DATA.market = m; if (n2) DATA.news = n2; renderHome(); renderBrief(); }, 5 * 60e3);
     route();
   })();
 })();

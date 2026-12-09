@@ -21,6 +21,7 @@
       </div>
     </div>
     <nav>
+      <a href="#home" data-view="home"><span class="ic">00</span>오늘의 데스크</a>
       <a href="#ipo" data-view="ipo"><span class="ic">01</span>IPO 파이프라인</a>
       <a href="#brief" data-view="brief"><span class="ic">02</span>마켓 브리핑</a>
       <a href="#reg" data-view="reg"><span class="ic">03</span>규제·가이드라인</a>
@@ -33,6 +34,51 @@
   </aside>
 
   <main id="main">
+    <!-- 홈 -->
+    <section id="view-home" class="view" hidden>
+      <header class="view-head">
+        <div>
+          <p class="eyebrow" id="home-date"></p>
+          <h1>오늘의 데스크</h1>
+        </div>
+        <div class="stamp" id="home-stamp"></div>
+      </header>
+      <div class="ticker" id="home-ticker" aria-label="주요 시장 지표"></div>
+      <div class="home-grid">
+        <div class="home-main">
+          <section class="panel">
+            <div class="panel-head"><h2>오늘의 이슈</h2><span class="meta" id="digest-basis"></span></div>
+            <div class="issue-grid" id="home-issues"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><h2><span class="live-dot" aria-hidden="true"></span>실시간 뉴스</h2>
+              <div class="seg" id="tl-filter" role="tablist"></div></div>
+            <ol class="timeline" id="home-timeline"></ol>
+          </section>
+        </div>
+        <div class="home-side">
+          <section class="panel">
+            <div class="panel-head"><h2>IPO 파이프라인</h2><a href="#ipo" class="more">전체 보기 →</a></div>
+            <div class="mini-stages" id="home-stages"></div>
+            <h3 class="sub-h">다가오는 일정 (14일)</h3>
+            <ul class="cal" id="home-cal"></ul>
+            <h3 class="sub-h">최근 상장 · 공모가 대비</h3>
+            <ul class="mini-list" id="home-recent"></ul>
+            <h3 class="sub-h">신규 예비심사 청구</h3>
+            <ul class="mini-list" id="home-review"></ul>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><h2>규제·가이드라인</h2><a href="#reg" class="more">전체 보기 →</a></div>
+            <ul class="mini-list" id="home-reg"></ul>
+          </section>
+          <section class="panel slim">
+            <div class="panel-head"><h2>데이터 상태</h2><a href="#status" class="more">상세 →</a></div>
+            <div id="home-status"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
     <!-- IPO -->
     <section id="view-ipo" class="view" hidden>
       <header class="view-head">

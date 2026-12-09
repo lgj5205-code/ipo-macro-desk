@@ -18,6 +18,7 @@ from bs4 import BeautifulSoup
 
 from common import KST, Status, clean, get, load, now_kst, save, session, stamp, write_status
 
+PER_BRIEF = 18
 BRIEF_TOPICS = {
     "macro": ("경제·매크로", ["한국은행 기준금리", "소비자물가 OR 수출입동향 OR 경상수지", "미 연준 OR FOMC 금리", "환율 원달러"]),
     "market": ("증시", ["코스피 마감", "코스닥 마감", "외국인 순매수 코스피", "뉴욕증시 마감"]),
@@ -101,7 +102,7 @@ def fsc_press(s, st: Status) -> list[dict]:
             soup = BeautifulSoup(r.text, "lxml")
             for a in soup.select("a[href*='/no010101/']"):
                 href = a.get("href", "").split("?")[0]
-                title = clean(a.get_text(" "))
+                title = clean(re.sub(r"\.?\s*금일 등록된 게시글|새 게시글|N$", "", clean(a.get_text(" "))))
                 if len(title) < 8 or href in seen:
                     continue
                 seen.add(href)
@@ -190,10 +191,62 @@ def ai_digest(sections: dict, purpose: str, st: Status) -> dict:
     return out
 
 
+STOP = set("""
+단독 종합 속보 사설 칼럼 인터뷰 포토 영상 오늘 내일 어제 올해 내년 지난해 이번 이번주 관련 대한 위해 통해 따른 위한
+가능성 전망 우려 기대 분석 확대 감소 증가 상승 하락 강세 약세 마감 출발 개장 기록 발표 공개 추진 검토 예정 결정 시장 국내 해외
+기업 정부 업계 투자 투자자 금융 경제 증시 주가 주식 지수 최대 최고 최저 역대 가운데 이후 이전 만에 대비 수준 상황 문제 필요
+""".split())
+
+
+def keyword_digest(sections: dict, top: int = 4) -> dict:
+    """AI 키가 없을 때: 섹션별 헤드라인에서 반복 등장 키워드를 뽑아 대표 기사와 묶는다(사실 생성 없음)."""
+    from collections import Counter
+
+    out = {}
+    for k, sec in sections.items():
+        items = sec["items"]
+        cnt: Counter = Counter()
+        for n in items:
+            toks = set(re.findall(r"[가-힣A-Za-z0-9·]{2,}", re.sub(r"\[.*?\]|\(.*?\)", " ", n["title"])))
+            toks = {re.sub(r"(은|는|이|가|을|를|의|에|도|로|과|와|서|에서|으로)$", "", t) for t in toks}
+            cnt.update(t for t in toks if len(t) >= 2 and t not in STOP and not t.isdigit())
+        used, res = set(), []
+        for kw, c in cnt.most_common(12):
+            if c < 2:
+                break
+            rel = [n for n in items if kw in n["title"] and n["link"] not in used]
+            if not rel:
+                continue
+            lead = rel[0]
+            used.update(n["link"] for n in rel)
+            res.append({"kw": kw, "count": c, "title": lead["title"], "press": lead["press"],
+                        "link": lead["link"], "at": lead["at"],
+                        "related": [{"title": n["title"], "press": n["press"], "link": n["link"], "at": n["at"]}
+                                    for n in rel[1:6]]})
+            if len(res) >= top:
+                break
+        out[k] = res
+    return out
+
+
+def timeline(*groups: dict, limit: int = 40) -> list[dict]:
+    seen, out = set(), []
+    for g in groups:
+        for k, sec in g.items():
+            for n in sec["items"]:
+                key = norm(n["title"])
+                if key in seen:
+                    continue
+                seen.add(key)
+                out.append({**n, "section": sec["label"]})
+    out.sort(key=lambda x: x.get("ts", 0), reverse=True)
+    return out[:limit]
+
+
 def main():
     st = Status("news")
     s = session()
-    brief = collect(s, BRIEF_TOPICS, MAX_AGE_DAYS["brief"], st, per=12)
+    brief = collect(s, BRIEF_TOPICS, MAX_AGE_DAYS["brief"], st, per=PER_BRIEF)
     reg = collect(s, REG_TOPICS, MAX_AGE_DAYS["reg"], st, per=14,
                   must=re.compile(REG_KEYWORDS.pattern + r"|금감원|금융위|거래소|감리|제재|주관"))
     official = sorted(fsc_press(s, st) + fss_press(s, st), key=lambda x: x.get("at", ""), reverse=True)
@@ -201,12 +254,16 @@ def main():
         "updated": stamp(),
         "brief": brief,
         "brief_digest": ai_digest(brief, "시장 브리핑", st),
+        "brief_keywords": keyword_digest(brief),
+        "timeline": timeline(brief),
     })
     save("regulation.json", {
         "updated": stamp(),
         "sections": reg,
         "official": official,
         "digest": ai_digest(reg, "IPO·상장·기술평가 규제 동향", st),
+        "keywords": keyword_digest(reg),
+        "timeline": timeline(reg, limit=20),
     })
     write_status("news", st.dump())
     print("news done")
