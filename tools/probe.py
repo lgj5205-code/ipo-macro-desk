@@ -1,23 +1,18 @@
-import sys
+import sys, json
 sys.path.insert(0, "scripts")
 from common import session
-from bs4 import BeautifulSoup
-s = session(referer="https://finance.naver.com/")
-for u in ["https://finance.naver.com/news/mainnews.naver",
-          "https://finance.naver.com/news/news_list.naver?mode=LSS2D&section_id=101&section_id2=258",
-          "https://m.stock.naver.com/front-api/news/category?category=mainnews&page=1&pageSize=20",
-          "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko",
-          "https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko"]:
+s = session(referer="https://m.stock.naver.com/")
+for c in ["mainnews", "flashnews", "ranknews", "market", "stock", "domestic", "world", "economy", "industry", "bond", "realestate", "ipo"]:
+    u = f"https://m.stock.naver.com/front-api/news/category?category={c}&page=1&pageSize=5"
     try:
-        r = s.get(u, timeout=25)
-        print("=====", u, r.status_code, r.headers.get("content-type"), len(r.content))
-        if "naver.com/news" in u:
-            r.encoding = "euc-kr"
-            soup = BeautifulSoup(r.text, "lxml")
-            for a in soup.select("a[href*='news_read'], a[href*='article']")[:12]:
-                p = a.find_parent(["dd", "dt", "li"])
-                print("  A", a.get("href", "")[:110], "|", " ".join(a.get_text().split())[:70], "|", " ".join((p.get_text(" ") if p else "").split())[:160])
-        else:
-            print(r.text[:1200])
+        r = s.get(u, timeout=20)
+        j = r.json()
+        res = j.get("result") or []
+        print("=====", c, r.status_code, j.get("isSuccess"), len(res) if isinstance(res, list) else type(res))
+        if res and isinstance(res, list):
+            print(json.dumps(res[0], ensure_ascii=False)[:900])
     except Exception as e:
-        print("=====", u, "ERR", e)
+        print("=====", c, "ERR", str(e)[:100])
+r = s.get("https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko", timeout=20)
+i = r.text.find("<item>")
+print("===== GBIZ item", r.text[i:i + 1800])
