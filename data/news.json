@@ -1,9 +1,63 @@
 {
- "updated": "2026-12-10 08:38 KST",
+ "updated": "2026-12-10 09:41 KST",
  "brief": {
   "macro": {
    "label": "경제·매크로",
    "items": [
+    {
+     "title": "中 11월 소비자물가 0.6% 상승-Xinhua",
+     "press": "신화망",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wVWtJMk5jc0J4R3RqVklCWlByenlmRkZCTHdfbXhZNWFxRjNoWEhZV0dVd3pKYkZyVTBSMHZOS2xEczcyWUg5THd2TnVYS2dGdFJaeENrckdXNVViZTVhZzE2WXBkMGItTl8wdm9NejdhNnM3?oc=5",
+     "at": "2026-12-10 09:34",
+     "ts": 1796862840.0,
+     "via": "Google 뉴스 RSS",
+     "query": "소비자물가 OR 수출입동향 OR 경상수지"
+    },
+    {
+     "title": "원·달러 환율, 1.8원 내린 1318.1원",
+     "press": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYjA4SjV4WnJLaENTWjFndnlJbmlRbkktUlJWdTZRdWJYUWNqa0JBWHNDQ1ZlcG0zTlNGNGV2NXZLMXNUUjBncTZuV1RRLWhoMkYzUFFXbDZOWXNrbWRtYnBfejMwcVRCSGNaaHNrUmVHbG53QVc4UnA2TDN5a0cwWWZUWUVvd9IBmgFBVV95cUxNd01EeWdPNTdXd2lJdW1sWUZuTFFsSC15Qjc0RUlLMGcwbEJZMEp2eXotYVMyT1QtUWtIU1FvNkxvYWQ1Nm9XNFdCazVmSEpvdUgxMk9RMENBOThCaHhWWFVxZVlGd0xFNU9aZHdxYkV6SzU2RkViNVRyYThDVFFRQW1Rd2tEbHFQWnFTVmpUb19qczQ4MHhzbGd3?oc=5",
+     "at": "2026-12-10 09:27",
+     "ts": 1796862420.0,
+     "via": "Google 뉴스 RSS",
+     "query": "환율 원달러"
+    },
+    {
+     "title": "달러·원 환율, FOMC 불확실성 해소에 하락…1310원대 진입",
+     "press": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Kc0YyZzZ4QklBdzlIOC01VDF2a0I4bU1takJjQWhoaHQ1dld3Um1NVDZVOVJrUE9yUU02SlRYcFBDQ2d6WE9zQUo2Q1VpNUlFOGxCQXQ4ZnZoTTA?oc=5",
+     "at": "2026-12-10 09:22",
+     "ts": 1796862169.0,
+     "via": "Google 뉴스 RSS",
+     "query": "환율 원달러"
+    },
+    {
+     "title": "美 연준, 기준금리 4.00~4.25%로 인상…내년 두 차례 추가 인상 시사",
+     "press": "대한데일리",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zUndtVm9VUVZzRWlGNFF1TUVBMkk4UVZUX08tSGZWY1FXM1AtZS13bzlROU12bzQ5Mzg0VUxmSjFRVUpmczVJV0s0TkdSV3BXTTIwQ0xTRmlxR3hmSG1yMTlQMEJIMmVBMVdr?oc=5",
+     "at": "2026-12-10 09:08",
+     "ts": 1796861334.0,
+     "via": "Google 뉴스 RSS",
+     "query": "한국은행 기준금리"
+    },
+    {
+     "title": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
+     "press": "서울경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fei1Fd0tna1hNanRZQ2hlejhHdG15RFFSY2w4dm1ZUmxEdGdqc0JGamVsaVA3LXdtRTh6aG9nbC1xbGVxWFVjektWb0JwUjhQUmFTa3FzU0xvZmd1dng4LXVjZkY?oc=5",
+     "at": "2026-12-10 08:56",
+     "ts": 1796860560.0,
+     "via": "Google 뉴스 RSS",
+     "query": "한국은행 기준금리"
+    },
+    {
+     "title": "美 연준 추가 인상에 한은 셈법 복잡…내년 1월 금통위 선택 주목",
+     "press": "파이낸셜리뷰",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PUEwwSnBON2p0eXlpOEgyWC1jR0EtcjYxbk54NFVFMVBTNmZ4ZFE0cnI2c2RpLUVpNHZQNnl5T21XVGZFYjVyZHVyWXJQY1AtMC1BS20tWFN3cHRQRjBFUUhtTjNYT0RQVVRjVWlyOEdscTU2QkE?oc=5",
+     "at": "2026-12-10 08:45",
+     "ts": 1796859916.0,
+     "via": "Google 뉴스 RSS",
+     "query": "한국은행 기준금리"
+    },
     {
      "title": "미 연준, 기준금리 0.25%p 인상…고물가 압력 지속",
      "press": "매일일보",
@@ -14,29 +68,11 @@
      "query": "미 연준 OR FOMC 금리"
     },
     {
-     "title": "美연준, 기준금리 4%대로 인상…내년 두 차례 더 시사",
-     "press": "신아일보",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iOFRhM3pRelpVbFNFUDRfWEJYd0xaamFJSWhvNUtVNU5jR2lUQ0xSbGc0NjNXdlp6ZWRDMmItZDAwNXZWMEdMaWd2WXJTMXJ2c2ZWY3hoLUtCeTZFbTExQ2p1aVFpcVUxZ2NuUkg1enc?oc=5",
-     "at": "2026-12-10 08:23",
-     "ts": 1796858636.0,
-     "via": "Google 뉴스 RSS",
-     "query": "한국은행 기준금리"
-    },
-    {
      "title": "美 기준금리 0.25%p 올리고 내년 두 번 이상 추가 인상 시사...韓도 긴축 이어갈 듯",
      "press": "생생비즈플러스",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CN0oxZF8zMGZieFJKZDJsTEpuUEtESTRZaWtSVWZXRktMMlViclAxbzU4ZWQ1MzhsSk12eDYyWXRkV1IyUU9reWRxUnlXazdLWjlCbkRDYXRYOVFDc2VoUk1jQXlncEJQenVOeQ?oc=5",
      "at": "2026-12-10 08:19",
      "ts": 1796858372.0,
-     "via": "Google 뉴스 RSS",
-     "query": "한국은행 기준금리"
-    },
-    {
-     "title": "연준 추가 인상에도 긴축 부담 완화…\"11월 주가 저점, 비AI 업종 주목\"",
-     "press": "KB Think",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zT3hxdnVTY3ZHaWdvc2RmUnNIX1B6QmhURFF2eC16RnVaLXVUZU0zT1ByMUF1bFNqTDZ1WVd5OHVYTFRqS3FiZmlTVVZzbVFEVHFLcFg5a2ZFaVRzUmozY1ducVNiWUVURlgzbTdoZ1dpdw?oc=5",
-     "at": "2026-12-10 08:14",
-     "ts": 1796858073.0,
      "via": "Google 뉴스 RSS",
      "query": "한국은행 기준금리"
     },
@@ -50,29 +86,29 @@
      "query": "한국은행 기준금리"
     },
     {
+     "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
+     "press": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
+     "at": "2026-12-10 08:09",
+     "ts": 1796857750.0,
+     "via": "Google 뉴스 RSS",
+     "query": "미 연준 OR FOMC 금리"
+    },
+    {
      "title": "원·달러 환율, 1325.5원…달러, 美 금리인상에도 약보합",
      "press": "조세일보",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qNWljV1ZBVWQ1ODBiTVV4M2FKVUpwQ2MwVlJnSFhRNmgzQzJOMWhxU1liRTV4Y0FlTjVCSGw1eDVQb002ZUdXRFloby15NGZhQ251VkJoOXM4UGZhZEhFQmJFNWpWVFpVWE1aM3pNZw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jZDdxNG5Id2cxZnEtSERqMTlkUTRSaUQ3RVEzNl9WaGRZLWhVZDhyaGhVVzBUUEQzYTY1cGc0QTBRS3hvcXZJUElhTmJjaXRMbFdORUhJeFpsVlB0THpHSWtfX0ZEZm9WTy1xbC11TzhEWmRR?oc=5",
      "at": "2026-12-10 07:55",
      "ts": 1796856957.0,
      "via": "Google 뉴스 RSS",
      "query": "환율 원달러"
     },
     {
-     "title": "미 연준, 0.25%p 금리 인상...내년 두 차례 추가 인상 시사",
-     "press": "오피니언뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wbEF5ZFU3Y1RBeFFXcmp1Q044di1RS09ubzlHcDhVMlU5TFlmbjV0cXg3RFZ2dEFiUlZRZDNhVDVkZ0x4VUpVNGZjNVpHeXB4UlV1Tm9tbXZSSnp2VVBpXy1ucThQcGRyZ0dtN2VFNTlVQQ?oc=5",
-     "at": "2026-12-10 07:48",
-     "ts": 1796856520.0,
-     "via": "Google 뉴스 RSS",
-     "query": "미 연준 OR FOMC 금리"
-    },
-    {
      "title": "한미 금리차 다시 1%p…한은·연준 “물가 2% 수렴까지 긴축”",
      "press": "뉴스로드",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fV1VBM05fT0lHNnF0aVlLNFc5SUFtdHRoa3BOdlJPckZVdXpSU05nWUFUamZ5dTJrbUljYVZBazBBaHRrR1FRUEFlX0xkcW1HYzVXRU56S19sTHlWSUNoTG8xc1N5M0xZMjhB0gFvQVVfeXFMTUtFVDJ4OGkwZlBOd1ltMmNZdW1TcUdaa0c1b25ZTnpOc3AyVmFsOFk4ZEVIZElFYXIyNC1XZ0ZIMnRGUHVnaEVPX0pROEgwN0I0ZzlKN0FVcllaRUxKRVVvc0lGYk5wVGtNd0Z5bF9z?oc=5",
-     "at": "2026-12-10 07:48",
-     "ts": 1796856516.0,
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfc9IBb0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfcw?oc=5",
+     "at": "2026-12-10 07:55",
+     "ts": 1796856933.0,
      "via": "Google 뉴스 RSS",
      "query": "한국은행 기준금리"
     },
@@ -95,15 +131,6 @@
      "query": "한국은행 기준금리"
     },
     {
-     "title": "미국 금리인상...한은, 내년에도 긴축 기조 지속할 듯",
-     "press": "스마트투데이",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNFpRY3dlVXM1Q2xYWkYwbjlqekZrazJfNHFNMTE0MmZ2SHlrcXVZb0NIWWRZamVwbG14NDBMM3dTOFU2OFFQVXNVekthd2ZlLTBJUGdpb1c5c1F1eVFJ?oc=5",
-     "at": "2026-12-10 07:31",
-     "ts": 1796855460.0,
-     "via": "Google 뉴스 RSS",
-     "query": "한국은행 기준금리"
-    },
-    {
      "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
      "press": "매일경제",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5",
@@ -119,6 +146,15 @@
      "at": "2026-12-10 07:09",
      "ts": 1796854140.0,
      "via": "Google 뉴스 RSS",
+     "query": "한국은행 기준금리"
+    },
+    {
+     "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”",
+     "press": "KBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UeHBUbHY0YXY5R1dQNzk3MUczLUZZbmViUlZIbENkV00tekE2SUlYMF9WMUtXbnRUZzgyalJGSDd1U1hqYkppX2ZNcVVPWG9QQUFFLTZYclA4UHc?oc=5",
+     "at": "2026-12-10 07:01",
+     "ts": 1796853660.0,
+     "via": "Google 뉴스 RSS",
      "query": "미 연준 OR FOMC 금리"
     },
     {
@@ -129,42 +165,6 @@
      "ts": 1796852967.0,
      "via": "Google 뉴스 RSS",
      "query": "한국은행 기준금리"
-    },
-    {
-     "title": "美연준, 금리 0.25%p 인상…내년에도 두 차례 더 올린다",
-     "press": "KBC광주방송",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiWi1OYWtQaGh0UHpIUmF6MUtoeV9vRXdJX2JEeERjOURRNEpyTXlWdnBNejVUdmtjZUdWbzVLR3kwdUJFdlJ2TUU0X2xJU0c4U1JfaUg1YThLbl9OMWptOQ?oc=5",
-     "at": "2026-12-10 06:35",
-     "ts": 1796852101.0,
-     "via": "Google 뉴스 RSS",
-     "query": "미 연준 OR FOMC 금리"
-    },
-    {
-     "title": "트럼프 압박에도‥미 연준, 기준금리 0.25%p 인상",
-     "press": "MBC 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91d1VLVEVrMHc3akcxZTZvUXhDMi1LNkozV1FsaDJ1TnZuRmtGN0pHbTFtU1NOQ282YUg3Q2NmYXV2YVBvcWJfNnhiNEtvR05naU5scVhpb1BiaGNUakRuSTB6WGpaSVlZRFdhLWgyQ1l5OWc2aTlrX2ZB0gF6QVVfeXFMT0R5N0E0Q0M3bk9xVDNUVGotckwyenM1STdINXh2TFVGcENzQi02aU5rVnRsdUl5cG1KZHVyaFowNUhKZEs1UWFka1N2UFE4MzcyOXo0bC1aOWFQQ2R2Rl9rUnFwSExMSFB3WWZBU2I3Yi1UU2ZRdFJyd1E?oc=5",
-     "at": "2026-12-10 06:12",
-     "ts": 1796850776.0,
-     "via": "Google 뉴스 RSS",
-     "query": "미 연준 OR FOMC 금리"
-    },
-    {
-     "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”",
-     "press": "KBS 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lRGE1VkxvXzJhNkt3eGhDbHE2MWtmbGdVTmxTUWZBbU52eld5SGtkODlNQmZkQ0traXQ1ZW5tV3lLcXNLa2pfYng0UHNEV0lqVWtIc1pPOUktN3M?oc=5",
-     "at": "2026-12-10 06:03",
-     "ts": 1796850180.0,
-     "via": "Google 뉴스 RSS",
-     "query": "미 연준 OR FOMC 금리"
-    },
-    {
-     "title": "美 내년에도 두 번 더 올릴 듯…한은 금리 3.75% 가나",
-     "press": "PRESS9",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DYzZCYU5yc0owNVpyaWkyaV81anlranFQLWdNU3V4QnpoLTRheEhPWDdpMDlNLU9EcmZGZVlXRTIzVTJUcF9IbE5aanBBcFpHczdrNVc4TDVnX205Z29kbUhJTF8?oc=5",
-     "at": "2026-12-10 06:01",
-     "ts": 1796850082.0,
-     "via": "Google 뉴스 RSS",
-     "query": "한국은행 기준금리"
     }
    ]
   },
@@ -173,10 +173,10 @@
    "items": [
     {
      "title": "[3분증시] ​​​​미 연준 금리 인상 여파…뉴욕증시 혼조 마감",
-     "press": "연합뉴스 한민족센터",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdGh1QVVnMnJkWVRIOF9Ya0lUREIzUFNIT25KNmNPMk03RXpUSnh0b1pBQlNvRW9mNThkMFlkU3BHeUNXNUVLQTVCUlV2cDB4eVA2SVlJbVRWdXFCR2FRenJJd0dqRmxBZFNudGQ3T016UDFM?oc=5",
+     "press": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIV3RpZkQ4R01CeXdEeXQ5RXFJSWV4RjFmVG90bkh2c3RLN3NvUXF4TGVZZk1MMWtCLXJJYnN4Qi1udmxrSUJKUk96NHRKbWRQa1l2Z3VrcExrckJCWkd6NHhoOUsxREU?oc=5",
      "at": "2026-12-10 07:59",
-     "ts": 1796857163.0,
+     "ts": 1796857140.0,
      "via": "Google 뉴스 RSS",
      "query": "뉴욕증시 마감"
     },
@@ -226,15 +226,6 @@
      "query": "뉴욕증시 마감"
     },
     {
-     "title": "뉴욕증시, 연준 금리 인상에 혼조 마감...엔비디아 2%대 상승",
-     "press": "조세일보",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ITi16ekNTdlRpT1pDemhoR2twemV5YklxMWpSSHdMd3RsMDJWc29xSzhneG9NbHROcURfOG96S3hWd24wc3F4R3Fwc2FSdTFVRXJmb2RETjg2ZGt6cW04?oc=5",
-     "at": "2026-12-10 07:35",
-     "ts": 1796855700.0,
-     "via": "Google 뉴스 RSS",
-     "query": "뉴욕증시 마감"
-    },
-    {
      "title": "뉴욕증시, ‘매파 연준’에도 보합 마감⋯반도체지수 3.3%↑·마이크론 11%↑[종합]",
      "press": "이투데이",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UMXpwdkpIUmI1TS1zN1U2LUJWMGw2Z1E3bHhqYXRnN3M1NXQ0WmlKSkUteUZhcUdwUEpPR1IzY04xZ1JUMmJPX3ZiRFQ0T3h1UUJ1Vg?oc=5",
@@ -253,6 +244,15 @@
      "query": "외국인 순매수 코스피"
     },
     {
+     "title": "금리 인상에도 버텼다…뉴욕증시 '혼조 마감'",
+     "press": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wV0k3amVDMC10LVU1bnhHRTZ6X05sTUJ3am5TMjRGQnB0cGVrb3htSXdxNjhFcVpMbEdRNERPanFqblNrOXZhamQ1Y1hSWXJGbFZJRFNhVmtRZw?oc=5",
+     "at": "2026-12-10 07:12",
+     "ts": 1796854329.0,
+     "via": "Google 뉴스 RSS",
+     "query": "뉴욕증시 마감"
+    },
+    {
      "title": "뉴욕증시, 장 막판 낙폭 만회… 나스닥 1.5% 하락 딛고 상승 마감",
      "press": "조선일보",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdpa1FycWdXcTNheXE2RkNNQzhuYUFtOURzSDNtUzBsNkNGakdEdGc2WEpKWE82Tml1NkFEME1tbFpmWnJWRjRpbGhqUWxnNDFqdVJva01mejBOZTdrVTExRXBPeW5saHVVSE9Ra3BLbzJ6VzlxOXBwak1aZmNwS0NKajJlT3ln?oc=5",
@@ -262,11 +262,29 @@
      "query": "뉴욕증시 마감"
     },
     {
-     "title": "[글로벌증시] 뉴욕증시 혼조 마감…금리인상에도 장 막판 '반등'",
-     "press": "연합뉴스 한민족센터",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTVmpuVjBDeXppbmM1VmFibTFLT3dYTWpLOUNtTExvUG9qMGxSa3VHd3lZbUUzb1p0SzJQN25XcndiQU5RQXFfQkhvdlktX0FhanFmX2dQdUprWkttSF9xNlZOZmQzUUNKNld4YTVQVWo5T3NS?oc=5",
+     "title": "[글로벌증시] 뉴욕증시 혼조 마감…금리인상에도 장 막판 ’반등’",
+     "press": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5b2FZWXluVkVCeWFhNVNmME92REN5NWFDUGJOem1EZ2lTakVXSURDN0lEZkZZLU1NeVBLZVpGTkN1WHZsMXZIdGxRYS1tbm1FVUc5Q2dHb3pvRWhScmJ3ajl4Ui1pbzg?oc=5",
      "at": "2026-12-10 06:51",
-     "ts": 1796853093.0,
+     "ts": 1796853060.0,
+     "via": "Google 뉴스 RSS",
+     "query": "뉴욕증시 마감"
+    },
+    {
+     "title": "뉴욕증시, 매파 연준에 출렁…보합권 마감",
+     "press": "KBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iaV9xOGRZR1Z4VUw0Z0VlZFhGdGt1S24teDVPaWlvU1RuU29aQm45d0s1MUZ0azZpYmx3bUpSRnhKM21hRXdETERoWDBrc2tPdG5mS210SW92dXM?oc=5",
+     "at": "2026-12-10 06:34",
+     "ts": 1796852040.0,
+     "via": "Google 뉴스 RSS",
+     "query": "뉴욕증시 마감"
+    },
+    {
+     "title": "뉴욕증시, 연준 금리 인상 충격 딛고 혼조 마감…마이크론 11%↑·MS 4%↓",
+     "press": "디지털데일리",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xMmpSdXNoRThNcGN6bzRXc2R2am9jWUFUNl8yd1BTcVNsQmNaaVo3eWhXai1ETDhMS3NiVGxJckQzb1VxX09XdENPM25YelFwLU5HLUFOekNvZXl1WFZyWGRMdDE?oc=5",
+     "at": "2026-12-10 06:33",
+     "ts": 1796851981.0,
      "via": "Google 뉴스 RSS",
      "query": "뉴욕증시 마감"
     },
@@ -276,24 +294,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iNUFtbW5rYWtJRGppYWxXdDdYelMtNVoyMUJuY2ZzcW1VOEdPNEtRXy1BanlveWUtbVk1N0FyLUtNWTd2S3ZHWHZWMlJPWWZhcHlvTQ?oc=5",
      "at": "2026-12-10 06:31",
      "ts": 1796851860.0,
-     "via": "Google 뉴스 RSS",
-     "query": "뉴욕증시 마감"
-    },
-    {
-     "title": "뉴욕증시, 연준 금리 인상에도 반등…나스닥 상승·S&P500 강보합 마감",
-     "press": "제민일보",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tWGJuci1raGE3aXE2TVZHQ1VyX2trSk9jNVBSQXRsSnNQOUtPZ3NOajJELXd2V3NaMGM3eVBadXRhS3lSNEo4VzluSDBjdlI5bjFwNDZtaF9MY2xpcjN5ZTQwUW9EZw?oc=5",
-     "at": "2026-12-10 06:22",
-     "ts": 1796851337.0,
-     "via": "Google 뉴스 RSS",
-     "query": "뉴욕증시 마감"
-    },
-    {
-     "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승",
-     "press": "서울신문",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NS0dDbm83OGtzWWFYbE9ZTzFUaUx6RTZzc0hXbGk2QUx1UElBSnlQNVZvVzhIbXBaMENhXzE2UHFWcUltUmxvZHJfQjR3UHRLWXliTHhCZ3NWTUdyckVjNXhUcjVSaHp4djV3UDZsb3VISWF5Qmd4dXQ0QVNJUQ?oc=5",
-     "at": "2026-12-10 06:10",
-     "ts": 1796850612.0,
      "via": "Google 뉴스 RSS",
      "query": "뉴욕증시 마감"
     },
@@ -325,19 +325,55 @@
      "query": "외국인 순매수 코스피"
     },
     {
-     "title": "코스피, 1%대 하락 마감…’슈퍼 목요일’ 경계감",
-     "press": "연합뉴스TV",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55WGVlMy1qRmwwYmdIUlRBYlB0czVNVWc1RXFlR0VESURlemVBMGJWaEVvVWJRMmxFYXRkSVBJRENVMU9paXVIZVRFU0ZITzROZzUyeVZ2MEZVcXdZeVFHRVFRUEkwUGc?oc=5",
+     "title": "[증시 마감] 코스피 1.27% 하락해 5,260.88 마감… 코스닥도 0.67% 내려",
+     "press": "CEO Economy",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04NGNzV1RKSHFNV1Z2U01RNUp5RDY5Zml3RzR2bm1CMlZuMWJBVUZ0dUkwalFYVmtNN0p6UXFveGk5Y1hRVFg4SFNMcWdoV05uOXFKZ2RVd04zWFdmODREdURfVQ?oc=5",
      "at": "2026-12-09 20:16",
-     "ts": 1796814960.0,
+     "ts": 1796814986.0,
      "via": "Google 뉴스 RSS",
-     "query": "코스피 마감"
+     "query": "코스닥 마감"
     }
    ]
   },
   "realestate": {
    "label": "부동산",
    "items": [
+    {
+     "title": "[CEO열전] “공격수 김종민·수비수 장원재”···메리츠증권의 투톱 시너지",
+     "press": "CNB뉴스",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSVTdtS2RrME9qNnF2UWhHMV9wV2JQcldjWGpEMXhCcDljYnJleDl6QWlmbTNaWHExUF95XzR5Q3BKWXh0T25mMDdKMlZydnhSYVVvS1JWLUF2UE1UYXZ5d0xZZ2QxNXZSTG1B?oc=5",
+     "at": "2026-12-10 09:33",
+     "ts": 1796862827.0,
+     "via": "Google 뉴스 RSS",
+     "query": "PF 부동산 리스크"
+    },
+    {
+     "title": "[데스크칼럼] 강남 집값이 떨어지면 서민은 행복한가",
+     "press": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kVFV2RFh5bkFTQldUMl9nVGVac0ZWOW1zTnBGS2JrNkRCbDBPekczamFkWFF4QjF6WEpucHVMak1WM2dIakE2YlJ0blpFYnFrWE02QnBjSENySHY3R0lLS3VIYk5fRmp0X2cwX093?oc=5",
+     "at": "2026-12-10 09:00",
+     "ts": 1796860800.0,
+     "via": "Google 뉴스 RSS",
+     "query": "아파트 매매가격 한국부동산원"
+    },
+    {
+     "title": "웰크론한텍 , 물류센터 매각으로 PF 부담 털고 中 MC 회수설비 급성장",
+     "press": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hZDFJazB5d3JoOW5SdE0yWnJHWDFEVWZZZXFBNkQ0U2JWcklDQWF6dE1qcFZlZTlnWC1hZURhU2J2RmNYVG5iNEZHZzFMWU5WbmlQa1R5T0FoUElkVmxvZzhXbU9uQm960gFuQVVfeXFMTWtrUE9uTXFJbl9na25YazNvVkEtazg3T1F5Szd3NGxuQmJSZjB6cXNiaFdJTERKWHpBZW5qZG85d0tTYjYxOEdPMG9ael84OXpaTFQxcjJKeVZBQjJfY1NWT1F6a19BV1IzSkNEVHc?oc=5",
+     "at": "2026-12-10 08:54",
+     "ts": 1796860480.0,
+     "via": "Google 뉴스 RSS",
+     "query": "PF 부동산 리스크"
+    },
+    {
+     "title": "[요즘 부동산+/㊱]집값 잡겠다더니 풍선효과만…'규제의 역설' 토허제, 폐지론 부상",
+     "press": "비즈니스플러스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iel9iWXJBQ2dwdnllcURNNlpMTkEwblA0WXVQa1RsQ0hEangyR2w4Q0lrX0o5YWg4dkxCb2taWW40MTBlcy1uZUU3Z09CMXZ4bE9mMDR5alNkSnhNRUdfNEZheEQ3c3VXN2JYNmZVMA?oc=5",
+     "at": "2026-12-10 08:36",
+     "ts": 1796859360.0,
+     "via": "Google 뉴스 RSS",
+     "query": "부동산 대책 국토교통부"
+    },
     {
      "title": "지엘리서치 “웰크론한텍, PF 리스크 해소ㆍ150억 유동성 확보”",
      "press": "이투데이",
@@ -391,15 +427,6 @@
      "ts": 1796812355.0,
      "via": "Google 뉴스 RSS",
      "query": "아파트 매매가격 한국부동산원"
-    },
-    {
-     "title": "국토교통부, 철도파업 대비 국민 이동에 불편 없도록 비상수송대책 점검",
-     "press": "OTN뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUdmVSUlkyMkpBZDJaT0h5Tnl4SU91alhnUWlIOWVVNU96aVZ3blZHRWNwZHJsXzNVN1pQS3BCZVFmRl9HOGlCTDBoUDJGcGV0M3ZFUGxEcWJ0SFF2QXpMWUFoREtzanAz?oc=5",
-     "at": "2026-12-09 19:03",
-     "ts": 1796810626.0,
-     "via": "Google 뉴스 RSS",
-     "query": "부동산 대책 국토교통부"
     },
     {
      "title": "\"공무원 1만명 온다\"… 세종시 청약 흥행",
@@ -472,39 +499,30 @@
      "ts": 1796795166.0,
      "via": "Google 뉴스 RSS",
      "query": "부동산 대책 국토교통부"
-    },
-    {
-     "title": "평택 전세 보증금 비중 1년 새 크게 늘어",
-     "press": "평택시민신문",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wS3A0eFJZcnltVThacmk3WVBxU1VoX1E1dFR4VU1BQ1ZoT2lHMmRzb0VoSWhrUmx4NmVzZVdiOFFNLU9yVVRhVXZvb0pTX3FTeUVJZ093bkNLUm9TWVNMZHBhQ29BelZ6?oc=5",
-     "at": "2026-12-09 13:25",
-     "ts": 1796790300.0,
-     "via": "Google 뉴스 RSS",
-     "query": "아파트 매매가격 한국부동산원"
-    },
-    {
-     "title": "국세청, 수도권 개발지역 등 탈세 혐의 84명 조사",
-     "press": "경인종합일보",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80dkdUWGlRVWdaZE9IVHhqV041OVlWWXY1eUxXOGt2ZUxhRjJGVE5PRm5ydW13d1BGUVVjQlMxMHZMVzJ0WmdmT21oSDNrUHBBQ19GM01hQXJ0VEhqd2o3LXphTXlZUjRXalEzNzdmWdIBckFVX3lxTE5sRXV6Uno4WDAzY0FxUjJCREdOa0dKc1pHOTItMlVHZkpwU1RkV0hyRjVkYXMycFJWTU5Qd1V4YXVLak0wQnl2c1RydnJRNkNweG1nTlBqUEZsMXVsa0tWUkpoZ2tua2RTRklyMEplSGUzUQ?oc=5",
-     "at": "2026-12-09 13:11",
-     "ts": 1796789476.0,
-     "via": "Google 뉴스 RSS",
-     "query": "부동산 대책 국토교통부"
-    },
-    {
-     "title": "\"15억 아파트, 7억까지 떨어질 수도\"…내년 폭락 전망한 전문가",
-     "press": "이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFhpaVpsWjB6TEY4dkM2RjhMeWdqTVhQY1VKNGl2MTh6VFktakZuZFphNnlFTHdHNzlyck8yOHdHSS1HdEt2S0l6UXQzU2JnQ1ZDNkpDQ29ROWh4aDNOS01nMm9VMEYtZkZ5anJDeWJ5TF9UbFhoZC1BUEpndF9hZQ?oc=5",
-     "at": "2026-12-09 13:08",
-     "ts": 1796789304.0,
-     "via": "Google 뉴스 RSS",
-     "query": "아파트 매매가격 한국부동산원"
     }
    ]
   },
   "capital": {
    "label": "IB·자본시장",
    "items": [
+    {
+     "title": "[홍콩 특징주] 中 화룬부동산, 업계 최대 규모 유상증자…25% 할인 발행에 주가 급락",
+     "press": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qN1ViNWY4djlsSVVSMlBoeVpEUFkwYkJVX1U4Y09NTGhQWWRfUjE1M0FPZHNkSm5jUTlodGJyTUswelkyRGtUY1lRNXQtazhNeFpTZmRZeks4STFf?oc=5",
+     "at": "2026-12-10 09:00",
+     "ts": 1796860800.0,
+     "via": "Google 뉴스 RSS",
+     "query": "유상증자 OR 블록딜 OR 메자닌"
+    },
+    {
+     "title": "상장폐지 피하려 회사 돈으로 유상증자…금융당국에 덜미",
+     "press": "쿠키뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zUU11SmhjVFBBWG5WczdtRmE5and6Wnl4dkdZVEZwYkxZTW9qVzVOTlNqZDEwVEVwakFrWnlxd3JNeDlOUW4yMUI4QXI3OUdCWmxuRTk1czQ2VzlMZGZZejNfTQ?oc=5",
+     "at": "2026-12-10 08:52",
+     "ts": 1796860348.0,
+     "via": "Google 뉴스 RSS",
+     "query": "유상증자 OR 블록딜 OR 메자닌"
+    },
     {
      "title": "폴라리스AI, 65억 유상증자…'버티컬 AI' 사업 확대 : 네이버 블로그",
      "press": "Naver Blog",
@@ -515,6 +533,24 @@
      "query": "유상증자 OR 블록딜 OR 메자닌"
     },
     {
+     "title": "금융감독원 , 허위 유상증자·전환사채 거래 혐의 코스닥사 전 대표 고발 의결",
+     "press": "금융계",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAteXltTkVSQTZKRkZ0RkRyNjloS3JYZzYyZHBJaDlVWmdVN0k0THlOZllYcTFacmdRaWxEeTA1X2hzc2hXWEdydVN0dGVIOTRJM3U2U0VmTWFTeU9hZV9ZNU8tUnZ3bG83dE000gFrQVVfeXFMUC15eW1ORVJBNkpGRnRGRHI2OWhLclhnNjJkcEloOVVaZ1U3STRMeU5mWVhxMVpyZ1FpbER5MDVfaHNzaFdYR3J1U3R0ZUg5NEkzdTZTRWZNYVN5T2FlX1k1Ty1Sdndsbzd0TTQ?oc=5",
+     "at": "2026-12-10 07:14",
+     "ts": 1796854446.0,
+     "via": "Google 뉴스 RSS",
+     "query": "유상증자 OR 블록딜 OR 메자닌"
+    },
+    {
+     "title": "IPO 한파에 백기 든 기업들…상장 문턱 앞에서 ‘줄유턴’",
+     "press": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONFJ3TjlMWVpHVHhoWUgycFMtSW10a1dDZks1aW01aklGcy04YW83YVR1RUdhYWNVbHNlNmVoZkdYcG1sSkJydWNwQzRmUUM4djJ2ZHg4X3Bid2xJVkN6bHZXNVV4TktGLVNpcFBfTEl4b1JsMWlTQXZScHhrcndTTFZQSEcyNjdaVGlGZjA3NTFCTE9iWGFxemJsWGg2Z1NPMEJFMnpZRjRxcXczT2Y1ZjhneDF5aUFCTkR0bHk5d0xzc1JEVU5OM01sRHRqY3VzMDAzZDItY1YtSmI4TVBENWFlWWNQZ3JSeFp4YTRJVzRLZHI3aE4yUQ?oc=5",
+     "at": "2026-12-10 07:07",
+     "ts": 1796854020.0,
+     "via": "Google 뉴스 RSS",
+     "query": "IPO 수요예측"
+    },
+    {
      "title": "회사채 ‘캡티브’ 금지 3주 앞…눌려 있던 금리 제값 찾으면 ‘채권개미’ 수익률 오른다",
      "press": "메트로신문",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRm5TWVRNTjdNSG1HVXltM18yX0czVjFMZEN4UEhzVG10cnpvdGFRY3lPQy1kWml0dkJmT3NkSnp0anhndGY1NmMyM0gwMGVvaTZKM0tCb2NSTEJKRjd4Zw?oc=5",
@@ -522,6 +558,15 @@
      "ts": 1796852930.0,
      "via": "Google 뉴스 RSS",
      "query": "회사채 수요예측"
+    },
+    {
+     "title": "[분석] 엔키화이트햇, 보안시장 성장 기대감에 나홀로 상장 'GO'",
+     "press": "알파경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQ19nTDZOeW9vdjUtN1J0dmhCYXhVR1NQblhqOVdBVDRKM0RjV1JFdlhYd0o5VkliTWlSMkpKc3hlU1VOX25xYkI0RjRqbXcwVVFXVGF2U2ZWYVJPTEdvLS1DakI3ZmVDQkNiY2Nn?oc=5",
+     "at": "2026-12-10 05:30",
+     "ts": 1796848200.0,
+     "via": "Google 뉴스 RSS",
+     "query": "공모주 청약 경쟁률"
     },
     {
      "title": "상장폐지 막으려 회사 돈 돌려막기…증선위, 허위 유상증자 전 대표 고발",
@@ -621,51 +666,6 @@
      "ts": 1796803500.0,
      "via": "Google 뉴스 RSS",
      "query": "유상증자 OR 블록딜 OR 메자닌"
-    },
-    {
-     "title": "대동, 563억원 유상증자 결정 12일 만에 M&A 검토 밝혀",
-     "press": "비즈중앙",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nMGJzVUlvczEyU1ZZeGdzbnBCT0w1dnVzZGVRU1lBbXU3WHNPRnV3YnpDQWVRQURhUm1xR3YzYS1pYmNaUUI2cVdnT1RWa3ZDa1VtVS1SQnJHYVpYbHVyamtVYS0zN3NNTll5RndPOWo?oc=5",
-     "at": "2026-12-09 16:57",
-     "ts": 1796803050.0,
-     "via": "Google 뉴스 RSS",
-     "query": "유상증자 OR 블록딜 OR 메자닌"
-    },
-    {
-     "title": "이노스페이스 공모가 43,300원 확정 이후의 기술력 검증과 시장 안착 과정",
-     "press": "블로그차트",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMi1Qc1hJMjdtc21NLXJGWDJHSkllTnhrSkpBMkdna1p3T21RX1ROUHNhckpaakhHOFRHdjdCbEk5Vk9lMzlKVlpSSG95eXFFM2NaTzg2VFNuWEVWZVBtUzVZdFBpeHFnd3pheTZEMWs2THBDZldMQ0kteFZYX1hHX3hzbGpFX2pKaF80SllYcXJQVHYtU0lUTGhiU0xXcEdDTVk5M0hXdG11ajdsM2dGMW81V3RXTDA?oc=5",
-     "at": "2026-12-09 16:49",
-     "ts": 1796802597.0,
-     "via": "Google 뉴스 RSS",
-     "query": "공모주 청약 경쟁률"
-    },
-    {
-     "title": "[장외시황] 인터엑스ㆍ다비오, 공모청약 진행",
-     "press": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rNGp3VHlRcXEzZ1FuYzA3WFZwSUZ3X3BVemcxelFMVmNDNmN4ak9rSThnTnhQRjBTTGpzWUpNTXM2RzFHbDVjSkhhajRZVjVlc2pZaw?oc=5",
-     "at": "2026-12-09 16:11",
-     "ts": 1796800260.0,
-     "via": "Google 뉴스 RSS",
-     "query": "공모주 청약 경쟁률"
-    },
-    {
-     "title": "다우기술, 회사채 2000억 발행…중앙일보 인수 앞두고 재무 시험대",
-     "press": "Daum",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KanBVaVJMenVUU25Fc1ZfQjdadmNQWUxPSllwekZaSHJKY2lkelFKQVlySmExbGdHVHVoZGVWUUc4WDJlWXdTaFBicw?oc=5",
-     "at": "2026-12-09 16:10",
-     "ts": 1796800248.0,
-     "via": "Google 뉴스 RSS",
-     "query": "회사채 수요예측"
-    },
-    {
-     "title": "서울 생애최초 특공 경쟁률 146대 1…신혼부부는 자금 부담에 부정청약까지",
-     "press": "핀포인트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90cld5akhqWVZuSWZLS3dQOGZGM1RzVEo2Q2VweEdGbktZVEhUYzBLYTZFM1JBQWl0QmJsdjQyUHgxRU1tY2ZyTk1xRlNtZG53SlAxLTdCaHNXNm9QRy1USERlS284UEhRNGYyV25qV19Oa0XSAXdBVV95cUxQV3R3NjhvaC1ScjVpVTl2T2dkam9wN1kzQkx4WFdQV0ZrN0VNYnQ5RUpwRDdONWY1bFJKV2pjOG1qYWQtb29wN2xYMW1uOXFTaWVkY2VjTlhEZm9vcWdQY21kUnBVUkhYeWJ1czlZQVo2dzlwclE2dw?oc=5",
-     "at": "2026-12-09 15:33",
-     "ts": 1796798037.0,
-     "via": "Google 뉴스 RSS",
-     "query": "공모주 청약 경쟁률"
     }
    ]
   }
@@ -676,16 +676,28 @@
    {
     "kw": "인상",
     "count": 9,
-    "title": "미 연준, 기준금리 0.25%p 인상…고물가 압력 지속",
-    "press": "매일일보",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fZ3J5UjA5TE9MbzZrcElDemc5SlVGV2ROMjN3d2x4Z3Y5cjR5MF9lcFM3aURqTnE2SE1Wa1lJT0QtUkh5QmtXWExiQ1dyelFTZ0ZFSURfZl80YVJvVzhiOWhkVy0?oc=5",
-    "at": "2026-12-10 08:24",
+    "title": "美 연준, 기준금리 4.00~4.25%로 인상…내년 두 차례 추가 인상 시사",
+    "press": "대한데일리",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zUndtVm9VUVZzRWlGNFF1TUVBMkk4UVZUX08tSGZWY1FXM1AtZS13bzlROU12bzQ5Mzg0VUxmSjFRVUpmczVJV0s0TkdSV3BXTTIwQ0xTRmlxR3hmSG1yMTlQMEJIMmVBMVdr?oc=5",
+    "at": "2026-12-10 09:08",
     "related": [
      {
-      "title": "美연준, 기준금리 4%대로 인상…내년 두 차례 더 시사",
-      "press": "신아일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iOFRhM3pRelpVbFNFUDRfWEJYd0xaamFJSWhvNUtVNU5jR2lUQ0xSbGc0NjNXdlp6ZWRDMmItZDAwNXZWMEdMaWd2WXJTMXJ2c2ZWY3hoLUtCeTZFbTExQ2p1aVFpcVUxZ2NuUkg1enc?oc=5",
-      "at": "2026-12-10 08:23"
+      "title": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
+      "press": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fei1Fd0tna1hNanRZQ2hlejhHdG15RFFSY2w4dm1ZUmxEdGdqc0JGamVsaVA3LXdtRTh6aG9nbC1xbGVxWFVjektWb0JwUjhQUmFTa3FzU0xvZmd1dng4LXVjZkY?oc=5",
+      "at": "2026-12-10 08:56"
+     },
+     {
+      "title": "美 연준 추가 인상에 한은 셈법 복잡…내년 1월 금통위 선택 주목",
+      "press": "파이낸셜리뷰",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PUEwwSnBON2p0eXlpOEgyWC1jR0EtcjYxbk54NFVFMVBTNmZ4ZFE0cnI2c2RpLUVpNHZQNnl5T21XVGZFYjVyZHVyWXJQY1AtMC1BS20tWFN3cHRQRjBFUUhtTjNYT0RQVVRjVWlyOEdscTU2QkE?oc=5",
+      "at": "2026-12-10 08:45"
+     },
+     {
+      "title": "미 연준, 기준금리 0.25%p 인상…고물가 압력 지속",
+      "press": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fZ3J5UjA5TE9MbzZrcElDemc5SlVGV2ROMjN3d2x4Z3Y5cjR5MF9lcFM3aURqTnE2SE1Wa1lJT0QtUkh5QmtXWExiQ1dyelFTZ0ZFSURfZl80YVJvVzhiOWhkVy0?oc=5",
+      "at": "2026-12-10 08:24"
      },
      {
       "title": "美 기준금리 0.25%p 올리고 내년 두 번 이상 추가 인상 시사...韓도 긴축 이어갈 듯",
@@ -694,33 +706,12 @@
       "at": "2026-12-10 08:19"
      },
      {
-      "title": "연준 추가 인상에도 긴축 부담 완화…\"11월 주가 저점, 비AI 업종 주목\"",
-      "press": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zT3hxdnVTY3ZHaWdvc2RmUnNIX1B6QmhURFF2eC16RnVaLXVUZU0zT1ByMUF1bFNqTDZ1WVd5OHVYTFRqS3FiZmlTVVZzbVFEVHFLcFg5a2ZFaVRzUmozY1ducVNiWUVURlgzbTdoZ1dpdw?oc=5",
-      "at": "2026-12-10 08:14"
-     },
-     {
       "title": "美 0.25%p 인상에 한미 금리차 1%p 한은도 긴축 유지",
       "press": "리드경제",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43UjF1RDl6amJ3Z0E5NVlqanZ1eVFXcmU2bGtHNFlPVWEwakhuRGdRX0ltV3BvWktTelFyZ2JEYmNabFZjOWJXbG9NZkpIbHBDbmV3VkZHRzNQc0VMQkUtZWF2NUpWTlVQYlBmbTVzbUw?oc=5",
       "at": "2026-12-10 08:13"
-     },
-     {
-      "title": "원·달러 환율, 1325.5원…달러, 美 금리인상에도 약보합",
-      "press": "조세일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qNWljV1ZBVWQ1ODBiTVV4M2FKVUpwQ2MwVlJnSFhRNmgzQzJOMWhxU1liRTV4Y0FlTjVCSGw1eDVQb002ZUdXRFloby15NGZhQ251VkJoOXM4UGZhZEhFQmJFNWpWVFpVWE1aM3pNZw?oc=5",
-      "at": "2026-12-10 07:55"
      }
     ]
-   },
-   {
-    "kw": "연준",
-    "count": 8,
-    "title": "한미 금리차 다시 1%p…한은·연준 “물가 2% 수렴까지 긴축”",
-    "press": "뉴스로드",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fV1VBM05fT0lHNnF0aVlLNFc5SUFtdHRoa3BOdlJPckZVdXpSU05nWUFUamZ5dTJrbUljYVZBazBBaHRrR1FRUEFlX0xkcW1HYzVXRU56S19sTHlWSUNoTG8xc1N5M0xZMjhB0gFvQVVfeXFMTUtFVDJ4OGkwZlBOd1ltMmNZdW1TcUdaa0c1b25ZTnpOc3AyVmFsOFk4ZEVIZElFYXIyNC1XZ0ZIMnRGUHVnaEVPX0pROEgwN0I0ZzlKN0FVcllaRUxKRVVvc0lGYk5wVGtNd0Z5bF9z?oc=5",
-    "at": "2026-12-10 07:48",
-    "related": []
    },
    {
     "kw": "기준금리",
@@ -732,22 +723,38 @@
     "related": []
    },
    {
-    "kw": "긴축",
+    "kw": "연준",
     "count": 6,
-    "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
-    "press": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sdFNXYVRHZG93TzBjQi1PUWhrZVFLQTIzTV93SEU4dUVvblRoa0ltQmVjZnJRZ0ZPRGJIVkgwN1ZRQm9iUGJPOWFjbFRuRmZZa1A2WnVSZkdjekHSAWBBVV95cUxPZkZpMmsybW9naVVQS3BoT2xfWVVSYjN5STZkMG41SDlheHJQRHFBaTM1R2lEc2pUWW1TUXVlcXJfZVE2dmVBQko4MTdQMWJwNW9Db2FWUk9SSW1RNUs4c2g?oc=5",
-    "at": "2026-12-10 06:49",
+    "title": "한미 금리차 다시 1%p…한은·연준 “물가 2% 수렴까지 긴축”",
+    "press": "뉴스로드",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfc9IBb0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfcw?oc=5",
+    "at": "2026-12-10 07:55",
     "related": []
+   },
+   {
+    "kw": "금리차",
+    "count": 6,
+    "title": "한·미 금리차 1.00%p로 확대…한은 다음 '호미'는 언제",
+    "press": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81SFlLTEFDMXFJWWN1U19MRTZhN1pLd2habF9Ta2pTRmd2bFBTTUdCZlNOUmdnVHJTYVZHdUpGUEpzUWVHbjNQSUVfN0xEQXN3Q0lQUFdnakhldE5VU2sxNtIBeEFVX3lxTFBCMC0wd1FvUWdDeHphYkRyYVRUNnA4N3FYODJzYWIzd1ExNjZ6UDRFOUJPb1dSblhKVElNZGFDUmI0b3MyX09QcUVrOUtBV1VtTmtMWE90S1gycjdTOFdnQlZjYXJBMGdWTFRyejNwaWVTbkhaYW5pVg?oc=5",
+    "at": "2026-12-10 07:36",
+    "related": [
+     {
+      "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
+      "press": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sdFNXYVRHZG93TzBjQi1PUWhrZVFLQTIzTV93SEU4dUVvblRoa0ltQmVjZnJRZ0ZPRGJIVkgwN1ZRQm9iUGJPOWFjbFRuRmZZa1A2WnVSZkdjekHSAWBBVV95cUxPZkZpMmsybW9naVVQS3BoT2xfWVVSYjN5STZkMG41SDlheHJQRHFBaTM1R2lEc2pUWW1TUXVlcXJfZVE2dmVBQko4MTdQMWJwNW9Db2FWUk9SSW1RNUs4c2g?oc=5",
+      "at": "2026-12-10 06:49"
+     }
+    ]
    }
   ],
   "market": [
    {
     "kw": "뉴욕증시",
-    "count": 12,
+    "count": 13,
     "title": "[3분증시] ​​​​미 연준 금리 인상 여파…뉴욕증시 혼조 마감",
-    "press": "연합뉴스 한민족센터",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdGh1QVVnMnJkWVRIOF9Ya0lUREIzUFNIT25KNmNPMk03RXpUSnh0b1pBQlNvRW9mNThkMFlkU3BHeUNXNUVLQTVCUlV2cDB4eVA2SVlJbVRWdXFCR2FRenJJd0dqRmxBZFNudGQ3T016UDFM?oc=5",
+    "press": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIV3RpZkQ4R01CeXdEeXQ5RXFJSWV4RjFmVG90bkh2c3RLN3NvUXF4TGVZZk1MMWtCLXJJYnN4Qi1udmxrSUJKUk96NHRKbWRQa1l2Z3VrcExrckJCWkd6NHhoOUsxREU?oc=5",
     "at": "2026-12-10 07:59",
     "related": [
      {
@@ -775,10 +782,10 @@
       "at": "2026-12-10 07:42"
      },
      {
-      "title": "뉴욕증시, 연준 금리 인상에 혼조 마감...엔비디아 2%대 상승",
-      "press": "조세일보",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ITi16ekNTdlRpT1pDemhoR2twemV5YklxMWpSSHdMd3RsMDJWc29xSzhneG9NbHROcURfOG96S3hWd24wc3F4R3Fwc2FSdTFVRXJmb2RETjg2ZGt6cW04?oc=5",
-      "at": "2026-12-10 07:35"
+      "title": "뉴욕증시, ‘매파 연준’에도 보합 마감⋯반도체지수 3.3%↑·마이크론 11%↑[종합]",
+      "press": "이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UMXpwdkpIUmI1TS1zN1U2LUJWMGw2Z1E3bHhqYXRnN3M1NXQ0WmlKSkUteUZhcUdwUEpPR1IzY04xZ1JUMmJPX3ZiRFQ0T3h1UUJ1Vg?oc=5",
+      "at": "2026-12-10 07:18"
      }
     ]
    },
@@ -789,15 +796,6 @@
     "press": "YTN",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YUndEOE41R1ZrVkdHeHlYb3RiX0ZneVUxcFpad0ozRHJwZUd4RE1jSVdSODFlbUVrODdJUkhHcjZjWGU5bXBRek5mWHdrX1Y1UVp2cjZ1aUhkZS13U3c?oc=5",
     "at": "2026-12-10 07:50",
-    "related": []
-   },
-   {
-    "kw": "혼조",
-    "count": 6,
-    "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승",
-    "press": "서울신문",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NS0dDbm83OGtzWWFYbE9ZTzFUaUx6RTZzc0hXbGk2QUx1UElBSnlQNVZvVzhIbXBaMENhXzE2UHFWcUltUmxvZHJfQjR3UHRLWXliTHhCZ3NWTUdyckVjNXhUcjVSaHp4djV3UDZsb3VISWF5Qmd4dXQ0QVNJUQ?oc=5",
-    "at": "2026-12-10 06:10",
     "related": []
    },
    {
@@ -821,9 +819,9 @@
       "at": "2026-12-09 22:17"
      },
      {
-      "title": "코스피, 1%대 하락 마감…’슈퍼 목요일’ 경계감",
-      "press": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55WGVlMy1qRmwwYmdIUlRBYlB0czVNVWc1RXFlR0VESURlemVBMGJWaEVvVWJRMmxFYXRkSVBJRENVMU9paXVIZVRFU0ZITzROZzUyeVZ2MEZVcXdZeVFHRVFRUEkwUGc?oc=5",
+      "title": "[증시 마감] 코스피 1.27% 하락해 5,260.88 마감… 코스닥도 0.67% 내려",
+      "press": "CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04NGNzV1RKSHFNV1Z2U01RNUp5RDY5Zml3RzR2bm1CMlZuMWJBVUZ0dUkwalFYVmtNN0p6UXFveGk5Y1hRVFg4SFNMcWdoV05uOXFKZ2RVd04zWFdmODREdURfVQ?oc=5",
       "at": "2026-12-09 20:16"
      }
     ]
@@ -831,38 +829,45 @@
   ],
   "realestate": [
    {
-    "kw": "철도파업",
+    "kw": "집값",
     "count": 3,
-    "title": "국토부, 철도파업 대비 합동회의…KTX·출퇴근 전철 수송력 우선 확보",
-    "press": "한국철도일보",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81TzNQQWRwd01YY3BISEtrbE4yVmF0WVFub0d3dkgwZVdCcDB0RXBwbFBYZWwxYk5EdnJacU9XNklRY0szRHRHVjhxTlA4MWd3Mk5SaVVWY05oSm01RkdPb3FOOEFfdm9LNGtJYmpUOHk?oc=5",
-    "at": "2026-12-09 20:36",
+    "title": "[데스크칼럼] 강남 집값이 떨어지면 서민은 행복한가",
+    "press": "아시아투데이",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kVFV2RFh5bkFTQldUMl9nVGVac0ZWOW1zTnBGS2JrNkRCbDBPekczamFkWFF4QjF6WEpucHVMak1WM2dIakE2YlJ0blpFYnFrWE02QnBjSENySHY3R0lLS3VIYk5fRmp0X2cwX093?oc=5",
+    "at": "2026-12-10 09:00",
     "related": [
      {
-      "title": "국토교통부, 철도파업 대비 국민 이동에 불편 없도록 비상수송대책 점검",
-      "press": "OTN뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUdmVSUlkyMkpBZDJaT0h5Tnl4SU91alhnUWlIOWVVNU96aVZ3blZHRWNwZHJsXzNVN1pQS3BCZVFmRl9HOGlCTDBoUDJGcGV0M3ZFUGxEcWJ0SFF2QXpMWUFoREtzanAz?oc=5",
-      "at": "2026-12-09 19:03"
+      "title": "[요즘 부동산+/㊱]집값 잡겠다더니 풍선효과만…'규제의 역설' 토허제, 폐지론 부상",
+      "press": "비즈니스플러스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iel9iWXJBQ2dwdnllcURNNlpMTkEwblA0WXVQa1RsQ0hEangyR2w4Q0lrX0o5YWg4dkxCb2taWW40MTBlcy1uZUU3Z09CMXZ4bE9mMDR5alNkSnhNRUdfNEZheEQ3c3VXN2JYNmZVMA?oc=5",
+      "at": "2026-12-10 08:36"
      },
      {
-      "title": "국토부, 철도파업 비상수송대책본부 가동…\"파업 철회해야\"",
-      "press": "파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjLVduZktQT3pQaklxOU15TFBTZ2xWRnp4a3BCNG1oVWpLLWg4UHFOSGhyVDFGRVZYRTdLVFYyazIyRDRzd0loQ0ZabWhZaWt4eDh1dTkwOUlfQQ?oc=5",
-      "at": "2026-12-09 16:45"
+      "title": "여기 집값 왜 이렇게 오르는 거야…1년 새 2억 넘게 뛴 ‘이 동네’",
+      "press": "서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxX1duOUVKSGlWX1lBV3hkMDNxX3BUamlBVEJhbUM3TXpvY1NXVVNUVDMwdVVIaGZJTnJhVTFKT2xZdDA5N3RWVENTaG84S3NxemfSAVNBVV95cUxQQnRjUy1qM1dWYjNMR1k5YUx2OFpDV1h3YUJzUDN4cndtaXJaX0xRNVVlc1lYOVN1WDJObXZEV2V1UkxnSVBpUVVQRlF6VHFBOHhEQQ?oc=5",
+      "at": "2026-12-09 19:32"
      }
     ]
    },
    {
-    "kw": "확보",
+    "kw": "웰크론한텍",
     "count": 2,
-    "title": "지엘리서치 “웰크론한텍, PF 리스크 해소ㆍ150억 유동성 확보”",
-    "press": "이투데이",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOb2V3VWFrdVRyNUhyZ05EaE1WVFp5czd5SVNHRXZsVzR5Y3pzSGVVRUtRSS1oOVloNVJ1V19laU1UUnJIT0JsbGQ4WV9rcDZ3RFJlVw?oc=5",
-    "at": "2026-12-10 08:20",
-    "related": []
+    "title": "웰크론한텍 , 물류센터 매각으로 PF 부담 털고 中 MC 회수설비 급성장",
+    "press": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hZDFJazB5d3JoOW5SdE0yWnJHWDFEVWZZZXFBNkQ0U2JWcklDQWF6dE1qcFZlZTlnWC1hZURhU2J2RmNYVG5iNEZHZzFMWU5WbmlQa1R5T0FoUElkVmxvZzhXbU9uQm960gFuQVVfeXFMTWtrUE9uTXFJbl9na25YazNvVkEtazg3T1F5Szd3NGxuQmJSZjB6cXNiaFdJTERKWHpBZW5qZG85d0tTYjYxOEdPMG9ael84OXpaTFQxcjJKeVZBQjJfY1NWT1F6a19BV1IzSkNEVHc?oc=5",
+    "at": "2026-12-10 08:54",
+    "related": [
+     {
+      "title": "지엘리서치 “웰크론한텍, PF 리스크 해소ㆍ150억 유동성 확보”",
+      "press": "이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOb2V3VWFrdVRyNUhyZ05EaE1WVFp5czd5SVNHRXZsVzR5Y3pzSGVVRUtRSS1oOVloNVJ1V19laU1UUnJIT0JsbGQ4WV9rcDZ3RFJlVw?oc=5",
+      "at": "2026-12-10 08:20"
+     }
+    ]
    },
    {
-    "kw": "리스크",
+    "kw": "유동성",
     "count": 2,
     "title": "[현장] 고금리·증시 자금 이탈에…“증권사 유동성 리스크 확대된다”",
     "press": "더리브스",
@@ -871,18 +876,18 @@
     "related": []
    },
    {
-    "kw": "부담",
+    "kw": "부동산",
     "count": 2,
-    "title": "미국 FOMC 금리…주택담보대출 고정형·변동형 차주 부담 커지나",
-    "press": "CBC뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzeEctOU14d3lvYUxPUzRTODAybE9BSnA1UnlPdjBZOFAtM1NRc251SzdXclNIOXQ5Q2R4NDhqekpoRjNJQ29WRHZwUmpnV2xfNzBDVXljM01hX1gyazhSdTZpcXBHSjZT?oc=5",
-    "at": "2026-12-10 01:10",
+    "title": "‘GTX·AIDC 호재’ 부동산 시장이 먼저 반응했다",
+    "press": "강원도민일보",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SMGRFbG1jYW9kemVRUzA3eFZNd2czQVJOS0JSZC10VzVGTVZsM3prbXBDWFNaOC1SMmZ2TnhzQVBIaFFjRDh1MmZtdTBMNjRlYzB6SmdDMkRMUjhLU1RjcUVGLWFTQWNN?oc=5",
+    "at": "2026-12-10 00:04",
     "related": [
      {
-      "title": "고금리 기조 이어진다…비은행권 조달·부실 부담 가중",
-      "press": "서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pS2R0QjlHY1NzQmlfOC1Va0YxRlpVNXdaaGlTb3R2RlF0SXZscXM0bTBLVXpRcFdoVW5Qb0hDWUZGTkMxZ3ZhNC1XU2JlUkFMVDJv0gFTQVVfeXFMTWlLZHRCOUdjU3NCaV84LVVrRjFGWlU1d1poaVNvdHZGUXRJdmxxczRtMEtVelFwV2hVblBvSENZRkZOQzFndmE0LVdTYmVSQUxUMm8?oc=5",
-      "at": "2026-12-09 15:47"
+      "title": "2027년 부동산 전망은? 실거주 중심 세제 개편",
+      "press": "톱클래스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JVFZycEljd0dUdWJ1ZXhuQUhMMFB1RkE3cW9pZ0pWRG1lY3BMZllTQ2wzMWJXanhoNjlZVnlYbURkOFJYVU5ad2RZOGlUOTN3UklJaVhlWWxMeWFEQ3hwR0F1SlNSTm9OMFNPZtIBcEFVX3lxTE8xNGw5ejM3eWpXTDFkUHNtWGcyeUhoRTZ1elRRVlpOalZzN2RqT1ZnOF90THJNVkZsUWVBMzVTOWlGTEdSYUhJS1dzYzhnbi15a0p2Si0tTFAybEpfeVZyQ0IyTDFqLXpkT2dlSzlzZDU?oc=5",
+      "at": "2026-12-09 14:49"
      }
     ]
    }
@@ -890,12 +895,30 @@
   "capital": [
    {
     "kw": "유상증자",
-    "count": 11,
-    "title": "폴라리스AI, 65억 유상증자…'버티컬 AI' 사업 확대 : 네이버 블로그",
-    "press": "Naver Blog",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVlsWDlzVUNIUHF3b19YOGVRNnByYkpvdmMzMlhNRXVuczc1cVRxUUpVU1U1b2JfVTlEU0owWU4tLUFPVGFPWWU2OHBCc1IzMXdRSnJURks1OTMzUVBMLTFwamdhdTZtOVhrek05Ql9yeERvbHM2MkdfZUsyNEdvVjVTd1J6cE4wcUFTbVZQWQ?oc=5",
-    "at": "2026-12-10 07:40",
+    "count": 12,
+    "title": "[홍콩 특징주] 中 화룬부동산, 업계 최대 규모 유상증자…25% 할인 발행에 주가 급락",
+    "press": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qN1ViNWY4djlsSVVSMlBoeVpEUFkwYkJVX1U4Y09NTGhQWWRfUjE1M0FPZHNkSm5jUTlodGJyTUswelkyRGtUY1lRNXQtazhNeFpTZmRZeks4STFf?oc=5",
+    "at": "2026-12-10 09:00",
     "related": [
+     {
+      "title": "상장폐지 피하려 회사 돈으로 유상증자…금융당국에 덜미",
+      "press": "쿠키뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zUU11SmhjVFBBWG5WczdtRmE5and6Wnl4dkdZVEZwYkxZTW9qVzVOTlNqZDEwVEVwakFrWnlxd3JNeDlOUW4yMUI4QXI3OUdCWmxuRTk1czQ2VzlMZGZZejNfTQ?oc=5",
+      "at": "2026-12-10 08:52"
+     },
+     {
+      "title": "폴라리스AI, 65억 유상증자…'버티컬 AI' 사업 확대 : 네이버 블로그",
+      "press": "Naver Blog",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVlsWDlzVUNIUHF3b19YOGVRNnByYkpvdmMzMlhNRXVuczc1cVRxUUpVU1U1b2JfVTlEU0owWU4tLUFPVGFPWWU2OHBCc1IzMXdRSnJURks1OTMzUVBMLTFwamdhdTZtOVhrek05Ql9yeERvbHM2MkdfZUsyNEdvVjVTd1J6cE4wcUFTbVZQWQ?oc=5",
+      "at": "2026-12-10 07:40"
+     },
+     {
+      "title": "금융감독원 , 허위 유상증자·전환사채 거래 혐의 코스닥사 전 대표 고발 의결",
+      "press": "금융계",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAteXltTkVSQTZKRkZ0RkRyNjloS3JYZzYyZHBJaDlVWmdVN0k0THlOZllYcTFacmdRaWxEeTA1X2hzc2hXWEdydVN0dGVIOTRJM3U2U0VmTWFTeU9hZV9ZNU8tUnZ3bG83dE000gFrQVVfeXFMUC15eW1ORVJBNkpGRnRGRHI2OWhLclhnNjJkcEloOVVaZ1U3STRMeU5mWVhxMVpyZ1FpbER5MDVfaHNzaFdYR3J1U3R0ZUg5NEkzdTZTRWZNYVN5T2FlX1k1Ty1Sdndsbzd0TTQ?oc=5",
+      "at": "2026-12-10 07:14"
+     },
      {
       "title": "상장폐지 막으려 회사 돈 돌려막기…증선위, 허위 유상증자 전 대표 고발",
       "press": "뉴스로드",
@@ -907,46 +930,163 @@
       "press": "MBC 뉴스",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83RzAtaVNURS1RLWt3TlB4cUVsdVNyNWs5SGFUVFhFTXotQVFIMlJWdXFQTEdfcENPMkZqRTVRN0h6NFB4UDBBM1pjNnJkdmFpVXlERlhTMFBqYmlibTRUeTdUVFRNZ2Z5M09jc0xQYWIzSDBr0gF0QVVfeXFMTnpybGI1S3JZZHhwbUptbDZPLXptY1FicE5KM29raC1PZlA1N2F6RG9uemhjTzV3VnZFMm1mM1ZxMzNUQ2lVZHJLZGZDamZyMV9fZWdHN005VlpORUQ4Q05UU1RKQkd6dEQ4YUw4YkJaX3o0MjI?oc=5",
       "at": "2026-12-09 19:14"
-     },
-     {
-      "title": "상폐 피하려 회삿돈으로 거짓 유상증자… 증선위, 코스닥 전 대표 고발",
-      "press": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90M0xhQTNHa3huMGQ0VWk4aDE0SlViWThjQ3JTOEkyX0Z4d290cmpSaDlwOWNXZzRDdE53eVNWS3d1cVYzV3l5V0NXU3ZGbUN4eXJWeFpRZU1uOHI0NHAzTC1tSHRVSXpP0gFuQVVfeXFMUGdiUVRmaEdwUGd1TTBPYjBCZ3JrbjI3a1o1am5MYjdVS182cTRMSENxU0tDQWtaU3BEREZxRGRmVGJkV1o2LTZpdFlOOUpjVTdNZ1NLcV8zOFFqR1BTNGxuOEJpWkdFbTRIWXVzTGc?oc=5",
-      "at": "2026-12-09 19:11"
-     },
-     {
-      "title": "증선위, '허위 유상증자'로 상폐 모면 시도 코스닥 전 대표 고발",
-      "press": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNpU3ZIZVdrYkRGLUVsaWtidTM5SENhdGJkeFA2d3ZYb014MUY4SGpfTWFFcGpob1dIS09nbUVDQURfaUxVN3JlSFk2Zm5vcXVJU2xKM21FbUU5a0p6Ty1EV21wNTJJTWtFRnNySjdJRFRsS1Q5TTRQSTZDMFNfNFBuZlM?oc=5",
-      "at": "2026-12-09 17:50"
-     },
-     {
-      "title": "'허위 유상증자'로 상폐 회피 혐의…코스닥사 전 대표 고발",
-      "press": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sUzd1S2hSM2RkZ2FjNXc5UnVPRE5hcVpBTkl2Z09ybGhfRUp1dDJuaVZteUxBUjFWM0FZREJPU21ITzdSWV9GRHBxUVBvb2tXdVdXRkVxSVhKdjg?oc=5",
-      "at": "2026-12-09 17:47"
      }
     ]
    },
    {
-    "kw": "회사채",
-    "count": 2,
+    "kw": "회사",
+    "count": 3,
     "title": "회사채 ‘캡티브’ 금지 3주 앞…눌려 있던 금리 제값 찾으면 ‘채권개미’ 수익률 오른다",
     "press": "메트로신문",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRm5TWVRNTjdNSG1HVXltM18yX0czVjFMZEN4UEhzVG10cnpvdGFRY3lPQy1kWml0dkJmT3NkSnp0anhndGY1NmMyM0gwMGVvaTZKM0tCb2NSTEJKRjd4Zw?oc=5",
     "at": "2026-12-10 06:48",
+    "related": []
+   },
+   {
+    "kw": "상장",
+    "count": 3,
+    "title": "IPO 한파에 백기 든 기업들…상장 문턱 앞에서 ‘줄유턴’",
+    "press": "데일리안",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONFJ3TjlMWVpHVHhoWUgycFMtSW10a1dDZks1aW01aklGcy04YW83YVR1RUdhYWNVbHNlNmVoZkdYcG1sSkJydWNwQzRmUUM4djJ2ZHg4X3Bid2xJVkN6bHZXNVV4TktGLVNpcFBfTEl4b1JsMWlTQXZScHhrcndTTFZQSEcyNjdaVGlGZjA3NTFCTE9iWGFxemJsWGg2Z1NPMEJFMnpZRjRxcXczT2Y1ZjhneDF5aUFCTkR0bHk5d0xzc1JEVU5OM01sRHRqY3VzMDAzZDItY1YtSmI4TVBENWFlWWNQZ3JSeFp4YTRJVzRLZHI3aE4yUQ?oc=5",
+    "at": "2026-12-10 07:07",
     "related": [
      {
-      "title": "다우기술, 회사채 2000억 발행…중앙일보 인수 앞두고 재무 시험대",
-      "press": "Daum",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KanBVaVJMenVUU25Fc1ZfQjdadmNQWUxPSllwekZaSHJKY2lkelFKQVlySmExbGdHVHVoZGVWUUc4WDJlWXdTaFBicw?oc=5",
-      "at": "2026-12-09 16:10"
+      "title": "[분석] 엔키화이트햇, 보안시장 성장 기대감에 나홀로 상장 'GO'",
+      "press": "알파경제",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQ19nTDZOeW9vdjUtN1J0dmhCYXhVR1NQblhqOVdBVDRKM0RjV1JFdlhYd0o5VkliTWlSMkpKc3hlU1VOX25xYkI0RjRqbXcwVVFXVGF2U2ZWYVJPTEdvLS1DakI3ZmVDQkNiY2Nn?oc=5",
+      "at": "2026-12-10 05:30"
+     },
+     {
+      "title": "공모주 한파 속 인터엑스·다비오 상장 강행···엔키화이트햇이 변곡점",
+      "press": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ncndSSWI1ZHA1WEotR1dnbDR1dUZFUnl5MVY5Ry0yYWw3MWJvMFZWLU45Yzlla0dLeGtaazVNLUZCOFplQmp3S29jeGZReWVyLVVXOEljWFlybmx6SkpMMkQ4THBVNWtGZFZUSVRVOEswblVqZnfSAXZBVV95cUxPZ3J3UkliNWRwNVhKLUdXZ2w0dXVGRVJ5eTFWOUctMmFsNzFibzBWVi1OOWM5ZWtHS3hrWms1TS1GQjhaZUJqd0tvY3hmUXllci1VVzhJY1hZcm5sekpKTDJEOExwVTVrRmRWVElUVThLMG5VamZ3?oc=5",
+      "at": "2026-12-09 18:28"
      }
     ]
    }
   ]
  },
  "timeline": [
+  {
+   "title": "中 11월 소비자물가 0.6% 상승-Xinhua",
+   "press": "신화망",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wVWtJMk5jc0J4R3RqVklCWlByenlmRkZCTHdfbXhZNWFxRjNoWEhZV0dVd3pKYkZyVTBSMHZOS2xEczcyWUg5THd2TnVYS2dGdFJaeENrckdXNVViZTVhZzE2WXBkMGItTl8wdm9NejdhNnM3?oc=5",
+   "at": "2026-12-10 09:34",
+   "ts": 1796862840.0,
+   "via": "Google 뉴스 RSS",
+   "query": "소비자물가 OR 수출입동향 OR 경상수지",
+   "section": "경제·매크로"
+  },
+  {
+   "title": "[CEO열전] “공격수 김종민·수비수 장원재”···메리츠증권의 투톱 시너지",
+   "press": "CNB뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSVTdtS2RrME9qNnF2UWhHMV9wV2JQcldjWGpEMXhCcDljYnJleDl6QWlmbTNaWHExUF95XzR5Q3BKWXh0T25mMDdKMlZydnhSYVVvS1JWLUF2UE1UYXZ5d0xZZ2QxNXZSTG1B?oc=5",
+   "at": "2026-12-10 09:33",
+   "ts": 1796862827.0,
+   "via": "Google 뉴스 RSS",
+   "query": "PF 부동산 리스크",
+   "section": "부동산"
+  },
+  {
+   "title": "원·달러 환율, 1.8원 내린 1318.1원",
+   "press": "Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYjA4SjV4WnJLaENTWjFndnlJbmlRbkktUlJWdTZRdWJYUWNqa0JBWHNDQ1ZlcG0zTlNGNGV2NXZLMXNUUjBncTZuV1RRLWhoMkYzUFFXbDZOWXNrbWRtYnBfejMwcVRCSGNaaHNrUmVHbG53QVc4UnA2TDN5a0cwWWZUWUVvd9IBmgFBVV95cUxNd01EeWdPNTdXd2lJdW1sWUZuTFFsSC15Qjc0RUlLMGcwbEJZMEp2eXotYVMyT1QtUWtIU1FvNkxvYWQ1Nm9XNFdCazVmSEpvdUgxMk9RMENBOThCaHhWWFVxZVlGd0xFNU9aZHdxYkV6SzU2RkViNVRyYThDVFFRQW1Rd2tEbHFQWnFTVmpUb19qczQ4MHhzbGd3?oc=5",
+   "at": "2026-12-10 09:27",
+   "ts": 1796862420.0,
+   "via": "Google 뉴스 RSS",
+   "query": "환율 원달러",
+   "section": "경제·매크로"
+  },
+  {
+   "title": "달러·원 환율, FOMC 불확실성 해소에 하락…1310원대 진입",
+   "press": "뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Kc0YyZzZ4QklBdzlIOC01VDF2a0I4bU1takJjQWhoaHQ1dld3Um1NVDZVOVJrUE9yUU02SlRYcFBDQ2d6WE9zQUo2Q1VpNUlFOGxCQXQ4ZnZoTTA?oc=5",
+   "at": "2026-12-10 09:22",
+   "ts": 1796862169.0,
+   "via": "Google 뉴스 RSS",
+   "query": "환율 원달러",
+   "section": "경제·매크로"
+  },
+  {
+   "title": "美 연준, 기준금리 4.00~4.25%로 인상…내년 두 차례 추가 인상 시사",
+   "press": "대한데일리",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zUndtVm9VUVZzRWlGNFF1TUVBMkk4UVZUX08tSGZWY1FXM1AtZS13bzlROU12bzQ5Mzg0VUxmSjFRVUpmczVJV0s0TkdSV3BXTTIwQ0xTRmlxR3hmSG1yMTlQMEJIMmVBMVdr?oc=5",
+   "at": "2026-12-10 09:08",
+   "ts": 1796861334.0,
+   "via": "Google 뉴스 RSS",
+   "query": "한국은행 기준금리",
+   "section": "경제·매크로"
+  },
+  {
+   "title": "[데스크칼럼] 강남 집값이 떨어지면 서민은 행복한가",
+   "press": "아시아투데이",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kVFV2RFh5bkFTQldUMl9nVGVac0ZWOW1zTnBGS2JrNkRCbDBPekczamFkWFF4QjF6WEpucHVMak1WM2dIakE2YlJ0blpFYnFrWE02QnBjSENySHY3R0lLS3VIYk5fRmp0X2cwX093?oc=5",
+   "at": "2026-12-10 09:00",
+   "ts": 1796860800.0,
+   "via": "Google 뉴스 RSS",
+   "query": "아파트 매매가격 한국부동산원",
+   "section": "부동산"
+  },
+  {
+   "title": "[홍콩 특징주] 中 화룬부동산, 업계 최대 규모 유상증자…25% 할인 발행에 주가 급락",
+   "press": "뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qN1ViNWY4djlsSVVSMlBoeVpEUFkwYkJVX1U4Y09NTGhQWWRfUjE1M0FPZHNkSm5jUTlodGJyTUswelkyRGtUY1lRNXQtazhNeFpTZmRZeks4STFf?oc=5",
+   "at": "2026-12-10 09:00",
+   "ts": 1796860800.0,
+   "via": "Google 뉴스 RSS",
+   "query": "유상증자 OR 블록딜 OR 메자닌",
+   "section": "IB·자본시장"
+  },
+  {
+   "title": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
+   "press": "서울경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fei1Fd0tna1hNanRZQ2hlejhHdG15RFFSY2w4dm1ZUmxEdGdqc0JGamVsaVA3LXdtRTh6aG9nbC1xbGVxWFVjektWb0JwUjhQUmFTa3FzU0xvZmd1dng4LXVjZkY?oc=5",
+   "at": "2026-12-10 08:56",
+   "ts": 1796860560.0,
+   "via": "Google 뉴스 RSS",
+   "query": "한국은행 기준금리",
+   "section": "경제·매크로"
+  },
+  {
+   "title": "웰크론한텍 , 물류센터 매각으로 PF 부담 털고 中 MC 회수설비 급성장",
+   "press": "머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hZDFJazB5d3JoOW5SdE0yWnJHWDFEVWZZZXFBNkQ0U2JWcklDQWF6dE1qcFZlZTlnWC1hZURhU2J2RmNYVG5iNEZHZzFMWU5WbmlQa1R5T0FoUElkVmxvZzhXbU9uQm960gFuQVVfeXFMTWtrUE9uTXFJbl9na25YazNvVkEtazg3T1F5Szd3NGxuQmJSZjB6cXNiaFdJTERKWHpBZW5qZG85d0tTYjYxOEdPMG9ael84OXpaTFQxcjJKeVZBQjJfY1NWT1F6a19BV1IzSkNEVHc?oc=5",
+   "at": "2026-12-10 08:54",
+   "ts": 1796860480.0,
+   "via": "Google 뉴스 RSS",
+   "query": "PF 부동산 리스크",
+   "section": "부동산"
+  },
+  {
+   "title": "상장폐지 피하려 회사 돈으로 유상증자…금융당국에 덜미",
+   "press": "쿠키뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zUU11SmhjVFBBWG5WczdtRmE5and6Wnl4dkdZVEZwYkxZTW9qVzVOTlNqZDEwVEVwakFrWnlxd3JNeDlOUW4yMUI4QXI3OUdCWmxuRTk1czQ2VzlMZGZZejNfTQ?oc=5",
+   "at": "2026-12-10 08:52",
+   "ts": 1796860348.0,
+   "via": "Google 뉴스 RSS",
+   "query": "유상증자 OR 블록딜 OR 메자닌",
+   "section": "IB·자본시장"
+  },
+  {
+   "title": "美 연준 추가 인상에 한은 셈법 복잡…내년 1월 금통위 선택 주목",
+   "press": "파이낸셜리뷰",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PUEwwSnBON2p0eXlpOEgyWC1jR0EtcjYxbk54NFVFMVBTNmZ4ZFE0cnI2c2RpLUVpNHZQNnl5T21XVGZFYjVyZHVyWXJQY1AtMC1BS20tWFN3cHRQRjBFUUhtTjNYT0RQVVRjVWlyOEdscTU2QkE?oc=5",
+   "at": "2026-12-10 08:45",
+   "ts": 1796859916.0,
+   "via": "Google 뉴스 RSS",
+   "query": "한국은행 기준금리",
+   "section": "경제·매크로"
+  },
+  {
+   "title": "[요즘 부동산+/㊱]집값 잡겠다더니 풍선효과만…'규제의 역설' 토허제, 폐지론 부상",
+   "press": "비즈니스플러스",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iel9iWXJBQ2dwdnllcURNNlpMTkEwblA0WXVQa1RsQ0hEangyR2w4Q0lrX0o5YWg4dkxCb2taWW40MTBlcy1uZUU3Z09CMXZ4bE9mMDR5alNkSnhNRUdfNEZheEQ3c3VXN2JYNmZVMA?oc=5",
+   "at": "2026-12-10 08:36",
+   "ts": 1796859360.0,
+   "via": "Google 뉴스 RSS",
+   "query": "부동산 대책 국토교통부",
+   "section": "부동산"
+  },
   {
    "title": "미 연준, 기준금리 0.25%p 인상…고물가 압력 지속",
    "press": "매일일보",
@@ -955,16 +1095,6 @@
    "ts": 1796858654.0,
    "via": "Google 뉴스 RSS",
    "query": "미 연준 OR FOMC 금리",
-   "section": "경제·매크로"
-  },
-  {
-   "title": "美연준, 기준금리 4%대로 인상…내년 두 차례 더 시사",
-   "press": "신아일보",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iOFRhM3pRelpVbFNFUDRfWEJYd0xaamFJSWhvNUtVNU5jR2lUQ0xSbGc0NjNXdlp6ZWRDMmItZDAwNXZWMEdMaWd2WXJTMXJ2c2ZWY3hoLUtCeTZFbTExQ2p1aVFpcVUxZ2NuUkg1enc?oc=5",
-   "at": "2026-12-10 08:23",
-   "ts": 1796858636.0,
-   "via": "Google 뉴스 RSS",
-   "query": "한국은행 기준금리",
    "section": "경제·매크로"
   },
   {
@@ -988,16 +1118,6 @@
    "section": "경제·매크로"
   },
   {
-   "title": "연준 추가 인상에도 긴축 부담 완화…\"11월 주가 저점, 비AI 업종 주목\"",
-   "press": "KB Think",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zT3hxdnVTY3ZHaWdvc2RmUnNIX1B6QmhURFF2eC16RnVaLXVUZU0zT1ByMUF1bFNqTDZ1WVd5OHVYTFRqS3FiZmlTVVZzbVFEVHFLcFg5a2ZFaVRzUmozY1ducVNiWUVURlgzbTdoZ1dpdw?oc=5",
-   "at": "2026-12-10 08:14",
-   "ts": 1796858073.0,
-   "via": "Google 뉴스 RSS",
-   "query": "한국은행 기준금리",
-   "section": "경제·매크로"
-  },
-  {
    "title": "美 0.25%p 인상에 한미 금리차 1%p 한은도 긴축 유지",
    "press": "리드경제",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43UjF1RDl6amJ3Z0E5NVlqanZ1eVFXcmU2bGtHNFlPVWEwakhuRGdRX0ltV3BvWktTelFyZ2JEYmNabFZjOWJXbG9NZkpIbHBDbmV3VkZHRzNQc0VMQkUtZWF2NUpWTlVQYlBmbTVzbUw?oc=5",
@@ -1008,11 +1128,21 @@
    "section": "경제·매크로"
   },
   {
+   "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
+   "press": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
+   "at": "2026-12-10 08:09",
+   "ts": 1796857750.0,
+   "via": "Google 뉴스 RSS",
+   "query": "미 연준 OR FOMC 금리",
+   "section": "경제·매크로"
+  },
+  {
    "title": "[3분증시] ​​​​미 연준 금리 인상 여파…뉴욕증시 혼조 마감",
-   "press": "연합뉴스 한민족센터",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdGh1QVVnMnJkWVRIOF9Ya0lUREIzUFNIT25KNmNPMk03RXpUSnh0b1pBQlNvRW9mNThkMFlkU3BHeUNXNUVLQTVCUlV2cDB4eVA2SVlJbVRWdXFCR2FRenJJd0dqRmxBZFNudGQ3T016UDFM?oc=5",
+   "press": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIV3RpZkQ4R01CeXdEeXQ5RXFJSWV4RjFmVG90bkh2c3RLN3NvUXF4TGVZZk1MMWtCLXJJYnN4Qi1udmxrSUJKUk96NHRKbWRQa1l2Z3VrcExrckJCWkd6NHhoOUsxREU?oc=5",
    "at": "2026-12-10 07:59",
-   "ts": 1796857163.0,
+   "ts": 1796857140.0,
    "via": "Google 뉴스 RSS",
    "query": "뉴욕증시 마감",
    "section": "증시"
@@ -1020,11 +1150,21 @@
   {
    "title": "원·달러 환율, 1325.5원…달러, 美 금리인상에도 약보합",
    "press": "조세일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qNWljV1ZBVWQ1ODBiTVV4M2FKVUpwQ2MwVlJnSFhRNmgzQzJOMWhxU1liRTV4Y0FlTjVCSGw1eDVQb002ZUdXRFloby15NGZhQ251VkJoOXM4UGZhZEhFQmJFNWpWVFpVWE1aM3pNZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jZDdxNG5Id2cxZnEtSERqMTlkUTRSaUQ3RVEzNl9WaGRZLWhVZDhyaGhVVzBUUEQzYTY1cGc0QTBRS3hvcXZJUElhTmJjaXRMbFdORUhJeFpsVlB0THpHSWtfX0ZEZm9WTy1xbC11TzhEWmRR?oc=5",
    "at": "2026-12-10 07:55",
    "ts": 1796856957.0,
    "via": "Google 뉴스 RSS",
    "query": "환율 원달러",
+   "section": "경제·매크로"
+  },
+  {
+   "title": "한미 금리차 다시 1%p…한은·연준 “물가 2% 수렴까지 긴축”",
+   "press": "뉴스로드",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfc9IBb0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfcw?oc=5",
+   "at": "2026-12-10 07:55",
+   "ts": 1796856933.0,
+   "via": "Google 뉴스 RSS",
+   "query": "한국은행 기준금리",
    "section": "경제·매크로"
   },
   {
@@ -1046,26 +1186,6 @@
    "via": "Google 뉴스 RSS",
    "query": "뉴욕증시 마감",
    "section": "증시"
-  },
-  {
-   "title": "미 연준, 0.25%p 금리 인상...내년 두 차례 추가 인상 시사",
-   "press": "오피니언뉴스",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wbEF5ZFU3Y1RBeFFXcmp1Q044di1RS09ubzlHcDhVMlU5TFlmbjV0cXg3RFZ2dEFiUlZRZDNhVDVkZ0x4VUpVNGZjNVpHeXB4UlV1Tm9tbXZSSnp2VVBpXy1ucThQcGRyZ0dtN2VFNTlVQQ?oc=5",
-   "at": "2026-12-10 07:48",
-   "ts": 1796856520.0,
-   "via": "Google 뉴스 RSS",
-   "query": "미 연준 OR FOMC 금리",
-   "section": "경제·매크로"
-  },
-  {
-   "title": "한미 금리차 다시 1%p…한은·연준 “물가 2% 수렴까지 긴축”",
-   "press": "뉴스로드",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fV1VBM05fT0lHNnF0aVlLNFc5SUFtdHRoa3BOdlJPckZVdXpSU05nWUFUamZ5dTJrbUljYVZBazBBaHRrR1FRUEFlX0xkcW1HYzVXRU56S19sTHlWSUNoTG8xc1N5M0xZMjhB0gFvQVVfeXFMTUtFVDJ4OGkwZlBOd1ltMmNZdW1TcUdaa0c1b25ZTnpOc3AyVmFsOFk4ZEVIZElFYXIyNC1XZ0ZIMnRGUHVnaEVPX0pROEgwN0I0ZzlKN0FVcllaRUxKRVVvc0lGYk5wVGtNd0Z5bF9z?oc=5",
-   "at": "2026-12-10 07:48",
-   "ts": 1796856516.0,
-   "via": "Google 뉴스 RSS",
-   "query": "한국은행 기준금리",
-   "section": "경제·매크로"
   },
   {
    "title": "뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감(종합)",
@@ -1128,26 +1248,6 @@
    "section": "경제·매크로"
   },
   {
-   "title": "뉴욕증시, 연준 금리 인상에 혼조 마감...엔비디아 2%대 상승",
-   "press": "조세일보",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ITi16ekNTdlRpT1pDemhoR2twemV5YklxMWpSSHdMd3RsMDJWc29xSzhneG9NbHROcURfOG96S3hWd24wc3F4R3Fwc2FSdTFVRXJmb2RETjg2ZGt6cW04?oc=5",
-   "at": "2026-12-10 07:35",
-   "ts": 1796855700.0,
-   "via": "Google 뉴스 RSS",
-   "query": "뉴욕증시 마감",
-   "section": "증시"
-  },
-  {
-   "title": "미국 금리인상...한은, 내년에도 긴축 기조 지속할 듯",
-   "press": "스마트투데이",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNFpRY3dlVXM1Q2xYWkYwbjlqekZrazJfNHFNMTE0MmZ2SHlrcXVZb0NIWWRZamVwbG14NDBMM3dTOFU2OFFQVXNVekthd2ZlLTBJUGdpb1c5c1F1eVFJ?oc=5",
-   "at": "2026-12-10 07:31",
-   "ts": 1796855460.0,
-   "via": "Google 뉴스 RSS",
-   "query": "한국은행 기준금리",
-   "section": "경제·매크로"
-  },
-  {
    "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
    "press": "매일경제",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5",
@@ -1168,6 +1268,16 @@
    "section": "증시"
   },
   {
+   "title": "금융감독원 , 허위 유상증자·전환사채 거래 혐의 코스닥사 전 대표 고발 의결",
+   "press": "금융계",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAteXltTkVSQTZKRkZ0RkRyNjloS3JYZzYyZHBJaDlVWmdVN0k0THlOZllYcTFacmdRaWxEeTA1X2hzc2hXWEdydVN0dGVIOTRJM3U2U0VmTWFTeU9hZV9ZNU8tUnZ3bG83dE000gFrQVVfeXFMUC15eW1ORVJBNkpGRnRGRHI2OWhLclhnNjJkcEloOVVaZ1U3STRMeU5mWVhxMVpyZ1FpbER5MDVfaHNzaFdYR3J1U3R0ZUg5NEkzdTZTRWZNYVN5T2FlX1k1Ty1Sdndsbzd0TTQ?oc=5",
+   "at": "2026-12-10 07:14",
+   "ts": 1796854446.0,
+   "via": "Google 뉴스 RSS",
+   "query": "유상증자 OR 블록딜 OR 메자닌",
+   "section": "IB·자본시장"
+  },
+  {
    "title": "코스피 1.27% 하락한 5260.88 마감…FOMC 앞두고 외국인 4거래일 연속 순매도, 삼성전자 -2.46%·SK하이닉스 -3.23%",
    "press": "www.issueon.co.kr",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jTGNYeUFJcC16Vkx2eGFMUzM1Um43R3V0UncydUoyMWlvbl9taUlKWlZzM3ViSlpYNEhIdDZKZDBrOUl0aXZOTFhZTGl2WmQwa01HNzRGV01ZRFZpTmRhVHRaWk1FU0RNOGFB?oc=5",
@@ -1178,11 +1288,41 @@
    "section": "증시"
   },
   {
+   "title": "금리 인상에도 버텼다…뉴욕증시 '혼조 마감'",
+   "press": "한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wV0k3amVDMC10LVU1bnhHRTZ6X05sTUJ3am5TMjRGQnB0cGVrb3htSXdxNjhFcVpMbEdRNERPanFqblNrOXZhamQ1Y1hSWXJGbFZJRFNhVmtRZw?oc=5",
+   "at": "2026-12-10 07:12",
+   "ts": 1796854329.0,
+   "via": "Google 뉴스 RSS",
+   "query": "뉴욕증시 마감",
+   "section": "증시"
+  },
+  {
    "title": "미 연준, 기준금리 4∼4.25%로 인상...내년에도 두 차례 더 올린다 [스타트 경제]",
    "press": "YTN",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVTFNFSzdYbGRFWjNYNXhrZ1lad0hlYVRWNkwwREVkZ2o5TkRVbUdIOThlQjU4SlBKSHFOQ0syeFBsbERyWmVaUWw5d3FhTWtLN2oxdS1zMTIwWmljYlE?oc=5",
    "at": "2026-12-10 07:09",
    "ts": 1796854140.0,
+   "via": "Google 뉴스 RSS",
+   "query": "한국은행 기준금리",
+   "section": "경제·매크로"
+  },
+  {
+   "title": "IPO 한파에 백기 든 기업들…상장 문턱 앞에서 ‘줄유턴’",
+   "press": "데일리안",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONFJ3TjlMWVpHVHhoWUgycFMtSW10a1dDZks1aW01aklGcy04YW83YVR1RUdhYWNVbHNlNmVoZkdYcG1sSkJydWNwQzRmUUM4djJ2ZHg4X3Bid2xJVkN6bHZXNVV4TktGLVNpcFBfTEl4b1JsMWlTQXZScHhrcndTTFZQSEcyNjdaVGlGZjA3NTFCTE9iWGFxemJsWGg2Z1NPMEJFMnpZRjRxcXczT2Y1ZjhneDF5aUFCTkR0bHk5d0xzc1JEVU5OM01sRHRqY3VzMDAzZDItY1YtSmI4TVBENWFlWWNQZ3JSeFp4YTRJVzRLZHI3aE4yUQ?oc=5",
+   "at": "2026-12-10 07:07",
+   "ts": 1796854020.0,
+   "via": "Google 뉴스 RSS",
+   "query": "IPO 수요예측",
+   "section": "IB·자본시장"
+  },
+  {
+   "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”",
+   "press": "KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UeHBUbHY0YXY5R1dQNzk3MUczLUZZbmViUlZIbENkV00tekE2SUlYMF9WMUtXbnRUZzgyalJGSDd1U1hqYkppX2ZNcVVPWG9QQUFFLTZYclA4UHc?oc=5",
+   "at": "2026-12-10 07:01",
+   "ts": 1796853660.0,
    "via": "Google 뉴스 RSS",
    "query": "미 연준 OR FOMC 금리",
    "section": "경제·매크로"
@@ -1198,11 +1338,11 @@
    "section": "증시"
   },
   {
-   "title": "[글로벌증시] 뉴욕증시 혼조 마감…금리인상에도 장 막판 '반등'",
-   "press": "연합뉴스 한민족센터",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTVmpuVjBDeXppbmM1VmFibTFLT3dYTWpLOUNtTExvUG9qMGxSa3VHd3lZbUUzb1p0SzJQN25XcndiQU5RQXFfQkhvdlktX0FhanFmX2dQdUprWkttSF9xNlZOZmQzUUNKNld4YTVQVWo5T3NS?oc=5",
+   "title": "[글로벌증시] 뉴욕증시 혼조 마감…금리인상에도 장 막판 ’반등’",
+   "press": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5b2FZWXluVkVCeWFhNVNmME92REN5NWFDUGJOem1EZ2lTakVXSURDN0lEZkZZLU1NeVBLZVpGTkN1WHZsMXZIdGxRYS1tbm1FVUc5Q2dHb3pvRWhScmJ3ajl4Ui1pbzg?oc=5",
    "at": "2026-12-10 06:51",
-   "ts": 1796853093.0,
+   "ts": 1796853060.0,
    "via": "Google 뉴스 RSS",
    "query": "뉴욕증시 마감",
    "section": "증시"
@@ -1226,126 +1366,6 @@
    "via": "Google 뉴스 RSS",
    "query": "회사채 수요예측",
    "section": "IB·자본시장"
-  },
-  {
-   "title": "美연준, 금리 0.25%p 인상…내년에도 두 차례 더 올린다",
-   "press": "KBC광주방송",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiWi1OYWtQaGh0UHpIUmF6MUtoeV9vRXdJX2JEeERjOURRNEpyTXlWdnBNejVUdmtjZUdWbzVLR3kwdUJFdlJ2TUU0X2xJU0c4U1JfaUg1YThLbl9OMWptOQ?oc=5",
-   "at": "2026-12-10 06:35",
-   "ts": 1796852101.0,
-   "via": "Google 뉴스 RSS",
-   "query": "미 연준 OR FOMC 금리",
-   "section": "경제·매크로"
-  },
-  {
-   "title": "뉴욕증시, ‘매파 연준’에도 보합세 마감⋯나스닥 0.16%↑[상보]",
-   "press": "이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iNUFtbW5rYWtJRGppYWxXdDdYelMtNVoyMUJuY2ZzcW1VOEdPNEtRXy1BanlveWUtbVk1N0FyLUtNWTd2S3ZHWHZWMlJPWWZhcHlvTQ?oc=5",
-   "at": "2026-12-10 06:31",
-   "ts": 1796851860.0,
-   "via": "Google 뉴스 RSS",
-   "query": "뉴욕증시 마감",
-   "section": "증시"
-  },
-  {
-   "title": "뉴욕증시, 연준 금리 인상에도 반등…나스닥 상승·S&P500 강보합 마감",
-   "press": "제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tWGJuci1raGE3aXE2TVZHQ1VyX2trSk9jNVBSQXRsSnNQOUtPZ3NOajJELXd2V3NaMGM3eVBadXRhS3lSNEo4VzluSDBjdlI5bjFwNDZtaF9MY2xpcjN5ZTQwUW9EZw?oc=5",
-   "at": "2026-12-10 06:22",
-   "ts": 1796851337.0,
-   "via": "Google 뉴스 RSS",
-   "query": "뉴욕증시 마감",
-   "section": "증시"
-  },
-  {
-   "title": "트럼프 압박에도‥미 연준, 기준금리 0.25%p 인상",
-   "press": "MBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91d1VLVEVrMHc3akcxZTZvUXhDMi1LNkozV1FsaDJ1TnZuRmtGN0pHbTFtU1NOQ282YUg3Q2NmYXV2YVBvcWJfNnhiNEtvR05naU5scVhpb1BiaGNUakRuSTB6WGpaSVlZRFdhLWgyQ1l5OWc2aTlrX2ZB0gF6QVVfeXFMT0R5N0E0Q0M3bk9xVDNUVGotckwyenM1STdINXh2TFVGcENzQi02aU5rVnRsdUl5cG1KZHVyaFowNUhKZEs1UWFka1N2UFE4MzcyOXo0bC1aOWFQQ2R2Rl9rUnFwSExMSFB3WWZBU2I3Yi1UU2ZRdFJyd1E?oc=5",
-   "at": "2026-12-10 06:12",
-   "ts": 1796850776.0,
-   "via": "Google 뉴스 RSS",
-   "query": "미 연준 OR FOMC 금리",
-   "section": "경제·매크로"
-  },
-  {
-   "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승",
-   "press": "서울신문",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NS0dDbm83OGtzWWFYbE9ZTzFUaUx6RTZzc0hXbGk2QUx1UElBSnlQNVZvVzhIbXBaMENhXzE2UHFWcUltUmxvZHJfQjR3UHRLWXliTHhCZ3NWTUdyckVjNXhUcjVSaHp4djV3UDZsb3VISWF5Qmd4dXQ0QVNJUQ?oc=5",
-   "at": "2026-12-10 06:10",
-   "ts": 1796850612.0,
-   "via": "Google 뉴스 RSS",
-   "query": "뉴욕증시 마감",
-   "section": "증시"
-  },
-  {
-   "title": "[속보] 뉴욕증시, 미 기준금리 인상 속 혼조 마감⋯나스닥 0.16%↑",
-   "press": "이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CQXZKa2o4Nm9pdGJqbEdHMzByaHF5TnVWMzNWbjFiQWRpVDdISGd2dUh3S1dIZmVwV2VIQVd2RGhzSzFoMk5DdTBqOHRuWUNEVjdXYQ?oc=5",
-   "at": "2026-12-10 06:10",
-   "ts": 1796850600.0,
-   "via": "Google 뉴스 RSS",
-   "query": "뉴욕증시 마감",
-   "section": "증시"
-  },
-  {
-   "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”",
-   "press": "KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lRGE1VkxvXzJhNkt3eGhDbHE2MWtmbGdVTmxTUWZBbU52eld5SGtkODlNQmZkQ0traXQ1ZW5tV3lLcXNLa2pfYng0UHNEV0lqVWtIc1pPOUktN3M?oc=5",
-   "at": "2026-12-10 06:03",
-   "ts": 1796850180.0,
-   "via": "Google 뉴스 RSS",
-   "query": "미 연준 OR FOMC 금리",
-   "section": "경제·매크로"
-  },
-  {
-   "title": "美 내년에도 두 번 더 올릴 듯…한은 금리 3.75% 가나",
-   "press": "PRESS9",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DYzZCYU5yc0owNVpyaWkyaV81anlranFQLWdNU3V4QnpoLTRheEhPWDdpMDlNLU9EcmZGZVlXRTIzVTJUcF9IbE5aanBBcFpHczdrNVc4TDVnX205Z29kbUhJTF8?oc=5",
-   "at": "2026-12-10 06:01",
-   "ts": 1796850082.0,
-   "via": "Google 뉴스 RSS",
-   "query": "한국은행 기준금리",
-   "section": "경제·매크로"
-  },
-  {
-   "title": "셀트리온 외국인 순매수 189억원, 코스피 3위",
-   "press": "비건뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2MHY4aVhCWk1LRHFJU0lQVThWRXR2blhLcXY1T3RXQUFQeUI5SUNFMmNVWDZGMllKVlZoWDdJV2ZUTlFOdk9hTm9iMHF6WnQyN2U3MEgxdTlha1NtM3o2bVppdHAyQQ?oc=5",
-   "at": "2026-12-10 04:30",
-   "ts": 1796844640.0,
-   "via": "Google 뉴스 RSS",
-   "query": "외국인 순매수 코스피",
-   "section": "증시"
-  },
-  {
-   "title": "미국 FOMC 금리…주택담보대출 고정형·변동형 차주 부담 커지나",
-   "press": "CBC뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzeEctOU14d3lvYUxPUzRTODAybE9BSnA1UnlPdjBZOFAtM1NRc251SzdXclNIOXQ5Q2R4NDhqekpoRjNJQ29WRHZwUmpnV2xfNzBDVXljM01hX1gyazhSdTZpcXBHSjZT?oc=5",
-   "at": "2026-12-10 01:10",
-   "ts": 1796832600.0,
-   "via": "Google 뉴스 RSS",
-   "query": "주택담보대출 금리 가계대출",
-   "section": "부동산"
-  },
-  {
-   "title": "‘GTX·AIDC 호재’ 부동산 시장이 먼저 반응했다",
-   "press": "강원도민일보",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SMGRFbG1jYW9kemVRUzA3eFZNd2czQVJOS0JSZC10VzVGTVZsM3prbXBDWFNaOC1SMmZ2TnhzQVBIaFFjRDh1MmZtdTBMNjRlYzB6SmdDMkRMUjhLU1RjcUVGLWFTQWNN?oc=5",
-   "at": "2026-12-10 00:04",
-   "ts": 1796828640.0,
-   "via": "Google 뉴스 RSS",
-   "query": "아파트 매매가격 한국부동산원",
-   "section": "부동산"
-  },
-  {
-   "title": "[마감 시황] 코스피, FOMC 경계감에 5223.94 마감…외국인·기관 동반 매도",
-   "press": "폴리뉴스 Polinews",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2QU83enYyUklIRFlFcWVKMmhWb1JjT0FWQ05ISzZtbVdEN2dST0JuTUFMS0hzYzJaUTAtYkZ5elBQNFlFdm82c0VQX2NKcVBtN1VaZXZyRm4xNDBfeVJCd1NQQzJOb0V1eVJTQml3?oc=5",
-   "at": "2026-12-09 22:17",
-   "ts": 1796822251.0,
-   "via": "Google 뉴스 RSS",
-   "query": "외국인 순매수 코스피",
-   "section": "증시"
   }
  ]
 }
