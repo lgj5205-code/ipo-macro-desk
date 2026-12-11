@@ -1,88 +1,144 @@
 {
  "market": {
-  "updated": "2026-12-11 09:00 KST",
+  "updated": "2026-12-11 09:52 KST",
   "items": [
    {
     "source": "네이버 증권 지수",
     "ok": true,
     "note": "3건",
     "url": "",
-    "at": "2026-12-11 09:00 KST"
+    "at": "2026-12-11 09:52 KST"
    },
    {
     "source": "한국은행 ECOS",
     "ok": false,
     "note": "ECOS_API_KEY 미설정 → 네이버 증권 국고채 금리로 대체(기준금리·CD·회사채 제외)",
     "url": "",
-    "at": "2026-12-11 09:00 KST"
+    "at": "2026-12-11 09:52 KST"
    },
    {
     "source": "네이버 증권 국고채 금리",
     "ok": true,
     "note": "4건",
     "url": "",
-    "at": "2026-12-11 09:00 KST"
+    "at": "2026-12-11 09:52 KST"
    },
    {
     "source": "Yahoo Finance",
     "ok": true,
     "note": "20건 / 실패 0건",
     "url": "",
-    "at": "2026-12-11 09:00 KST"
+    "at": "2026-12-11 09:52 KST"
    }
   ]
  },
  "ipo": {
-  "updated": "2026-12-09 15:43 KST",
+  "updated": "2026-12-11 09:52 KST",
   "items": [
    {
     "source": "KIND 신규상장기업 현황",
-    "ok": true,
-    "note": "100건 (최근 12개월)",
+    "ok": false,
+    "note": "HTTP 403 https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
     "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-    "at": "2026-12-09 15:42 KST"
+    "at": "2026-12-11 09:33 KST"
+   },
+   {
+    "source": "KIND 신규상장기업 현황 (직전 성공분 재사용)",
+    "ok": true,
+    "note": "100건 · 수집시각 2026-12-09 15:42 KST",
+    "url": "",
+    "at": "2026-12-11 09:33 KST"
    },
    {
     "source": "KIND 상장예비심사기업 현황",
-    "ok": true,
-    "note": "131건 (최근 12개월)",
+    "ok": false,
+    "note": "HTTP 403 https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
     "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-    "at": "2026-12-09 15:43 KST"
+    "at": "2026-12-11 09:33 KST"
+   },
+   {
+    "source": "KIND 상장예비심사기업 현황 (직전 성공분 재사용)",
+    "ok": true,
+    "note": "131건 · 수집시각 2026-12-09 15:43 KST",
+    "url": "",
+    "at": "2026-12-11 09:33 KST"
    },
    {
     "source": "KIND 공모기업 현황",
-    "ok": true,
-    "note": "76건 (최근 12개월)",
+    "ok": false,
+    "note": "HTTP 403 https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
     "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-    "at": "2026-12-09 15:43 KST"
+    "at": "2026-12-11 09:33 KST"
+   },
+   {
+    "source": "KIND 공모기업 현황 (직전 성공분 재사용)",
+    "ok": true,
+    "note": "76건 · 수집시각 2026-12-09 15:43 KST",
+    "url": "",
+    "at": "2026-12-11 09:33 KST"
    },
    {
     "source": "KIND 합병상장기업 현황(스팩합병 등)",
-    "ok": true,
-    "note": "6건 (최근 12개월)",
+    "ok": false,
+    "note": "HTTP 403 https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
     "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
-    "at": "2026-12-09 15:43 KST"
+    "at": "2026-12-11 09:34 KST"
+   },
+   {
+    "source": "KIND 합병상장기업 현황(스팩합병 등) (직전 성공분 재사용)",
+    "ok": true,
+    "note": "6건 · 수집시각 2026-12-09 15:43 KST",
+    "url": "",
+    "at": "2026-12-11 09:34 KST"
    },
    {
     "source": "KIND 상장법인 목록",
-    "ok": true,
-    "note": "2767개사",
-    "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
-    "at": "2026-12-09 15:43 KST"
+    "ok": false,
+    "note": "HTTP 403 https://kind.krx.co.kr/corpgeneral/corpList.do?method=download&searchType=13",
+    "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=download&searchType=13",
+    "at": "2026-12-11 09:34 KST"
    },
    {
-    "source": "OpenDART",
-    "ok": false,
-    "note": "DART_API_KEY 미설정 — 저장소 Secrets 에 추가 필요",
+    "source": "KIND 상장법인 목록 (직전 저장본)",
+    "ok": true,
+    "note": "",
     "url": "",
-    "at": "2026-12-09 15:43 KST"
+    "at": "2026-12-11 09:34 KST"
+   },
+   {
+    "source": "OpenDART 증권신고서(지분증권)",
+    "ok": true,
+    "note": "563건 (최근 300일)",
+    "url": "https://dart.fss.or.kr/",
+    "at": "2026-12-11 09:34 KST"
+   },
+   {
+    "source": "OpenDART 증권신고서(합병) — 스팩",
+    "ok": true,
+    "note": "0건 (최근 1년)",
+    "url": "https://dart.fss.or.kr/",
+    "at": "2026-12-11 09:34 KST"
+   },
+   {
+    "source": "38커뮤니케이션 공모주 청약일정",
+    "ok": true,
+    "note": "90건 (3페이지)",
+    "url": "http://www.38.co.kr/html/fund/index.htm?o=k",
+    "at": "2026-12-11 09:34 KST"
+   },
+   {
+    "source": "OpenDART 고유번호",
+    "ok": true,
+    "note": "112218개 회사명",
+    "url": "",
+    "at": "2026-12-11 09:35 KST"
    },
    {
     "source": "네이버 증권 시세",
     "ok": true,
-    "note": "75개 종목",
+    "note": "72개 종목",
     "url": "",
-    "at": "2026-12-09 15:43 KST"
+    "at": "2026-12-11 09:52 KST"
    }
   ]
  },
