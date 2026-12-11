@@ -18,7 +18,7 @@ from datetime import timedelta
 import pandas as pd
 from bs4 import BeautifulSoup
 
-from common import Status, clean, get, load, now_kst, post, save, session, stamp
+from common import Status, clean, get, load, now_kst, post, save, session, stamp, to_num
 
 BASE = "https://kind.krx.co.kr"
 from common import DATA  # noqa: E402
@@ -276,5 +276,26 @@ def listing_detail(isur_cd: str, bz_procs_no: str) -> dict:
     s = session(referer=f"{BASE}/listinvstg/listingcompany.do?method=searchListingTypeMain")
     r = post(s, url, {"scrnGb": "new", "isurCd": isur_cd, "bzProcsNo": bz_procs_no}, tries=2)
     d = _kv(r.text)
+    d["url"] = url
+    return d
+
+
+def offering_detail(bz_procs_no: str) -> dict:
+    """공모기업 상세: 업종·주요제품·최근 실적·희망공모가·공모 전후 주식수·공모금액 하한/상한."""
+    url = f"{BASE}/listinvstg/pubofrprogcomdetail.do?method=searchProgComDetailMain&bzProcsNo={bz_procs_no}"
+    s = session(referer=f"{BASE}/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain")
+    r = get(s, url, tries=2)
+    d = _kv(r.text)
+    soup = BeautifulSoup(r.text, "lxml")
+    rows = [[clean(c.get_text(" ")) for c in tr.find_all(["th", "td"])] for tr in soup.find_all("tr")]
+    for i, cells in enumerate(rows):
+        j = " ".join(cells)
+        if "공모후" in j and i + 1 < len(rows):
+            nums = [to_num(x) for x in rows[i + 1] if to_num(x) is not None]
+            if len(nums) >= 2:
+                d["shares_pre"], d["shares_post"] = nums[0], nums[1]
+        if cells and cells[0] == "총액" and len(cells) >= 4:
+            d["offer_shares"], d["amt_low"], d["amt_high"] = to_num(cells[1]), to_num(cells[2]), to_num(cells[3])
+    d.pop("tables", None)
     d["url"] = url
     return d

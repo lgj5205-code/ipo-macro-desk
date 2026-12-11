@@ -416,7 +416,7 @@
     const ups = [ipo?.updated, market?.updated, news?.updated].filter(Boolean).sort();
     $("#rail-updated").textContent = ups.length ? `최근 갱신 ${ups[ups.length - 1]}` : "아직 수집 전";
     renderIPO(); renderBrief(); renderReg(); renderStatus(); renderHome();
-    setInterval(async () => { const [m, n2, t2] = await Promise.all(["market", "news", "topnews"].map(load)); if (m) DATA.market = m; if (n2) DATA.news = n2; if (t2) DATA.top = t2; renderHome(); renderBrief(); }, 5 * 60e3);
+    setInterval(async () => { const [m, n2, t2] = await Promise.all(["market", "news", "topnews"].map(load)); if (m) DATA.market = m; if (n2) DATA.news = n2; if (t2) DATA.top = t2; renderHome(); renderBrief(); }, 10 * 60e3);
     route();
   })();
 })();

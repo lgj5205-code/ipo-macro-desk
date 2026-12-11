@@ -9,6 +9,7 @@ from datetime import datetime
 from common import Status, clean, get, load, now_kst, save, session, stamp, to_num, write_status
 from dart import Dart, dart_view, normname
 import kind
+import ipo38
 
 TODAY = now_kst().strftime("%Y-%m-%d")
 MAX_ENRICH = int(os.environ.get("IPO_MAX_ENRICH", "160"))
@@ -143,6 +144,8 @@ def build_from_kind(book: Book, st: Status):
             continue
         e = book.get(name)
         e["kind"]["공모"] = {k: v for k, v in r.items() if not k.startswith("_")}
+        if r.get("_ids"):
+            e["_kind_offer_id"] = r["_ids"][0]
         off = e.setdefault("offer", {})
         e["market"] = r.get("_market") or e.get("market") or ""
         e["filing_date"] = ymd(col(r, "신고서제출일"))
@@ -263,8 +266,71 @@ def kind_details(e: dict):
         e["notes"].append(f"KIND 상세 조회 실패: {clean(ex)[:100]}")
 
 
-def enrich(e: dict, dart: Dart | None, corp_info: dict, st: Status):
+def _price_band(t: str):
+    nums = [to_num(x) for x in re.findall(r"[\d,]+", t or "") if to_num(x)]
+    return (nums[0], nums[-1]) if nums else (None, None)
+
+
+def deal_info(e: dict, sched38: dict):
+    """공모 딜 카드: KIND 공모 상세 + 38 상세. 확정 전 값은 밴드로, 미발표 값은 빈칸."""
+    oid = e.pop("_kind_offer_id", None)
+    k = {}
+    if oid:
+        ck = f"offer:{oid}"
+        if ck not in KCACHE or "상장완료" not in e["stages"]:
+            try:
+                KCACHE[ck] = kind.offering_detail(oid)
+                time.sleep(0.5)
+            except Exception as ex:  # noqa: BLE001
+                e["notes"].append(f"KIND 공모 상세 실패: {clean(ex)[:80]}")
+        k = KCACHE.get(ck, {})
+    m = sched38.get(normname(e["name"]))
+    d38 = {}
+    if m:
+        ck = f"38:{m['no']}"
+        c = KCACHE.get(ck)
+        done = c and c.get("inst_comp") and c.get("sub_comp") and c.get("fin")
+        if not done:
+            try:
+                KCACHE[ck] = ipo38.detail(m["no"])
+            except Exception as ex:  # noqa: BLE001
+                e["notes"].append(f"38커뮤니케이션 상세 실패: {clean(ex)[:80]}")
+        d38 = KCACHE.get(ck, {}) or {}
+    if not k and not d38:
+        return
+    f = k.get("fields", {})
+    lo, hi = _price_band(f.get("희망공모가격") or d38.get("band") or (m or {}).get("band", ""))
+    final = to_num(re.sub(r"[^\d,]", "", d38.get("final") or (m or {}).get("final") or "")) or e.get("offer", {}).get("price")
+    post = k.get("shares_post")
+    offer_sh = k.get("offer_shares")
+    eok = lambda v: round(v / 1e8, 1) if v else None  # noqa: E731
+    deal = {
+        "industry": f.get("업종") or d38.get("industry") or e.get("industry", ""),
+        "products": f.get("주요제품") or (e.get("products") or {}).get("text", ""),
+        "band": [lo, hi] if lo else None,
+        "final": final or None,
+        "shares_post": post, "offer_shares": offer_sh,
+        "amt_band": [round(k["amt_low"] / 100, 1), round(k["amt_high"] / 100, 1)] if k.get("amt_low") and k.get("amt_high") else None,
+        "amt_final": eok(final * offer_sh) if final and offer_sh else (to_num(re.sub(r"[^\d,]", "", d38.get("amount", ""))) or 0) / 100 or None,
+        "mcap_band": [eok(lo * post), eok(hi * post)] if lo and post else None,
+        "mcap_final": eok(final * post) if final and post else None,
+        "inst_comp": d38.get("inst_comp") or "",
+        "sub_comp": d38.get("sub_comp") or (m or {}).get("sub_comp", ""),
+        "lockup": d38.get("lockup") or "",
+        "bookbuilding": e.get("offer", {}).get("bookbuilding") or f.get("수요예측일정", ""),
+        "subscription": e.get("offer", {}).get("subscription") or f.get("공모청약일정", ""),
+        "listing": e.get("listing_date") or f.get("상장(예정)일", ""),
+        "fin": d38.get("fin"),
+        "fin_kind": {x: f[x] for x in ("매출액(수익)", "법인세차감 전계속사업이익", "순이익") if f.get(x)},
+        "src_kind": k.get("url"), "src_38": d38.get("url"),
+    }
+    e["deal"] = deal
+
+
+def enrich(e: dict, dart: Dart | None, corp_info: dict, st: Status, sched38: dict | None = None):
     kind_details(e)
+    if sched38 is not None and ("공모" in e["kind"] or normname(e["name"]) in sched38):
+        deal_info(e, sched38)
     for src, label in ((e.get("kind_review_detail"), "KIND 예비심사 상세 '주요제품'"), (e.get("kind_listing_detail"), "KIND 신규상장 상세 '주요제품'")):
         f = (src or {}).get("fields", {})
         if f.get("주요제품") and not e.get("products"):
@@ -418,9 +484,10 @@ def main():
     ents.sort(key=lambda e: max([e.get("listing_date") or "", e.get("review_filed") or ""] +
                                 [f["date"] for f in e.get("dart_filings", [])]), reverse=True)
     ns = session(referer="https://m.stock.naver.com/")
+    sched = {normname(x["name"]): x for x in ipo38.schedule(st)}
     for i, e in enumerate(ents):
         if i < MAX_ENRICH:
-            enrich(e, dart, corp_info, st)
+            enrich(e, dart, corp_info, st, sched)
         else:
             e["notes"].append("이번 회차 보강 대상 초과 — 다음 갱신 때 반영")
         if any(s in e["stages"] for s in ("상장완료", "상장예정")):
@@ -431,6 +498,7 @@ def main():
     for e in ents:
         e.pop("_kind_review_id", None)
         e.pop("_kind_listing_ids", None)
+        e.pop("_kind_offer_id", None)
     ents = [finalize(e) for e in ents]
     priced = sum(1 for e in ents if e.get("price"))
     st.ok("네이버 증권 시세", f"{priced}개 종목")
