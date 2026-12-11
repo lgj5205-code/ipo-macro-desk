@@ -97,7 +97,9 @@ def _fin_table(soup, ref_sales: float | None = None) -> dict | None:
                 break
     if best:
         # 오래된 → 최신 순으로 정렬
-        order = sorted(range(len(best["periods"])), key=lambda i: best["periods"][i])
+        order = sorted((i for i in range(len(best["periods"]))
+                        if any(i < len(best[k]) and best[k][i] is not None for k in ("sales", "op", "ni"))),
+                       key=lambda i: best["periods"][i])
         for k in ("periods", "sales", "op", "ni"):
             best[k] = [best[k][i] for i in order if i < len(best[k])]
     return best
