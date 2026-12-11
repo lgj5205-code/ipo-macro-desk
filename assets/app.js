@@ -471,10 +471,10 @@
       const price = x.final ? `<b>${fmt(x.final, 0)}원</b>${x.band ? `<span class="sub">밴드 ${fmt(x.band[0], 0)}~${fmt(x.band[1], 0)}</span>` : ""}` : x.band ? `<span class="band-t">희망</span>${fmt(x.band[0], 0)}~${fmt(x.band[1], 0)}원` : TBD;
       const rng = (f, b) => f ? eokTxt(f) : b ? `<span class="band-t">희망</span>${eokTxt(b[0])}~${eokTxt(b[1])}` : "–";
       return `<tr data-id="${esc(e.name)}"><td><b>${esc(e.name)}</b> <span class="pill p-${esc(e.stage)}">${esc(e.stage)}</span><span class="sub">${esc(x.industry)}</span><span class="sub">${esc(x.products)}</span></td>
+        <td>${finSvg(x.fin)}</td>
         <td><span class="sub">수요예측 ${esc(x.bookbuilding || "–")}</span><span class="sub">청약 ${esc(x.subscription || "–")}</span><span class="sub">상장 ${esc(x.listing || "–")}</span></td>
         <td class="num">${price}</td><td class="num">${rng(x.amt_final, x.amt_band)}</td><td class="num">${rng(x.mcap_final, x.mcap_band)}</td>
-        <td class="num">${x.inst_comp ? esc(x.inst_comp) : TBD}</td><td class="num">${x.sub_comp ? esc(x.sub_comp) : TBD}</td><td class="num">${x.inst_comp && x.lockup ? esc(x.lockup) : TBD}</td>
-        <td>${finSvg(x.fin)}</td></tr>`;
+        <td class="num">${x.inst_comp ? esc(x.inst_comp) : TBD}</td><td class="num">${x.sub_comp ? esc(x.sub_comp) : TBD}</td><td class="num">${x.inst_comp && x.lockup ? esc(x.lockup) : TBD}</td></tr>`;
     }).join("");
     document.querySelectorAll("#deal-table tbody tr").forEach((tr) => tr.onclick = () => { location.hash = "ipo/" + encodeURIComponent(tr.dataset.id); });
   }
