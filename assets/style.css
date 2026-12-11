@@ -241,3 +241,27 @@ main{min-width:0}
 .timeline{max-height:420px}
 .issue{padding:10px 12px}
 .issue li{font-size:13px}
+
+/* 딜 비교 */
+:root{--s1:#1F7A63;--s2:#C27C0E;--s3:#3B6FB6}
+.deal-panel{margin-bottom:14px}
+.legend{font-size:11.5px;color:var(--ink2);display:inline-flex;gap:6px;align-items:center}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-left:4px}
+.legend.sm{font-weight:400}
+.lg-solid{background:var(--accent)}
+.lg-band{background:var(--accent-soft);border:1.5px solid var(--accent)}
+.deal-charts{display:grid;grid-template-columns:150px 1fr 1fr;gap:0 14px;align-items:center;font-size:12px}
+.deal-charts .hd{font-weight:700;color:var(--ink2);padding-bottom:4px;border-bottom:1px solid var(--line)}
+.deal-charts .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:3px 0}
+.deal-charts .nm a{color:var(--ink);text-decoration:none}
+.trk{position:relative;height:16px}
+.trk .b{position:absolute;top:2px;height:12px;border-radius:0 4px 4px 0;background:var(--accent)}
+.trk .bd{position:absolute;top:2px;height:12px;border-radius:2px;background:var(--accent-soft);border:1.5px solid var(--accent)}
+.trk .v{position:absolute;top:0;font-size:11px;color:var(--ink2);white-space:nowrap;font-variant-numeric:tabular-nums}
+#deal-table td{white-space:nowrap}
+#deal-table td:first-child{white-space:normal;min-width:200px;max-width:280px}
+#deal-table .sub{font-size:11.5px;color:var(--ink3);display:block}
+.tbd{color:var(--ink3);font-size:12px}
+.band-t{font-size:11px;color:var(--amber);font-weight:700;margin-right:3px}
+.fin svg{display:block}
+@media (max-width:900px){.deal-charts{grid-template-columns:90px 1fr 1fr}}

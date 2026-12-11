@@ -57,7 +57,7 @@ def schedule(st: Status, pages: int = 3) -> list[dict]:
     return out
 
 
-def _fin_table(soup) -> dict | None:
+def _fin_table(soup, ref_sales: float | None = None) -> dict | None:
     """'매출액/영업이익/순이익' 행과 기간 헤더를 가진 표 (원 또는 백만원)."""
     best = None
     for t in soup.find_all("table"):
@@ -74,7 +74,7 @@ def _fin_table(soup) -> dict | None:
         periods = heads[0][1:]
         if len(heads) > 1 and re.match(r"\d{4}\.\d{2}\.\d{2}", heads[1][0]):
             periods = heads[1]  # 기간 종료일 행
-        periods = [re.sub(r"[^\d.]", "", p)[:10] or p for p in periods]
+        periods = [_plabel(p) for p in periods]
 
         def pick(pred):
             r = next((r for r in rows if r and pred(r[0])), None)
@@ -85,9 +85,9 @@ def _fin_table(soup) -> dict | None:
         ni = pick(lambda l: "당기순이익" in l) or pick(lambda l: l.startswith("순이익"))
         if not ni:
             continue
-        big = max((abs(v) for v in sales + op + ni if v is not None), default=0)
-        unit = "원" if big > 1e9 else "백만원"
-        scale = 1e8 if unit == "원" else 1e2  # → 억원
+        scale = _scale(sales, ref_sales)  # 원/천원/백만원 → 억원 환산 계수
+        if scale is None:
+            continue
         conv = lambda arr: [round(v / scale, 1) if v is not None else None for v in arr]  # noqa: E731
         cand = {"periods": periods, "sales": conv(sales), "op": conv(op), "ni": conv(ni), "unit": "억원",
                 "basis": "증권신고서 기재 재무(38커뮤니케이션 정리)"}
@@ -101,6 +101,36 @@ def _fin_table(soup) -> dict | None:
         for k in ("periods", "sales", "op", "ni"):
             best[k] = [best[k][i] for i in order if i < len(best[k])]
     return best
+
+
+def _plabel(p: str) -> str:
+    p = clean(p)
+    y = re.search(r"(20\d\d)", p)
+    if not y:
+        return p
+    q = re.search(r"(\d)\s*분기", p)
+    if q:
+        return f"{y.group(1)}.{q.group(1)}Q"
+    if "반기" in p:
+        return f"{y.group(1)}.2Q"
+    m = re.search(r"20\d\d[.\-/](\d{1,2})[.\-/]\d{1,2}", p)
+    if m and m.group(1) not in ("12",):
+        return f"{y.group(1)}.{int(m.group(1)) // 3}Q"
+    return y.group(1)
+
+
+def _scale(sales: list, ref: float | None):
+    """참조 매출액(백만원)과 맞춰 단위를 판정. 참조 없으면 크기로 추정하지 않고 백만원 표만 허용."""
+    vals = [v for v in sales if v]
+    if not vals:
+        return None
+    for div in (1e2, 1e5, 1e8):  # 백만원, 천원, 원 → 억원
+        if ref:
+            if any(abs(v / div * 100 / ref - 1) < 0.03 for v in vals):
+                return div
+        elif div == 1e2:
+            return None
+    return None
 
 
 def detail(no: str) -> dict:
@@ -128,7 +158,7 @@ def detail(no: str) -> dict:
         "sub_comp": kv.get("청약경쟁률", ""),
         "lockup": kv.get("의무보유확약", ""),
         "listing": kv.get("신규상장일", ""),
-        "fin": _fin_table(soup),
+        "fin": _fin_table(soup, to_num(re.sub(r"[^\d,.-]", "", kv.get("매출액", "")) or None)),
     }
     time.sleep(0.4)
     return res

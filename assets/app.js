@@ -130,6 +130,17 @@
 
     if (e.notes?.length) html += `<ul class="notes">${e.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
 
+    if (e.deal) {
+      const x = e.deal;
+      html += `<div class="blk"><h3>공모 개요<span class="src">${x.src_kind ? `<a href="${esc(x.src_kind)}" target="_blank" rel="noopener">KIND</a>` : ""} ${x.src_38 ? `<a href="${esc(x.src_38)}" target="_blank" rel="noopener">38커뮤니케이션</a>` : ""}</span></h3>
+        <div class="kv"><div><span>업종</span><b>${esc(x.industry || "–")}</b></div><div><span>주요제품</span><b>${esc(x.products || "–")}</b></div>
+        <div><span>공모가</span><b>${x.final ? fmt(x.final, 0) + "원 (확정)" : x.band ? "희망 " + fmt(x.band[0], 0) + "~" + fmt(x.band[1], 0) + "원" : "미정"}</b></div>
+        <div><span>공모금액</span><b>${x.amt_final ? eokTxt(x.amt_final) : x.amt_band ? "희망 " + eokTxt(x.amt_band[0]) + "~" + eokTxt(x.amt_band[1]) : "–"}</b></div>
+        <div><span>공모 시총</span><b>${x.mcap_final ? eokTxt(x.mcap_final) : x.mcap_band ? "희망 " + eokTxt(x.mcap_band[0]) + "~" + eokTxt(x.mcap_band[1]) : "–"}</b></div>
+        <div><span>기관 경쟁률</span><b>${esc(x.inst_comp || "미정")}</b></div><div><span>청약 경쟁률</span><b>${esc(x.sub_comp || "미정")}</b></div><div><span>의무보유확약</span><b>${esc(x.lockup || "–")}</b></div></div>
+        ${x.fin ? `<p class="meta">연도별 실적 (억원, ${esc(x.fin.basis)})</p>` + finSvg(x.fin) + miniTable([["구분", ...x.fin.periods], ["매출액", ...x.fin.sales.map((v) => fmt(v, 1))], ["영업이익", ...x.fin.op.map((v) => fmt(v, 1))], ["순이익", ...x.fin.ni.map((v) => fmt(v, 1))]]) : ""}</div>`;
+    }
+
     // KIND 상세
     const kd = (obj, title) => {
       if (!obj || (!Object.keys(obj.fields || {}).length && !(obj.tables || []).length)) return "";
@@ -409,13 +420,72 @@
     }
   }
 
+
+  /* ---------------- 공모 딜 비교 ---------------- */
+  const TBD = '<span class="tbd">미정</span>';
+  const eokTxt = (v) => v == null ? "–" : v >= 10000 ? fmt(v / 10000, 2) + "조" : fmt(v, 0) + "억";
+  function finSvg(f) {
+    if (!f || !f.periods?.length) return '<span class="tbd">실적 미수집</span>';
+    const W = 150, H = 46, n = f.periods.length, gw = W / n, bw = Math.min(9, (gw - 6) / 3);
+    const vals = [...f.sales, ...f.op, ...f.ni].filter((v) => v != null);
+    const mx = Math.max(...vals.map(Math.abs), 1), hasNeg = vals.some((v) => v < 0);
+    const base = hasNeg ? H * 0.62 : H - 10, sc = (hasNeg ? H * 0.58 : H - 12) / mx;
+    let g = `<line x1="0" x2="${W}" y1="${base}" y2="${base}" stroke="#CFC8B8" stroke-width="1"/>`;
+    f.periods.forEach((p, i) => {
+      [["sales", "var(--s1)"], ["op", "var(--s2)"], ["ni", "var(--s3)"]].forEach(([k, c], j) => {
+        const v = f[k][i]; if (v == null) return;
+        const h = Math.max(1, Math.abs(v) * sc), x = i * gw + 3 + j * (bw + 1);
+        g += `<rect x="${x}" y="${v >= 0 ? base - h : base}" width="${bw}" height="${Math.min(h, H - 1)}" rx="1.5" fill="${c}"><title>${esc(p)} ${k === "sales" ? "매출액" : k === "op" ? "영업이익" : "순이익"} ${fmt(v, 1)}억원</title></rect>`;
+      });
+      g += `<text x="${i * gw + gw / 2}" y="${H + 9}" font-size="8.5" text-anchor="middle" fill="#7B827E">${esc(String(p).slice(2, 7).replace(".", "."))}</text>`;
+    });
+    const last = f.periods.length - 1;
+    const tip = f.periods.map((p, i) => `${p}: 매출 ${fmt(f.sales[i], 0)} / 영업 ${fmt(f.op[i], 0)} / 순익 ${fmt(f.ni[i], 0)}억`).join("\n");
+    return `<div class="fin" title="${esc(tip)}\n(${esc(f.basis)})"><svg width="${W}" height="${H + 11}" role="img" aria-label="연도별 실적">${g}</svg>
+      <span class="sub">${esc(f.periods[last])} 매출 ${fmt(f.sales[last], 0)}억 · 영업 <b class="${sign(f.op[last])}">${fmt(f.op[last], 0)}</b> · 순익 <b class="${sign(f.ni[last])}">${fmt(f.ni[last], 0)}</b></span></div>`;
+  }
+  function dealRows() {
+    const d = DATA.ipo; if (!d) return [];
+    const cut = new Date(Date.now() - 75 * 864e5).toISOString().slice(0, 10);
+    return d.items.filter((e) => e.deal && (e.stage !== "상장완료" || (e.listing_date || "") >= cut))
+      .sort((a, b) => (b.deal.listing || b.key_date || "").localeCompare(a.deal.listing || a.key_date || ""));
+  }
+  function bar(final, band, max) {
+    const pct = (v) => Math.max(0.5, (v / max) * 82);
+    if (final) return `<div class="b" style="width:${pct(final)}%"></div><span class="v" style="left:${pct(final) + 1.5}%">${eokTxt(final)}</span>`;
+    if (band && band[0]) return `<div class="bd" style="left:${pct(band[0])}%;width:${Math.max(0.8, pct(band[1]) - pct(band[0]))}%"></div><span class="v" style="left:${pct(band[1]) + 1.5}%">${eokTxt(band[0])}~${eokTxt(band[1])}</span>`;
+    return `<span class="v tbd" style="left:0">미정</span>`;
+  }
+  function renderDeals() {
+    const rows = dealRows();
+    if (!rows.length) { $("#deal-charts").innerHTML = '<div class="na">공모 딜 데이터 수집 전</div>'; $("#deal-table tbody").innerHTML = ""; return; }
+    const top = rows.slice(0, 22);
+    const mA = Math.max(...top.map((e) => e.deal.amt_final || e.deal.amt_band?.[1] || 0), 1);
+    const mM = Math.max(...top.map((e) => e.deal.mcap_final || e.deal.mcap_band?.[1] || 0), 1);
+    $("#deal-charts").innerHTML = `<div class="hd">회사 (상장일)</div><div class="hd">공모금액</div><div class="hd">공모 시가총액</div>` +
+      top.map((e) => `<div class="nm"><a href="#ipo/${encodeURIComponent(e.name)}">${esc(e.name)}</a> <span class="meta">${esc((e.deal.listing || "").slice(5))}</span></div>
+        <div class="trk" title="${esc(e.name)} 공모금액">${bar(e.deal.amt_final, e.deal.amt_band, mA)}</div>
+        <div class="trk" title="${esc(e.name)} 공모 시총">${bar(e.deal.mcap_final, e.deal.mcap_band, mM)}</div>`).join("");
+    $("#deal-table tbody").innerHTML = rows.map((e) => {
+      const x = e.deal;
+      const price = x.final ? `<b>${fmt(x.final, 0)}원</b>${x.band ? `<span class="sub">밴드 ${fmt(x.band[0], 0)}~${fmt(x.band[1], 0)}</span>` : ""}` : x.band ? `<span class="band-t">희망</span>${fmt(x.band[0], 0)}~${fmt(x.band[1], 0)}원` : TBD;
+      const rng = (f, b) => f ? eokTxt(f) : b ? `<span class="band-t">희망</span>${eokTxt(b[0])}~${eokTxt(b[1])}` : "–";
+      return `<tr data-id="${esc(e.name)}"><td><b>${esc(e.name)}</b> <span class="pill p-${esc(e.stage)}">${esc(e.stage)}</span><span class="sub">${esc(x.industry)}</span><span class="sub">${esc(x.products)}</span></td>
+        <td><span class="sub">수요예측 ${esc(x.bookbuilding || "–")}</span><span class="sub">청약 ${esc(x.subscription || "–")}</span><span class="sub">상장 ${esc(x.listing || "–")}</span></td>
+        <td class="num">${price}</td><td class="num">${rng(x.amt_final, x.amt_band)}</td><td class="num">${rng(x.mcap_final, x.mcap_band)}</td>
+        <td class="num">${x.inst_comp ? esc(x.inst_comp) : TBD}</td><td class="num">${x.sub_comp ? esc(x.sub_comp) : TBD}</td><td class="num">${x.inst_comp && x.lockup ? esc(x.lockup) : TBD}</td>
+        <td>${finSvg(x.fin)}</td></tr>`;
+    }).join("");
+    document.querySelectorAll("#deal-table tbody tr").forEach((tr) => tr.onclick = () => { location.hash = "ipo/" + encodeURIComponent(tr.dataset.id); });
+  }
+
   /* ---------------- 부트 ---------------- */
   (async () => {
     const [ipo, market, news, reg, status, top] = await Promise.all(["ipo", "market", "news", "regulation", "status", "topnews"].map(load));
     Object.assign(DATA, { ipo, market, news, reg, status, top });
     const ups = [ipo?.updated, market?.updated, news?.updated].filter(Boolean).sort();
     $("#rail-updated").textContent = ups.length ? `최근 갱신 ${ups[ups.length - 1]}` : "아직 수집 전";
-    renderIPO(); renderBrief(); renderReg(); renderStatus(); renderHome();
+    renderIPO(); renderDeals(); renderBrief(); renderReg(); renderStatus(); renderHome();
     setInterval(async () => { const [m, n2, t2] = await Promise.all(["market", "news", "topnews"].map(load)); if (m) DATA.market = m; if (n2) DATA.news = n2; if (t2) DATA.top = t2; renderHome(); renderBrief(); }, 10 * 60e3);
     route();
   })();

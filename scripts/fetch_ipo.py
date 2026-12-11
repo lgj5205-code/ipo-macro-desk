@@ -283,7 +283,7 @@ def deal_info(e: dict, sched38: dict):
                 time.sleep(0.5)
             except Exception as ex:  # noqa: BLE001
                 e["notes"].append(f"KIND 공모 상세 실패: {clean(ex)[:80]}")
-        k = KCACHE.get(ck, {})
+        k = KCACHE.get(ck, {}) or {}
     m = sched38.get(normname(e["name"]))
     d38 = {}
     if m:
@@ -311,7 +311,8 @@ def deal_info(e: dict, sched38: dict):
         "final": final or None,
         "shares_post": post, "offer_shares": offer_sh,
         "amt_band": [round(k["amt_low"] / 100, 1), round(k["amt_high"] / 100, 1)] if k.get("amt_low") and k.get("amt_high") else None,
-        "amt_final": eok(final * offer_sh) if final and offer_sh else (to_num(re.sub(r"[^\d,]", "", d38.get("amount", ""))) or 0) / 100 or None,
+        "amt_final": eok(final * offer_sh) if final and offer_sh else
+        (round(to_num(re.sub(r"[^\d,]", "", d38.get("amount", ""))) / 100, 1) if final and to_num(re.sub(r"[^\d,]", "", d38.get("amount", ""))) else None),
         "mcap_band": [eok(lo * post), eok(hi * post)] if lo and post else None,
         "mcap_final": eok(final * post) if final and post else None,
         "inst_comp": d38.get("inst_comp") or "",

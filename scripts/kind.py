@@ -139,12 +139,13 @@ def _parse_table(html: str) -> list[dict]:
 
 
 STALE: dict = {}
+BLOCKED = {"n": 0}
 
 
 def fetch_page(key: str, st: Status, months: int = 12) -> list[dict]:
     """KIND 화면 수집. 차단(403 등) 시 직전 성공분을 재사용하고 그 사실을 기록."""
     cache = load("kind_rows.json", {}) or {}
-    rows = _fetch_page(key, st, months)
+    rows = _fetch_page(key, st, months) if BLOCKED["n"] < 2 else []
     if rows:
         cache[key] = {"at": stamp(), "rows": rows}
         save("kind_rows.json", cache)
@@ -203,6 +204,8 @@ def _fetch_page(key: str, st: Status, months: int = 12) -> list[dict]:
                 last_err = e
         raise RuntimeError(last_err or "결과 표가 비어 있음(차단 또는 구조 변경 가능)")
     except Exception as e:  # noqa: BLE001
+        if "403" in str(e):
+            BLOCKED["n"] += 1
         st.fail(f"KIND {cfg['label']}", e, url_main)
         return []
 
@@ -263,6 +266,8 @@ def _kv(html: str) -> dict:
 
 
 def review_detail(biz_proc_no: str) -> dict:
+    if BLOCKED["n"] >= 2:
+        raise RuntimeError("KIND 접속 차단 상태 — 상세 조회 생략")
     url = f"{BASE}/listinvstg/listinvstgcom.do?method=searchListInvstgCorpDetail&bizProcNo={biz_proc_no}"
     s = session(referer=f"{BASE}/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain")
     r = get(s, url, tries=2)
@@ -272,6 +277,8 @@ def review_detail(biz_proc_no: str) -> dict:
 
 
 def listing_detail(isur_cd: str, bz_procs_no: str) -> dict:
+    if BLOCKED["n"] >= 2:
+        raise RuntimeError("KIND 접속 차단 상태 — 상세 조회 생략")
     url = f"{BASE}/listinvstg/listcomdetail.do?method=searchListComDetailMain"
     s = session(referer=f"{BASE}/listinvstg/listingcompany.do?method=searchListingTypeMain")
     r = post(s, url, {"scrnGb": "new", "isurCd": isur_cd, "bzProcsNo": bz_procs_no}, tries=2)
@@ -283,8 +290,15 @@ def listing_detail(isur_cd: str, bz_procs_no: str) -> dict:
 def offering_detail(bz_procs_no: str) -> dict:
     """공모기업 상세: 업종·주요제품·최근 실적·희망공모가·공모 전후 주식수·공모금액 하한/상한."""
     url = f"{BASE}/listinvstg/pubofrprogcomdetail.do?method=searchProgComDetailMain&bzProcsNo={bz_procs_no}"
+    if BLOCKED["n"] >= 2:
+        raise RuntimeError("KIND 접속 차단 상태 — 이번 회차 상세 조회 생략")
     s = session(referer=f"{BASE}/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain")
-    r = get(s, url, tries=2)
+    try:
+        r = get(s, url, tries=1, timeout=15)
+        BLOCKED["n"] = 0
+    except Exception:
+        BLOCKED["n"] += 1
+        raise
     d = _kv(r.text)
     soup = BeautifulSoup(r.text, "lxml")
     rows = [[clean(c.get_text(" ")) for c in tr.find_all(["th", "td"])] for tr in soup.find_all("tr")]

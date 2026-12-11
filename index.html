@@ -91,6 +91,20 @@
         <div class="stamp" id="ipo-stamp"></div>
       </header>
       <div id="ipo-alert"></div>
+      <section class="panel deal-panel">
+        <div class="panel-head"><h2>공모 딜 비교 (최근·진행 중)</h2>
+          <span class="legend"><i class="lg-solid"></i>확정 <i class="lg-band"></i>희망밴드(하단~상단) · 단위 억원</span></div>
+        <div class="deal-charts" id="deal-charts"></div>
+        <div class="table-wrap" style="margin-top:12px">
+          <table class="grid" id="deal-table">
+            <thead><tr><th>회사 · 업종 · 주요제품</th><th>일정</th><th class="num">공모가</th><th class="num">공모금액</th><th class="num">공모 시총</th>
+              <th class="num">기관 경쟁률</th><th class="num">청약 경쟁률</th><th class="num">확약</th>
+              <th>실적 <span class="legend sm"><i style="background:var(--s1)"></i>매출 <i style="background:var(--s2)"></i>영업이익 <i style="background:var(--s3)"></i>순이익</span></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="fine">출처: KIND 공모기업 상세(업종·제품·희망공모가·공모 후 주식수·공모금액 밴드), 38커뮤니케이션(확정공모가·기관/청약 경쟁률·의무보유확약·증권신고서 기재 연도별 실적). 공모 시총 = 공모가 × 공모 후 상장주식수. 수요예측·청약 전 항목은 '미정'으로 표시하고 추정하지 않습니다.</p>
+      </section>
       <div class="stage-strip" id="stage-strip"></div>
       <div class="toolbar">
         <input id="q" type="search" placeholder="회사명·주관사·업종 검색" aria-label="검색">
