@@ -243,12 +243,86 @@ def timeline(*groups: dict, limit: int = 40) -> list[dict]:
     return out[:limit]
 
 
+NAVER_NEWS = {"main": "주요뉴스", "flash": "실시간 속보", "rank": "많이 본 뉴스"}
+
+
+def naver_stock_news(s, st: Status) -> dict:
+    out = {}
+    for key, label in NAVER_NEWS.items():
+        cat = {"main": "mainnews", "flash": "flashnews", "rank": "ranknews"}[key]
+        url = f"https://m.stock.naver.com/front-api/news/category?category={cat}&page=1&pageSize=30"
+        try:
+            j = get(s, url).json()
+            items = []
+            for r in j.get("result") or []:
+                dt = clean(r.get("datetime"))
+                at = f"{dt[:4]}-{dt[4:6]}-{dt[6:8]} {dt[8:10]}:{dt[10:12]}" if len(dt) >= 12 else ""
+                try:
+                    from datetime import datetime as _dt
+                    ts = _dt.strptime(dt[:14], "%Y%m%d%H%M%S").replace(tzinfo=KST).timestamp()
+                except Exception:  # noqa: BLE001
+                    ts = 0
+                items.append({
+                    "title": clean(r.get("titleFull") or r.get("title")),
+                    "lead": clean(r.get("body"))[:220],
+                    "press": clean(r.get("officeName")),
+                    "link": f"https://n.news.naver.com/mnews/article/{r.get('officeId')}/{r.get('articleId')}",
+                    "at": at, "ts": ts,
+                })
+            out[key] = {"label": f"네이버 증권 {label}", "items": items}
+            st.ok(f"네이버 증권 {label}", f"{len(items)}건", "https://m.stock.naver.com/news")
+        except Exception as e:  # noqa: BLE001
+            st.fail(f"네이버 증권 {label}", e, url)
+    return out
+
+
+def google_top(s, st: Status, topic: str = "BUSINESS") -> dict:
+    """Google 뉴스 비즈니스 톱스토리: 다수 언론 동시 보도를 묶은 클러스터(관련 기사 포함)."""
+    url = f"https://news.google.com/rss/headlines/section/topic/{topic}?hl=ko&gl=KR&ceid=KR:ko"
+    try:
+        r = get(s, url)
+        soup = BeautifulSoup(r.content, "xml")
+        items = []
+        for it in soup.find_all("item")[:30]:
+            title = clean(it.title.text if it.title else "")
+            src = clean(it.source.text if it.source else "")
+            if src and title.endswith(f" - {src}"):
+                title = title[: -len(src) - 3]
+            try:
+                dt = email.utils.parsedate_to_datetime(it.pubDate.text).astimezone(KST)
+            except Exception:  # noqa: BLE001
+                dt = None
+            rel = []
+            desc = BeautifulSoup(it.description.text if it.description else "", "lxml")
+            for li in desc.find_all("li"):
+                a = li.find("a")
+                f = li.find("font")
+                if not a:
+                    continue
+                t = clean(a.get_text())
+                if norm(t) == norm(title):
+                    continue
+                rel.append({"title": t, "press": clean(f.get_text()) if f else "", "link": a.get("href", "")})
+            items.append({"title": title, "press": src, "link": clean(it.link.text if it.link else ""),
+                          "at": dt.strftime("%Y-%m-%d %H:%M") if dt else "", "ts": dt.timestamp() if dt else 0,
+                          "related": rel[:6], "cluster": len(rel) + 1})
+        st.ok("Google 뉴스 비즈니스 톱뉴스", f"{len(items)}건", "https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx6TVdZU0FtdHZHZ0pMVWlnQVAB?hl=ko&gl=KR&ceid=KR:ko")
+        return {"label": "경제·비즈니스 톱뉴스", "items": items}
+    except Exception as e:  # noqa: BLE001
+        st.fail("Google 뉴스 비즈니스 톱뉴스", e, url)
+        return {"label": "경제·비즈니스 톱뉴스", "items": []}
+
+
 def main():
     st = Status("news")
     s = session()
     brief = collect(s, BRIEF_TOPICS, MAX_AGE_DAYS["brief"], st, per=PER_BRIEF)
     reg = collect(s, REG_TOPICS, MAX_AGE_DAYS["reg"], st, per=14,
                   must=re.compile(REG_KEYWORDS.pattern + r"|금감원|금융위|거래소|감리|제재|주관"))
+    top = {"updated": stamp(), "stock": naver_stock_news(session(referer="https://m.stock.naver.com/"), st),
+           "biz": google_top(s, st)}
+    if top["stock"] or top["biz"]["items"]:
+        save("topnews.json", top)
     official = sorted(fsc_press(s, st) + fss_press(s, st), key=lambda x: x.get("at", ""), reverse=True)
     save("news.json", {
         "updated": stamp(),
