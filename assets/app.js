@@ -303,11 +303,31 @@
     if (ai?.length) {
       body += ai.map((line) => `<li class="ai-line">${esc(line)}</li>`).join("");
     }
-    body += (kws || []).map((k) => `<li><details><summary><span class="kw">${esc(k.kw)} ${k.count}건</span><span class="ttl">${esc(k.title)}</span></summary>
+    body += (kws || []).slice(0, 3).map((k) => `<li><details><summary><span class="kw">${esc(k.kw)} ${k.count}건</span><span class="ttl">${esc(k.title)}</span></summary>
         <div class="rel"><div class="meta">${esc(k.press)} · ${esc(k.at)} · <a href="${esc(k.link)}" target="_blank" rel="noopener">원문 보기</a></div>
         ${(k.related || []).length ? `<div class="meta" style="margin-top:6px">관련 기사</div><ul>${k.related.map((r) => `<li><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title)}</a> <span class="meta">${esc(r.press)} · ${esc(hhmm(r.at) || r.at)}</span></li>`).join("")}</ul>` : ""}</div></details></li>`).join("");
     if (!body) body = items.slice(0, 3).map((n) => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span class="meta">${esc(n.press)}</span></li>`).join("") || '<li class="na">수집된 기사 없음</li>';
     return `<div class="issue"><h3>${esc(label || sec?.label || key)}<a href="#${label ? "reg" : "brief"}">기사 ${items.length}건 →</a></h3><ul>${body}</ul></div>`;
+  }
+
+  const hm = (at) => (at || "").slice(11, 16);
+  function renderTopNews() {
+    const t = DATA.top;
+    if (!t) { $("#stock-main").innerHTML = '<li class="na">증시 뉴스 수집 전 (다음 갱신 때 표시)</li>'; return; }
+    const NZ = (a) => (a || []).filter((n) => !/^\s*[\[〔(](알립니다|게시판|인사|부고|모집|공지|포토|사진|영상)[\]〕)]/.test(n.title));
+    $("#stock-src").textContent = `네이버 증권 · ${t.updated}`;
+    const st = t.stock || {};
+    $("#stock-main").innerHTML = NZ(st.main?.items).slice(0, 14).map((n, i) => i < 3
+      ? `<li class="lead"><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a><span class="m">${esc(n.press)} ${esc(hm(n.at))}</span>${n.lead ? `<p>${esc(n.lead)}…</p>` : ""}</li>`
+      : `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a><span class="m">${esc(n.press)} ${esc(hm(n.at))}</span></li>`).join("") || '<li class="na">없음</li>';
+    $("#stock-rank").innerHTML = NZ(st.rank?.items).slice(0, 10).map((n) => `<li><span><a href="${esc(n.link)}" target="_blank" rel="noopener" title="${esc(n.lead)}">${esc(n.title)}</a><span class="m">${esc(n.press)}</span></span></li>`).join("") || '<li class="na">없음</li>';
+    $("#stock-flash").innerHTML = NZ(st.flash?.items).slice(0, 8).map((n) => `<li><span class="tm">${esc(hm(n.at))}</span><span><a href="${esc(n.link)}" target="_blank" rel="noopener" title="${esc(n.lead)}">${esc(n.title)}</a><span class="m">${esc(n.press)}</span></span></li>`).join("") || '<li class="na">없음</li>';
+    const NOISE = /^\s*[\[〔(](알립니다|게시판|인사|부고|모집|공지|포토|사진|영상)[\]〕)]/;
+    const biz = (t.biz?.items || []).filter((n) => !NOISE.test(n.title)).slice(0, 16);
+    $("#biz-top").innerHTML = biz.map((n) => `<li><details><summary>${n.cluster > 1 ? `<span class="cl">관련 ${n.cluster - 1}</span>` : ""}<span class="ttl">${esc(n.title)}</span></summary>
+        <div class="rel"><div><a href="${esc(n.link)}" target="_blank" rel="noopener">원문: ${esc(n.press)} →</a></div>
+        ${(n.related || []).map((r) => `<div>· <a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title)}</a> <span class="meta">${esc(r.press)}</span></div>`).join("")}</div></details>
+        <span class="m">${esc(n.press)} ${esc(hm(n.at))}</span></li>`).join("") || '<li class="na">없음</li>';
   }
 
   let tlFilter = "";
@@ -350,6 +370,7 @@
     }
     $("#home-issues").innerHTML = issues || '<div class="alert">뉴스 데이터가 아직 없습니다.</div>';
     renderTimeline();
+    renderTopNews();
 
     // IPO
     const d = DATA.ipo;
@@ -390,12 +411,12 @@
 
   /* ---------------- 부트 ---------------- */
   (async () => {
-    const [ipo, market, news, reg, status] = await Promise.all(["ipo", "market", "news", "regulation", "status"].map(load));
-    Object.assign(DATA, { ipo, market, news, reg, status });
+    const [ipo, market, news, reg, status, top] = await Promise.all(["ipo", "market", "news", "regulation", "status", "topnews"].map(load));
+    Object.assign(DATA, { ipo, market, news, reg, status, top });
     const ups = [ipo?.updated, market?.updated, news?.updated].filter(Boolean).sort();
     $("#rail-updated").textContent = ups.length ? `최근 갱신 ${ups[ups.length - 1]}` : "아직 수집 전";
     renderIPO(); renderBrief(); renderReg(); renderStatus(); renderHome();
-    setInterval(async () => { const [m, n2] = await Promise.all(["market", "news"].map(load)); if (m) DATA.market = m; if (n2) DATA.news = n2; renderHome(); renderBrief(); }, 5 * 60e3);
+    setInterval(async () => { const [m, n2, t2] = await Promise.all(["market", "news", "topnews"].map(load)); if (m) DATA.market = m; if (n2) DATA.news = n2; if (t2) DATA.top = t2; renderHome(); renderBrief(); }, 5 * 60e3);
     route();
   })();
 })();

@@ -20,8 +20,8 @@ from common import KST, Status, clean, get, load, now_kst, save, session, stamp,
 
 PER_BRIEF = 18
 BRIEF_TOPICS = {
-    "macro": ("경제·매크로", ["한국은행 기준금리", "소비자물가 OR 수출입동향 OR 경상수지", "미 연준 OR FOMC 금리", "환율 원달러"]),
     "market": ("증시", ["코스피 마감", "코스닥 마감", "외국인 순매수 코스피", "뉴욕증시 마감"]),
+    "macro": ("경제·매크로", ["한국은행 기준금리", "소비자물가 OR 수출입동향 OR 경상수지", "미 연준 OR FOMC 금리", "환율 원달러"]),
     "realestate": ("부동산", ["아파트 매매가격 한국부동산원", "부동산 대책 국토교통부", "주택담보대출 금리 가계대출", "PF 부동산 리스크"]),
     "capital": ("IB·자본시장", ["IPO 수요예측", "공모주 청약 경쟁률", "회사채 수요예측", "유상증자 OR 블록딜 OR 메자닌"]),
 }
@@ -243,6 +243,7 @@ def timeline(*groups: dict, limit: int = 40) -> list[dict]:
     return out[:limit]
 
 
+NOISE = re.compile(r"^\s*[\[〔(](알립니다|게시판|인사|부고|모집|공지|사고|포토|사진|영상)[\]〕)]")
 NAVER_NEWS = {"main": "주요뉴스", "flash": "실시간 속보", "rank": "많이 본 뉴스"}
 
 
@@ -255,6 +256,8 @@ def naver_stock_news(s, st: Status) -> dict:
             j = get(s, url).json()
             items = []
             for r in j.get("result") or []:
+                if NOISE.search(clean(r.get("titleFull") or r.get("title"))):
+                    continue
                 dt = clean(r.get("datetime"))
                 at = f"{dt[:4]}-{dt[4:6]}-{dt[6:8]} {dt[8:10]}:{dt[10:12]}" if len(dt) >= 12 else ""
                 try:
@@ -285,6 +288,8 @@ def google_top(s, st: Status, topic: str = "BUSINESS") -> dict:
         items = []
         for it in soup.find_all("item")[:30]:
             title = clean(it.title.text if it.title else "")
+            if NOISE.search(title):
+                continue
             src = clean(it.source.text if it.source else "")
             if src and title.endswith(f" - {src}"):
                 title = title[: -len(src) - 3]
