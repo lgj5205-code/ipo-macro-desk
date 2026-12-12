@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 20:58 KST",
+ "updated": "2026-12-13 02:10 KST",
  "items": [
   {
    "name": "코스피",
@@ -515,7 +515,7 @@
    "value": 8.188,
    "chg": 0.0124,
    "pct": 0.15,
-   "asof": "2026-12-12 07:28 KST",
+   "asof": "2026-12-12 07:25 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/JPYKRW=X",
    "spark": [
@@ -551,7 +551,7 @@
    "value": 1428.1,
    "chg": -5.93,
    "pct": -0.41,
-   "asof": "2026-12-12 07:28 KST",
+   "asof": "2026-12-12 07:25 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/EURKRW=X",
    "spark": [
@@ -894,10 +894,10 @@
    "name": "비트코인",
    "group": "가상자산",
    "unit": "$",
-   "value": 47687.55,
-   "chg": 757.1047,
-   "pct": 1.61,
-   "asof": "2026-12-12 20:58 KST",
+   "value": 47873.45,
+   "chg": 943.0047,
+   "pct": 2.01,
+   "asof": "2026-12-13 02:10 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BTC-USD",
    "spark": [
@@ -930,7 +930,7 @@
     50420.1289,
     46876.6289,
     46930.4453,
-    47687.5508
+    47873.4492
    ]
   }
  ]
