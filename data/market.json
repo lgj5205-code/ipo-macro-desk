@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 02:10 KST",
+ "updated": "2026-12-13 14:42 KST",
  "items": [
   {
    "name": "코스피",
@@ -478,7 +478,7 @@
    "value": 1323.7,
    "chg": -2.21,
    "pct": -0.17,
-   "asof": "2026-12-12 12:30 KST",
+   "asof": "2026-12-13 12:30 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/KRW=X",
    "spark": [
@@ -591,7 +591,6 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
    "spark": [
-    103.17,
     103.41,
     103.55,
     103.49,
@@ -765,7 +764,6 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/CL=F",
    "spark": [
-    88.74,
     88.56,
     85.72,
     86.01,
@@ -799,7 +797,6 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BZ=F",
    "spark": [
-    95.82,
     95.84,
     92.44,
     93.14,
@@ -819,7 +816,7 @@
     90.75,
     89.7,
     90.18,
-    84.77
+    83.04
    ]
   },
   {
@@ -833,7 +830,6 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/GC=F",
    "spark": [
-    3885.3,
     3886.3,
     3853.0,
     3864.2,
@@ -867,7 +863,6 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/HG=F",
    "spark": [
-    6.1825,
     6.0795,
     5.9975,
     5.976,
@@ -887,17 +882,17 @@
     5.5025,
     5.5785,
     5.475,
-    5.389
+    5.464
    ]
   },
   {
    "name": "비트코인",
    "group": "가상자산",
    "unit": "$",
-   "value": 47873.45,
-   "chg": 943.0047,
-   "pct": 2.01,
-   "asof": "2026-12-13 02:10 KST",
+   "value": 48465.84,
+   "chg": 1535.3947,
+   "pct": 3.27,
+   "asof": "2026-12-13 14:42 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BTC-USD",
    "spark": [
@@ -930,7 +925,7 @@
     50420.1289,
     46876.6289,
     46930.4453,
-    47873.4492
+    48465.8398
    ]
   }
  ]
