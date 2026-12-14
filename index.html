@@ -20,10 +20,12 @@
       <a href="#brief" data-view="brief" title="마켓 브리핑"><span class="ico" aria-hidden="true">↗</span><span class="lb">시황</span></a>
       <a href="#reg" data-view="reg" title="규제·가이드라인"><span class="ico" aria-hidden="true">§</span><span class="lb">규제</span></a>
       <a href="#status" data-view="status" title="데이터 출처·상태"><span class="ico" aria-hidden="true">i</span><span class="lb">상태</span></a>
+      <a href="#" id="open-settings" title="갱신 설정"><span class="ico" aria-hidden="true">⚙</span><span class="lb">갱신</span></a>
     </nav>
   </aside>
 
   <main id="main">
+    <div id="refresh-bar" class="refresh-bar" hidden></div>
     <!-- 홈 -->
     <section id="view-home" class="view" hidden>
       <header class="view-head">
@@ -180,6 +182,20 @@
   <div id="drawer-body"></div>
 </aside>
 
+<dialog id="settings" class="settings">
+  <form method="dialog">
+    <h2>접속 시 자동 갱신 설정</h2>
+    <p>이 사이트는 예약 실행 없이, <b>페이지를 열 때 데이터가 30분 이상 지났으면</b> GitHub Actions 수집을 실행합니다(IPO는 6시간 이상 지났을 때 함께 갱신). 실행에는 이 저장소 전용 GitHub 토큰이 필요하며, 토큰은 <b>이 브라우저(localStorage)에만</b> 저장되고 사이트·저장소에는 올라가지 않습니다.</p>
+    <ol class="steps">
+      <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Fine-grained token 생성</a> → Repository access: <b>Only select repositories → ipo-macro-desk</b></li>
+      <li>Permissions → Repository permissions → <b>Actions: Read and write</b> (나머지 없음)</li>
+      <li>생성된 토큰(github_pat_…)을 아래에 붙여넣고 저장</li>
+    </ol>
+    <input id="gh-token" type="password" placeholder="github_pat_..." autocomplete="off">
+    <div class="row"><button type="button" id="save-token">저장·확인</button><button type="button" id="del-token" class="ghost">삭제</button><button value="close" class="ghost">닫기</button></div>
+    <p id="token-msg" class="meta"></p>
+  </form>
+</dialog>
 <footer class="foot">IPO·매크로 데스크 · 공개 자료 자동 수집(KIND·OpenDART·네이버 증권·Google 뉴스·금융위·금감원) · 투자 권유 아님 · <span id="rail-updated"></span></footer>
 <script src="assets/app.js"></script>
 </body>

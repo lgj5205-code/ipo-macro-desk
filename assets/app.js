@@ -479,6 +479,72 @@
     document.querySelectorAll("#deal-table tbody tr").forEach((tr) => tr.onclick = () => { location.hash = "ipo/" + encodeURIComponent(tr.dataset.id); });
   }
 
+
+  /* ---------------- 접속 시 갱신 ---------------- */
+  const REPO = "lgj5205-code/ipo-macro-desk";
+  const TK = "ipodesk_gh_token", LAST = "ipodesk_last_dispatch";
+  const STALE_MKT = 30 * 60e3, STALE_IPO = 6 * 3600e3;
+  const kstDate = (t) => { const m = (t || "").match(/(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})/); return m ? new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:00+09:00`) : null; };
+  const ageMin = (t) => { const d = kstDate(t); return d ? Math.round((Date.now() - d) / 60e3) : 1e9; };
+  const ageTxt = (m) => m >= 1e9 ? "기록 없음" : m < 60 ? `${m}분 전` : m < 1440 ? `${Math.round(m / 60)}시간 전` : `${Math.round(m / 1440)}일 전`;
+  const rbar = (html, warn = false) => { const b = $("#refresh-bar"); b.hidden = !html; b.className = "refresh-bar" + (warn ? " warn" : ""); b.innerHTML = html || ""; };
+  async function dispatch(target) {
+    const tok = localStorage.getItem(TK);
+    const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/update-data.yml/dispatches`, {
+      method: "POST", headers: { Authorization: `Bearer ${tok}`, Accept: "application/vnd.github+json" },
+      body: JSON.stringify({ ref: "main", inputs: { target } }) });
+    if (r.status !== 204) throw new Error(`GitHub ${r.status}`);
+    localStorage.setItem(LAST, JSON.stringify({ at: Date.now(), target }));
+  }
+  async function reloadAll() {
+    const [ipo, market, news, reg, status, top] = await Promise.all(["ipo", "market", "news", "regulation", "status", "topnews"].map(load));
+    Object.assign(DATA, { ipo: ipo || DATA.ipo, market: market || DATA.market, news: news || DATA.news, reg: reg || DATA.reg, status: status || DATA.status, top: top || DATA.top });
+    renderIPO(); renderDeals(); renderBrief(); renderReg(); renderStatus(); renderHome();
+  }
+  function poll(before, target, startedAt) {
+    const t0 = Date.now();
+    const iv = setInterval(async () => {
+      const m = await load("market"), i = await load("ipo");
+      const doneM = m && m.updated !== before.m && ageMin(m.updated) < 20;
+      const doneI = target !== "all" || (i && i.updated !== before.i);
+      const el = Math.round((Date.now() - startedAt) / 60e3);
+      if (doneM && doneI) { clearInterval(iv); await reloadAll(); rbar(`✓ 최신 데이터로 갱신했습니다 (${esc(m.updated)})`); setTimeout(() => rbar(""), 8000); return; }
+      if (Date.now() - t0 > (target === "all" ? 25 : 12) * 60e3) { clearInterval(iv); rbar(`갱신이 예상보다 오래 걸립니다. <a href="https://github.com/${REPO}/actions" target="_blank" rel="noopener">Actions 실행 상태 보기</a>`, true); return; }
+      rbar(`<span class="spin"></span> 최신 데이터 수집 중… ${el}분 경과 (${target === "all" ? "시세·뉴스·IPO, 약 5~15분" : "시세·뉴스, 약 2~4분"}). 완료되면 자동으로 반영됩니다.`);
+    }, 30e3);
+  }
+  async function refreshOnOpen() {
+    const mAge = ageMin(DATA.market?.updated), iAge = ageMin(DATA.ipo?.updated);
+    if (mAge * 60e3 < STALE_MKT && iAge * 60e3 < STALE_IPO) return;
+    const target = iAge * 60e3 >= STALE_IPO ? "all" : "market";
+    const tok = localStorage.getItem(TK);
+    if (!tok) {
+      rbar(`데이터 기준: 시세·뉴스 ${ageTxt(mAge)}, IPO ${ageTxt(iAge)}. 링크를 열 때 자동 갱신하려면 <button id="go-set">갱신 설정</button>에서 토큰을 한 번 등록하세요. <a href="https://github.com/${REPO}/actions/workflows/update-data.yml" target="_blank" rel="noopener">수동 실행</a>`, true);
+      $("#go-set").onclick = () => $("#settings").showModal();
+      return;
+    }
+    const before = { m: DATA.market?.updated, i: DATA.ipo?.updated };
+    const last = JSON.parse(localStorage.getItem(LAST) || "null");
+    let startedAt = Date.now();
+    if (last && Date.now() - last.at < 15 * 60e3 && (last.target === target || last.target === "all")) {
+      startedAt = last.at;   // 직전에 실행한 수집이 아직 진행 중
+    } else {
+      try { await dispatch(target); }
+      catch (e) { rbar(`자동 갱신 실행 실패 (${esc(e.message)}). 토큰 권한(Actions 읽기·쓰기)과 만료일을 확인하세요. <button id="go-set">갱신 설정</button>`, true); $("#go-set").onclick = () => $("#settings").showModal(); return; }
+    }
+    rbar(`<span class="spin"></span> 데이터가 ${ageTxt(mAge)} 기준이라 최신 데이터를 수집하고 있습니다. 완료되면 자동 반영됩니다.`);
+    poll(before, target, startedAt);
+  }
+  $("#open-settings").onclick = (ev) => { ev.preventDefault(); $("#gh-token").value = localStorage.getItem(TK) ? "••••••••(저장됨)" : ""; $("#token-msg").textContent = ""; $("#settings").showModal(); };
+  $("#save-token").onclick = async () => {
+    const v = $("#gh-token").value.trim();
+    if (!v || v.startsWith("••")) { $("#token-msg").textContent = "토큰을 붙여넣어 주세요."; return; }
+    const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows`, { headers: { Authorization: `Bearer ${v}` } }).catch(() => null);
+    if (r && r.ok) { localStorage.setItem(TK, v); $("#token-msg").textContent = "✓ 저장했습니다. 이제 페이지를 열 때 데이터가 오래됐으면 자동으로 갱신합니다."; refreshOnOpen(); }
+    else $("#token-msg").textContent = `확인 실패 (${r ? r.status : "네트워크"}) — 저장소 선택과 Actions 권한을 확인하세요.`;
+  };
+  $("#del-token").onclick = () => { localStorage.removeItem(TK); $("#gh-token").value = ""; $("#token-msg").textContent = "삭제했습니다."; };
+
   /* ---------------- 부트 ---------------- */
   (async () => {
     const [ipo, market, news, reg, status, top] = await Promise.all(["ipo", "market", "news", "regulation", "status", "topnews"].map(load));
@@ -486,7 +552,7 @@
     const ups = [ipo?.updated, market?.updated, news?.updated].filter(Boolean).sort();
     $("#rail-updated").textContent = ups.length ? `최근 갱신 ${ups[ups.length - 1]}` : "아직 수집 전";
     renderIPO(); renderDeals(); renderBrief(); renderReg(); renderStatus(); renderHome();
-    setInterval(async () => { const [m, n2, t2] = await Promise.all(["market", "news", "topnews"].map(load)); if (m) DATA.market = m; if (n2) DATA.news = n2; if (t2) DATA.top = t2; renderHome(); renderBrief(); }, 10 * 60e3);
+    refreshOnOpen();
     route();
   })();
 })();

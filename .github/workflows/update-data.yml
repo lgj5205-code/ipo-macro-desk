@@ -1,19 +1,10 @@
-name: 데이터 자동 갱신
+name: 데이터 갱신(접속 시 실행)
 
 on:
-  schedule:
-    # 시세·뉴스: 평일 KST 08:00~20:00 매시 정각 (UTC 23:00~11:00)
-    - cron: "0 23 * * 0-4"
-    - cron: "0 0-11 * * 1-5"
-    # 야간·주말: 3시간 간격
-    - cron: "30 14,17,20 * * *"
-    - cron: "30 2,5,8 * * 0,6"
-    # IPO 파이프라인(KIND·38·DART·네이버): 매일 KST 07:10 / 12:10 / 18:10
-    - cron: "10 22,3,9 * * *"
   workflow_dispatch:
     inputs:
       target:
-        description: "갱신 대상 (all / market / ipo)"
+        description: "갱신 대상 (all / market / ipo / ipo+price)"
         default: "all"
         required: false
       kind_debug:
@@ -51,7 +42,7 @@ jobs:
         run: |
           T="${{ github.event.inputs.target }}"
           if [ -z "$T" ]; then
-            if [ "${{ github.event.schedule }}" = "10 22,3,9 * * *" ]; then T=ipo; else T=market; fi
+            T=market
           fi
           echo "target=$T" >> "$GITHUB_OUTPUT"
           echo "target=$T"
@@ -66,8 +57,10 @@ jobs:
         if: steps.t.outputs.target == 'ipo' || steps.t.outputs.target == 'all'
         run: |
           python scripts/fetch_ipo.py || echo "::warning::ipo 실패"
-          # IPO 회차에는 보유 종목 시세도 같이 갱신
-          python scripts/fetch_market.py || true
+
+      - name: 신규상장 시세만
+        if: steps.t.outputs.target == 'market'
+        run: python scripts/refresh_prices.py || true
 
       - name: 커밋·푸시
         run: |
