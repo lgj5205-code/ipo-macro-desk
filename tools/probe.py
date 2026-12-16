@@ -1,22 +1,14 @@
-import re, requests
+import sys, re
+sys.path.insert(0, "scripts")
+from common import session
 from bs4 import BeautifulSoup
-s = requests.Session(); s.headers["User-Agent"] = "Mozilla/5.0"
-r = s.get("http://www.38.co.kr/html/fund/index.htm?o=k", timeout=25); r.encoding = "euc-kr"
-soup = BeautifulSoup(r.text, "lxml")
-for t in soup.find_all("table"):
-    if t.find("table"):
-        continue
-    trs = [tr for tr in t.find_all("tr") if "데스틴파워" in tr.get_text() or "종목명" in tr.get_text()]
-    for tr in trs[:3]:
-        print("R", " | ".join(" ".join(c.get_text().split()) for c in tr.find_all(["th", "td"])), [a.get("href") for a in tr.find_all("a")][:2])
-a = next(a for a in soup.find_all("a", href=re.compile(r"/fund/\?o=v")) if "데스틴" in a.get_text())
-u = "http://www.38.co.kr" + a["href"]
-r = s.get(u, timeout=25); r.encoding = "euc-kr"
-print("== DETAIL", u)
-for t in BeautifulSoup(r.text, "lxml").find_all("table"):
-    if t.find("table"):
-        continue
-    for tr in t.find_all("tr"):
-        line = " | ".join(" ".join(c.get_text().split()) for c in tr.find_all(["th", "td"]) if c.get_text().strip())
-        if line and len(line) < 260 and re.search(r"경쟁률|매출|영업이익|순이익|시가총액|확정|희망|확약|업종|구분|20\d\d", line):
-            print("  ", line)
+from urllib.parse import quote
+s = session(referer="https://search.naver.com/")
+for q in ["데스틴파워 상장", "피지티 공모"]:
+    r = s.get("https://search.naver.com/search.naver?where=news&sort=1&query=" + quote(q), timeout=20)
+    print("=====", q, r.status_code, len(r.text))
+    soup = BeautifulSoup(r.text, "lxml")
+    for a in soup.select("a[href*='n.news.naver.com'], a.news_tit")[:4]:
+        print("  A", a.get("href")[:90], "|", a.get_text(" ", strip=True)[:80])
+    txt = soup.get_text(" ", strip=True)
+    i = txt.find(q.split()[0]); print("  T", txt[i:i+600])
