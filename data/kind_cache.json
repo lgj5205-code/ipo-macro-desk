@@ -4247,9 +4247,9 @@
  "38:2363": {
   "url": "http://www.38.co.kr/html/fund/?o=v&no=2363",
   "industry": "그 외 기타 화학제품 제조업",
-  "band": "18,000 ~ 20,000 원",
+  "band": "15,000 ~ 18,000 원",
   "final": "- 원",
-  "amount": "25,200 (백만원)",
+  "amount": "21,000 (백만원)",
   "inst_comp": "",
   "sub_comp": "",
   "lockup": "0.00%",
@@ -4290,7 +4290,7 @@
   "final": "6,000 원",
   "amount": "12,000 (백만원)",
   "inst_comp": "217.02:1",
-  "sub_comp": "",
+  "sub_comp": "41.38:1 (비례 83:1)",
   "lockup": "1.85%",
   "listing": "2026.12.22",
   "fin": {
@@ -4457,8 +4457,8 @@
   "band": "9,500 ~ 11,500 원",
   "final": "11,500 원",
   "amount": "25,875 (백만원)",
-  "inst_comp": "",
-  "sub_comp": "",
+  "inst_comp": "879.92:1",
+  "sub_comp": "1795.57:1 (비례 3591:1)",
   "lockup": "1.07%",
   "listing": "2026.12.23",
   "fin": {
@@ -4512,10 +4512,10 @@
   "band": "9,700 ~ 12,200 원",
   "final": "8,000 원",
   "amount": "14,080 (백만원)",
-  "inst_comp": "",
-  "sub_comp": "",
+  "inst_comp": "65.52",
+  "sub_comp": "123.88:1 (비례 248:1)",
   "lockup": "0.00%",
-  "listing": "",
+  "listing": "2026.12.24",
   "fin": {
    "periods": [
     "2023",
@@ -6108,7 +6108,13 @@
    "모집": "2,000,000",
    "매출": "250,000",
    "총액": "2,250,000",
-   "투자설명서": "[엠디에스코리아]예비투자설명서(2026.11.17).pdf"
+   "투자설명서": "[엠디에스코리아]예비투자설명서(2026.11.17).pdf",
+   "상장주식수": "보통주",
+   "의무보유": "보통주",
+   "우리사주": "보통주",
+   "자발적의무보유": "보통주",
+   "의무확약": "보통주",
+   "유통가능주식수": "보통주"
   },
   "shares_pre": 5000000.0,
   "shares_post": 7090000.0,
@@ -6146,7 +6152,13 @@
    "모집": "2,200,000",
    "매출": "0",
    "총액": "2,200,000",
-   "투자설명서": "데스틴파워_예비투자설명서.pdf"
+   "투자설명서": "데스틴파워_예비투자설명서.pdf",
+   "상장주식수": "보통주",
+   "의무보유": "보통주",
+   "우리사주": "보통주",
+   "자발적의무보유": "보통주",
+   "의무확약": "보통주",
+   "유통가능주식수": "보통주"
   },
   "shares_pre": 12293425.0,
   "shares_post": 14559425.0,
@@ -9199,5 +9211,62 @@
   },
   "tables": [],
   "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpDetail&bizProcNo=20260326000236"
+ },
+ "review:20261201000094": {
+  "fields": {
+   "회사명": "키움히어로제3호기업인수목적",
+   "회사영문명": "Kiwoom Hero No.3 Special Purpose Acquisition Company Co., Ltd.",
+   "설립일": "2026-11-20",
+   "국적": "대한민국",
+   "대표이사": "황영만",
+   "종업원수": "5 명",
+   "업종": "금융 지원 서비스업",
+   "기업구분": "일반",
+   "주요제품": "기업 인수합병",
+   "본점소재지": "서울특별시 영등포구 의사당대로 96",
+   "결산월": "12 월",
+   "주당액면가": "100 원",
+   "매출액(수익)": "(백만원)",
+   "법인세차감 전계속사업이익": "(백만원)",
+   "순이익": "(백만원)",
+   "자기자본": "(백만원)",
+   "최대주주": "에이온인베스트먼트",
+   "최대주주 지분율": "97 %",
+   "심사청구일": "2026-12-16",
+   "심사결과": "-",
+   "상장(예정)주식수": "6,500,000 주",
+   "공모(예정)주식수": "6,200,000 주",
+   "상장주선인": "키움증권(주)",
+   "감사인": "삼정회계법인"
+  },
+  "tables": [],
+  "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpDetail&bizProcNo=20261201000094"
+ },
+ "38:2366": {
+  "url": "http://www.38.co.kr/html/fund/?o=v&no=2366",
+  "industry": "그외 기타 분류안된 비금속 광물제품 제조업",
+  "band": "21,000 ~ 26,000 원",
+  "final": "- 원",
+  "amount": "81,060 (백만원)",
+  "inst_comp": "",
+  "sub_comp": "",
+  "lockup": "0.00%",
+  "listing": "",
+  "fin": null
+ },
+ "listing:0159C:20261118000084": {
+  "fields": {},
+  "tables": [],
+  "url": "https://kind.krx.co.kr/listinvstg/listcomdetail.do?method=searchListComDetailMain"
+ },
+ "listing:0227D:20260730000119": {
+  "fields": {},
+  "tables": [],
+  "url": "https://kind.krx.co.kr/listinvstg/listcomdetail.do?method=searchListComDetailMain"
+ },
+ "listing:25889:20261117000083": {
+  "fields": {},
+  "tables": [],
+  "url": "https://kind.krx.co.kr/listinvstg/listcomdetail.do?method=searchListComDetailMain"
  }
 }
