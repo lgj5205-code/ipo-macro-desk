@@ -4,7 +4,7 @@ from __future__ import annotations
 import os
 import re
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from common import Status, clean, get, load, now_kst, save, session, stamp, to_num, write_status
 from dart import Dart, dart_view, normname
@@ -328,6 +328,50 @@ def deal_info(e: dict, sched38: dict):
     e["deal"] = deal
 
 
+def company_news(e: dict, ns_sess):
+    """네이버 뉴스 검색(최신순) → 기사 og:title/og:description 을 요약으로. 6시간 캐시."""
+    from urllib.parse import quote
+    from bs4 import BeautifulSoup
+    ck = f"news:{e['name']}"
+    c = KCACHE.get(ck)
+    if c and time.time() - c.get("t", 0) < 6 * 3600:
+        e["news"] = c["items"]
+        return
+    items = []
+    try:
+        q = quote(f"{e['name']} 상장")
+        r = get(ns_sess, f"https://search.naver.com/search.naver?where=news&sort=1&query={q}", tries=1, timeout=15)
+        links = []
+        for a in BeautifulSoup(r.text, "lxml").select("a[href*='n.news.naver.com/mnews/article']"):
+            h = a["href"].split("?")[0]
+            if h not in links:
+                links.append(h)
+        for h in links[:6]:
+            if len(items) >= 3:
+                break
+            try:
+                rr = get(ns_sess, h, tries=1, timeout=12)
+                sp = BeautifulSoup(rr.text, "lxml")
+                og = lambda k: (sp.find("meta", property=k) or {}).get("content", "")  # noqa: E731
+                title = clean(og("og:title"))
+                if e["name"].replace("(주)", "")[:3] not in title + og("og:description"):
+                    continue
+                press = clean((sp.find("meta", attrs={"name": "twitter:creator"}) or {}).get("content", "")) or clean(og("og:article:author"))
+                dt = sp.select_one("[data-date-time]")
+                items.append({"title": title, "summary": clean(og("og:description"))[:160], "link": h,
+                              "press": press, "at": (dt["data-date-time"][:16] if dt else "")})
+                time.sleep(0.3)
+            except Exception:  # noqa: BLE001
+                continue
+    except Exception:  # noqa: BLE001
+        pass
+    KCACHE[ck] = {"t": time.time(), "items": items}
+    e["news"] = items
+
+
+ACTIVE = ("공모진행", "상장예정", "예심승인", "스팩합병")
+
+
 def enrich(e: dict, dart: Dart | None, corp_info: dict, st: Status, sched38: dict | None = None):
     kind_details(e)
     if sched38 is not None and ("공모" in e["kind"] or normname(e["name"]) in sched38):
@@ -485,6 +529,7 @@ def main():
     ents.sort(key=lambda e: max([e.get("listing_date") or "", e.get("review_filed") or ""] +
                                 [f["date"] for f in e.get("dart_filings", [])]), reverse=True)
     ns = session(referer="https://m.stock.naver.com/")
+    newsess = session(referer="https://search.naver.com/")
     sched = {normname(x["name"]): x for x in ipo38.schedule(st)}
     for i, e in enumerate(ents):
         if i < MAX_ENRICH:
@@ -493,6 +538,10 @@ def main():
             e["notes"].append("이번 회차 보강 대상 초과 — 다음 갱신 때 반영")
         if any(s in e["stages"] for s in ("상장완료", "상장예정")):
             naver_price(e, ns, st)
+        recent = (e.get("listing_date") or "") >= (now_kst() - timedelta(days=30)).strftime("%Y-%m-%d") or \
+            (e.get("review_filed") or "") >= (now_kst() - timedelta(days=30)).strftime("%Y-%m-%d")
+        if i < 60 and (any(s in e["stages"] for s in ACTIVE) or recent):
+            company_news(e, newsess)
     if dart:
         dart.flush()
     save("kind_cache.json", dict(list(KCACHE.items())[-500:]))
