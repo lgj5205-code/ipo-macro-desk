@@ -332,7 +332,7 @@ def company_news(e: dict, ns_sess):
     """네이버 뉴스 검색(최신순) → 기사 og:title/og:description 을 요약으로. 6시간 캐시."""
     from urllib.parse import quote
     from bs4 import BeautifulSoup
-    ck = f"news:{e['name']}"
+    ck = f"news2:{e['name']}"
     c = KCACHE.get(ck)
     if c and time.time() - c.get("t", 0) < 6 * 3600:
         e["news"] = c["items"]
@@ -346,7 +346,7 @@ def company_news(e: dict, ns_sess):
             h = a["href"].split("?")[0]
             if h not in links:
                 links.append(h)
-        for h in links[:6]:
+        for h in links[:8]:
             if len(items) >= 3:
                 break
             try:
@@ -354,7 +354,7 @@ def company_news(e: dict, ns_sess):
                 sp = BeautifulSoup(rr.text, "lxml")
                 og = lambda k: (sp.find("meta", property=k) or {}).get("content", "")  # noqa: E731
                 title = clean(og("og:title"))
-                if e["name"].replace("(주)", "")[:3] not in title + og("og:description"):
+                if e["name"].replace("(주)", "").strip()[:4] not in title:
                     continue
                 press = clean((sp.find("meta", attrs={"name": "twitter:creator"}) or {}).get("content", "")) or clean(og("og:article:author"))
                 dt = sp.select_one("[data-date-time]")

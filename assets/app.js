@@ -574,8 +574,8 @@
       const doneI = target !== "all" || (i && i.updated !== before.i);
       const el = Math.round((Date.now() - startedAt) / 60e3);
       if (doneM && doneI) { clearInterval(iv); await reloadAll(); rbar(`✓ 최신 데이터로 갱신했습니다 (${esc(m.updated)})`); setTimeout(() => rbar(""), 8000); return; }
-      if (Date.now() - t0 > (target === "all" ? 25 : 12) * 60e3) { clearInterval(iv); rbar(`갱신이 예상보다 오래 걸립니다. <a href="https://github.com/${REPO}/actions" target="_blank" rel="noopener">Actions 실행 상태 보기</a>`, true); return; }
-      rbar(`<span class="spin"></span> 최신 데이터 수집 중… ${el}분 경과 (${target === "all" ? "시세·뉴스·IPO, 약 5~15분" : "시세·뉴스, 약 2~4분"}). 완료되면 자동으로 반영됩니다.`);
+      if (Date.now() - t0 > (target === "all" ? 35 : 12) * 60e3) { clearInterval(iv); rbar(`갱신이 예상보다 오래 걸립니다. <a href="https://github.com/${REPO}/actions" target="_blank" rel="noopener">Actions 실행 상태 보기</a>`, true); return; }
+      rbar(`<span class="spin"></span> 최신 데이터 수집 중… ${el}분 경과 (${target === "all" ? "시세·뉴스·IPO, 약 10~25분" : "시세·뉴스, 약 2~4분"}). 완료되면 자동으로 반영됩니다.`);
     }, 30e3);
   }
   async function refreshOnOpen() {
