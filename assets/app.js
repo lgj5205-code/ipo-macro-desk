@@ -60,7 +60,7 @@
     const hideSpac = $("#hide-spac").checked;
     let rows = d.items.filter((e) => (!stageFilter || e.stage === stageFilter)
       && (!hideSpac || !(e.tags || []).includes("스팩") || (e.tags || []).includes("스팩합병"))
-      && (!q || [e.name, e.underwriter, e.industry, e.market].join(" ").toLowerCase().includes(q)));
+      && (!q || [e.name, e.underwriter, uwList(e.underwriter).join(" "), e.industry, e.market].join(" ").toLowerCase().includes(q)));
     const s = $("#sort").value;
     if (s === "name") rows.sort((a, b) => a.name.localeCompare(b.name, "ko"));
     else if (s === "vs") rows.sort((a, b) => (b.price?.vs_offer ?? -1e9) - (a.price?.vs_offer ?? -1e9));
@@ -140,6 +140,8 @@
         <div><span>기관 경쟁률</span><b>${esc(x.inst_comp || "미정")}</b></div><div><span>청약 경쟁률</span><b>${esc(x.sub_comp || "미정")}</b></div><div><span>의무보유확약</span><b>${esc(x.lockup || "–")}</b></div></div>
         ${x.fin ? `<p class="meta">연도별 실적 (억원, ${esc(x.fin.basis)})</p>` + finSvg(x.fin) + miniTable([["구분", ...x.fin.periods], ["매출액", ...x.fin.sales.map((v) => fmt(v, 1))], ["영업이익", ...x.fin.op.map((v) => fmt(v, 1))], ["순이익", ...x.fin.ni.map((v) => fmt(v, 1))]]) : ""}</div>`;
     }
+
+    if (e.news?.length) html += `<div class="blk"><h3>관련 기사<span class="src">네이버 뉴스 · 최신순</span></h3><ul class="dc-news" style="border:0">${e.news.map((n) => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span class="meta">${esc(n.press)} ${esc(n.at)}</span>${n.summary ? `<p>${esc(n.summary)}</p>` : ""}</li>`).join("")}</ul></div>`;
 
     // KIND 상세
     const kd = (obj, title) => {
@@ -480,6 +482,69 @@
   }
 
 
+
+  /* ---------------- 홈: IPO 딜 카드 / 주관사 리그테이블 ---------------- */
+  const shortUW = (u) => (u || "").replace(/주식회사|\(주\)|㈜|\s/g, "").replace(/증권$/, "증권");
+  const uwList = (u) => (u || "").split(/[,·\/]/).map(shortUW).filter(Boolean);
+  const offerAmt = (e) => e.deal?.amt_final ?? (e.offer?.amount ? Number(String(e.offer.amount).replace(/[^\d.]/g, "")) : null);
+  function snapLine(e) {
+    const it = e.filing_snapshot?.items || {};
+    const g = (k) => { const key = Object.keys(it).find((x) => x.includes(k)); if (!key) return null; const n = Number(String(it[key]).replace(/[^0-9.-]/g, "")); return isNaN(n) ? null : n / 100; };
+    const sv = g("매출"), nv = g("순이익");
+    return sv == null ? "" : `청구 당시 매출 ${fmt(sv, 0)}억 · 순이익 <b class="${sign(nv)}">${fmt(nv, 0)}억</b>`;
+  }
+  function renderHomeDeals() {
+    const d = DATA.ipo; if (!d) return;
+    const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    const act = d.items.filter((e) => ["공모진행", "상장예정"].includes(e.stage) || (e.stage === "상장완료" && (e.listing_date || "") >= new Date(Date.now() - 10 * 864e5).toISOString().slice(0, 10)))
+      .sort((a, b) => ((a.stage === "상장완료") - (b.stage === "상장완료")) || (a.stage === "상장완료" ? (b.listing_date || "").localeCompare(a.listing_date || "") : (a.listing_date || "9999").localeCompare(b.listing_date || "9999"))).slice(0, 12);
+    $("#home-deals").innerHTML = act.map((e) => {
+      const x = e.deal || {};
+      const price = x.final ? `${fmt(x.final, 0)}원` : x.band ? `희망 ${fmt(x.band[0], 0)}~${fmt(x.band[1], 0)}` : e.offer?.price ? `${fmt(e.offer.price, 0)}원` : "미정";
+      const mcap = x.mcap_final ? eokTxt(x.mcap_final) : x.mcap_band ? `희망 ${eokTxt(x.mcap_band[0])}~${eokTxt(x.mcap_band[1])}` : "–";
+      const next = [["수요예측", x.bookbuilding || e.offer?.bookbuilding], ["청약", x.subscription || e.offer?.subscription], ["상장", x.listing || e.listing_date]]
+        .map(([k, v]) => [k, ((v || "").match(/\d{4}-\d{2}-\d{2}/g) || []).pop()]).find(([, v]) => v && v >= today);
+      const perf = e.price?.vs_offer != null ? `<b class="${sign(e.price.vs_offer)}">${arrow(e.price.vs_offer)}${fmt(Math.abs(e.price.vs_offer), 1)}%</b>` : "–";
+      const news = (e.news || []).slice(0, 2);
+      return `<div class="dc"><div class="dc-h"><span><a class="nm" href="#ipo/${encodeURIComponent(e.name)}">${esc(e.name)}</a> <span class="pill p-${esc(e.stage)}">${esc(e.stage)}</span></span>
+          <span class="d">${next ? `${next[0]} ${next[1].slice(5).replace("-", "/")}` : e.stage === "상장완료" ? `상장 ${esc((e.listing_date || "").slice(5))}` : ""}</span></div>
+        <div class="dc-meta">${esc(x.industry || e.industry || "")}${(x.products || e.products?.text) ? ` · <b>${esc((x.products || e.products.text).slice(0, 60))}</b>` : ""}<br>주관 ${esc(uwList(e.underwriter).join(", ") || "–")}</div>
+        <div class="dc-body"><div class="dc-kv">
+          <div><span>공모가</span><b>${price}</b></div><div><span>공모금액</span><b>${x.amt_final ? eokTxt(x.amt_final) : x.amt_band ? "희망 " + eokTxt(x.amt_band[1]) : "–"}</b></div><div><span>공모 시총</span><b>${mcap}</b></div>
+          <div><span>기관 경쟁률</span><b>${esc(x.inst_comp || "미정")}</b></div><div><span>청약 경쟁률</span><b>${esc((x.sub_comp || "미정").split(" ")[0])}</b></div><div><span>공모가 대비</span>${perf}</div></div>
+          <div>${x.fin ? finSvg(x.fin) : `<span class="meta">${snapLine(e) || "실적 미수집"}</span>`}</div></div>
+        ${news.length ? `<ul class="dc-news">${news.map((n) => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span class="meta">${esc(n.press)} ${esc((n.at || "").slice(5, 10))}</span>${n.summary ? `<p>${esc(n.summary.slice(0, 110))}…</p>` : ""}</li>`).join("")}</ul>` : ""}</div>`;
+    }).join("") || '<div class="na">진행 중 딜 없음</div>';
+  }
+  let uwFilter = "";
+  function renderLeague() {
+    const d = DATA.ipo; if (!d) return;
+    const cut = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+    const m = {};
+    d.items.forEach((e) => uwList(e.underwriter).forEach((u) => {
+      const r = (m[u] ||= { n: 0, amt: 0, rets: [], act: 0, deals: [] });
+      if (e.stage === "상장완료" && (e.listing_date || "") >= cut) {
+        r.n++; r.amt += offerAmt(e) || 0; r.deals.push(e);
+        if (e.price?.vs_offer != null && !(e.tags || []).includes("스팩")) r.rets.push(e.price.vs_offer);
+      }
+      if (["공모진행", "예심승인", "예심청구"].includes(e.stage)) { r.act++; r.deals.push(e); }
+    }));
+    const rows = Object.entries(m).filter(([, r]) => r.n + r.act > 0).sort((a, b) => b[1].amt - a[1].amt || b[1].n - a[1].n);
+    $("#league tbody").innerHTML = rows.slice(0, 15).map(([u, r]) => {
+      const avg = r.rets.length ? r.rets.reduce((a, b) => a + b, 0) / r.rets.length : null;
+      const up = r.rets.filter((v) => v > 0).length;
+      const recent = r.deals.sort((a, b) => (b.key_date || "").localeCompare(a.key_date || "")).slice(0, 3).map((e) => `<a href="#ipo/${encodeURIComponent(e.name)}">${esc(e.name)}</a>`).join(", ");
+      return `<tr data-uw="${esc(u)}" class="${uwFilter === u ? "on" : ""}"><td><b>${esc(u)}</b></td><td class="num">${r.n}</td><td class="num">${r.amt ? eokTxt(r.amt) : "–"}</td>
+        <td class="num ${sign(avg)}">${avg == null ? "–" : `${arrow(avg)} ${fmt(Math.abs(avg), 1)}%`}</td><td class="num">${r.rets.length ? `${up} / ${r.rets.length - up}` : "–"}</td><td class="num">${r.act || "–"}</td><td>${recent}</td></tr>`;
+    }).join("");
+    document.querySelectorAll("#league tbody tr").forEach((tr) => tr.onclick = (ev) => {
+      if (ev.target.tagName === "A") return;
+      uwFilter = uwFilter === tr.dataset.uw ? "" : tr.dataset.uw;
+      $("#q").value = uwFilter; renderRows(); renderLeague();
+      if (uwFilter) $("#ipo-table").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
   /* ---------------- 접속 시 갱신 ---------------- */
   const REPO = "lgj5205-code/ipo-macro-desk";
   const TK = "ipodesk_gh_token", LAST = "ipodesk_last_dispatch";
@@ -499,7 +564,7 @@
   async function reloadAll() {
     const [ipo, market, news, reg, status, top] = await Promise.all(["ipo", "market", "news", "regulation", "status", "topnews"].map(load));
     Object.assign(DATA, { ipo: ipo || DATA.ipo, market: market || DATA.market, news: news || DATA.news, reg: reg || DATA.reg, status: status || DATA.status, top: top || DATA.top });
-    renderIPO(); renderDeals(); renderBrief(); renderReg(); renderStatus(); renderHome();
+    renderIPO(); renderDeals(); renderLeague(); renderBrief(); renderReg(); renderStatus(); renderHome(); renderHomeDeals();
   }
   function poll(before, target, startedAt) {
     const t0 = Date.now();
@@ -551,7 +616,7 @@
     Object.assign(DATA, { ipo, market, news, reg, status, top });
     const ups = [ipo?.updated, market?.updated, news?.updated].filter(Boolean).sort();
     $("#rail-updated").textContent = ups.length ? `최근 갱신 ${ups[ups.length - 1]}` : "아직 수집 전";
-    renderIPO(); renderDeals(); renderBrief(); renderReg(); renderStatus(); renderHome();
+    renderIPO(); renderDeals(); renderLeague(); renderBrief(); renderReg(); renderStatus(); renderHome(); renderHomeDeals();
     refreshOnOpen();
     route();
   })();

@@ -285,3 +285,50 @@ main{min-width:0}
 .settings p,.settings li{font-size:13px;line-height:1.55}
 .settings input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font:inherit;margin:6px 0}
 .settings .row{display:flex;gap:8px}
+
+/* 홈: IPO 좌측 */
+.home-grid.ipo-left{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.home-ipo,.home-news{display:grid;gap:16px;min-width:0;align-content:start}
+.deal-cards{display:grid;gap:10px}
+.dc{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#FBF8F1}
+.dc-h{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.dc-h a.nm{font-weight:800;font-size:15px;color:var(--ink);text-decoration:none}
+.dc-h .d{font-size:12px;color:var(--ink2);white-space:nowrap}
+.dc-meta{font-size:12px;color:var(--ink2);margin:3px 0 6px}
+.dc-meta b{color:var(--ink);font-weight:600}
+.dc-body{display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:10px;align-items:start}
+.dc-kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 8px;font-size:12px}
+.dc-kv span{display:block;color:var(--ink3);font-size:10.5px}
+.dc-kv b{font-variant-numeric:tabular-nums}
+.dc-news{margin:8px 0 0;padding:0;list-style:none;border-top:1px dashed #E2DCCF}
+.dc-news li{padding:5px 0;font-size:12.5px;line-height:1.45}
+.dc-news a{color:var(--ink);font-weight:600;text-decoration:none}
+.dc-news a:hover{color:var(--accent);text-decoration:underline}
+.dc-news p{margin:2px 0 0;color:var(--ink2);font-size:12px}
+#league tbody tr{cursor:pointer}
+#league tbody tr.on{background:var(--accent-soft)}
+#league td{white-space:nowrap}
+#league td:last-child{white-space:normal;font-size:12px;color:var(--ink2);min-width:200px}
+
+/* 모바일 */
+@media (max-width:900px){
+  .shell{grid-template-columns:1fr;padding-bottom:64px}
+  .rail{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:20;height:auto;flex-direction:row;padding:4px 4px calc(4px + env(safe-area-inset-bottom));gap:0;box-shadow:0 -4px 14px rgba(0,0,0,.15)}
+  .rail .brand{display:none}
+  .rail nav{flex-direction:row;width:100%;justify-content:space-around}
+  .rail nav a{flex:1;padding:6px 0}
+  .rail nav a .ico{font-size:18px}
+  .rail nav a .lb{font-size:11px}
+  #open-settings{background:#2B4C44}
+  main{padding:12px 10px 20px}
+  .home-grid.ipo-left{grid-template-columns:1fr}
+  .dc-body{grid-template-columns:1fr}
+  .dc-kv{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .view-head{flex-direction:column;align-items:flex-start;gap:4px}
+  .stamp{text-align:left}
+  .deal-charts{grid-template-columns:84px 1fr 1fr;font-size:11px}
+  .drawer{width:100vw;padding:16px 14px 80px}
+  .foot{padding:10px 12px 80px}
+}
+.refresh-bar[hidden]{display:none}
+#league{font-size:12.5px}

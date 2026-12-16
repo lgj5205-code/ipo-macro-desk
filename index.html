@@ -36,8 +36,32 @@
         <div class="stamp" id="home-stamp"></div>
       </header>
       <div class="ticker" id="home-ticker" aria-label="주요 시장 지표"></div>
-      <div class="home-grid">
-        <div class="home-main">
+      <div class="home-grid ipo-left">
+        <div class="home-ipo">
+          <section class="panel">
+            <div class="panel-head"><h2>IPO 진행 딜</h2><a href="#ipo" class="more">IPO 전체 →</a></div>
+            <div class="deal-cards" id="home-deals"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><h2>IPO 파이프라인</h2><a href="#ipo" class="more">전체 보기 →</a></div>
+            <div class="mini-stages" id="home-stages"></div>
+            <h3 class="sub-h">다가오는 일정 (14일)</h3>
+            <ul class="cal" id="home-cal"></ul>
+            <h3 class="sub-h">최근 상장 · 공모가 대비</h3>
+            <ul class="mini-list" id="home-recent"></ul>
+            <h3 class="sub-h">신규 예비심사 청구</h3>
+            <ul class="mini-list" id="home-review"></ul>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><h2>규제·가이드라인</h2><a href="#reg" class="more">전체 보기 →</a></div>
+            <ul class="mini-list" id="home-reg"></ul>
+          </section>
+          <section class="panel slim">
+            <div class="panel-head"><h2>데이터 상태</h2><a href="#status" class="more">상세 →</a></div>
+            <div id="home-status"></div>
+          </section>
+        </div>
+        <div class="home-news">
           <section class="panel">
             <div class="panel-head"><h2><span class="live-dot" aria-hidden="true"></span>증시 주요뉴스</h2><span class="meta" id="stock-src"></span></div>
             <div class="two-col">
@@ -60,26 +84,6 @@
             <ol class="timeline" id="home-timeline"></ol>
           </section>
         </div>
-        <div class="home-side">
-          <section class="panel">
-            <div class="panel-head"><h2>IPO 파이프라인</h2><a href="#ipo" class="more">전체 보기 →</a></div>
-            <div class="mini-stages" id="home-stages"></div>
-            <h3 class="sub-h">다가오는 일정 (14일)</h3>
-            <ul class="cal" id="home-cal"></ul>
-            <h3 class="sub-h">최근 상장 · 공모가 대비</h3>
-            <ul class="mini-list" id="home-recent"></ul>
-            <h3 class="sub-h">신규 예비심사 청구</h3>
-            <ul class="mini-list" id="home-review"></ul>
-          </section>
-          <section class="panel">
-            <div class="panel-head"><h2>규제·가이드라인</h2><a href="#reg" class="more">전체 보기 →</a></div>
-            <ul class="mini-list" id="home-reg"></ul>
-          </section>
-          <section class="panel slim">
-            <div class="panel-head"><h2>데이터 상태</h2><a href="#status" class="more">상세 →</a></div>
-            <div id="home-status"></div>
-          </section>
-        </div>
       </div>
     </section>
 
@@ -93,6 +97,11 @@
         <div class="stamp" id="ipo-stamp"></div>
       </header>
       <div id="ipo-alert"></div>
+      <section class="panel">
+        <div class="panel-head"><h2>주관사별 딜·성과 (최근 12개월)</h2><span class="meta">행을 누르면 해당 주관사 딜만 아래 표에 표시</span></div>
+        <div class="table-wrap"><table class="grid" id="league"><thead><tr><th>주관사</th><th class="num">상장 완료</th><th class="num">공모금액 합계</th><th class="num">평균 공모가 대비</th><th class="num">상승/하락</th><th class="num">진행 중</th><th>최근 딜</th></tr></thead><tbody></tbody></table></div>
+        <p class="fine">공동주관은 각 주관사에 1건씩 집계. 공모금액은 KIND·38 확정 공모금액 기준, 공모가 대비는 네이버 증권 현재가 기준(스팩 제외). 진행 중 = 공모진행·예심승인·예심청구.</p>
+      </section>
       <section class="panel deal-panel">
         <div class="panel-head"><h2>공모 딜 비교 (최근·진행 중)</h2>
           <span class="legend"><i class="lg-solid"></i>확정 <i class="lg-band"></i>희망밴드(하단~상단) · 단위 억원</span></div>
