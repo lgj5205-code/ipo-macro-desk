@@ -1,9 +1,41 @@
 {
- "updated": "2026-12-17 08:35 KST",
+ "updated": "2026-12-17 08:47 KST",
  "stock": {
   "main": {
    "label": "네이버 증권 주요뉴스",
    "items": [
+    {
+     "title": "조선·원전 훈풍에 잉곳도 뜬다…한국주강, 1000억 수주",
+     "lead": "조선·원전 등 전방산업 호황의 온기가 대형 단조품의 기초소재인 잉곳으로 확산되고 있다. 코스피 상장사 한국주강이 지난해 연간 매출의 2.5배에 달하는 잉곳 공급계약을 따내며 본업의 수익구조 개선에 나선다. 대규모 증",
+     "press": "파이낸셜뉴스",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620553",
+     "at": "2026-12-17 08:36",
+     "ts": 1797464171.0
+    },
+    {
+     "title": "메리츠證 “외국인 11.5조 매도보다 美 반도체가 문제…반등 기대 일러”",
+     "lead": "외국인 9일 연속 순매도 올해만 5차례…2008년 이후 최다 “美 반도체지수 11.2% 급락…이익 전망 안정이 관건” 외국인이 9거래일 연속 순매도에 나서며 코스피 지수가 5000선까지 밀려났지만, 최근 증시 하락의",
+     "press": "조선비즈",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212213",
+     "at": "2026-12-17 08:33",
+     "ts": 1797463995.0
+    },
+    {
+     "title": "떨어질 땐 ‘팍팍’, 오를 땐 ‘찔끔’…코스피 반등장에도 속터지는 개미들",
+     "lead": "이달 들어 두 차례 5%대 급락 반등 하루 만에 다시 하락 반복 외국인 9거래일 연속 ‘팔자’ 개인 하루 평균 거래대금 10조로 뚝 투자자예탁금도 6월보다 50조 줄어 국내 증시가 급락과 반등을 반복하고 있지만 개인",
+     "press": "매일경제",
+     "link": "https://n.news.naver.com/mnews/article/009/0005779007",
+     "at": "2026-12-17 08:30",
+     "ts": 1797463806.0
+    },
+    {
+     "title": "다들 일본 가더니 덩달아 '훨훨'...하락장서 주가 30% 날았다",
+     "lead": "엔화 가치가 내림세를 이어가자 일본 여행 수요가 치솟고 있다. 항공 여객 수요가 급증에 저비용항공사(LCC) 주가가 최근 2주 새 큰 폭으로 올랐다고 한경닷컴이 17일 보도했다. 항공유 가격과 원·달러 환율이 같이",
+     "press": "한국경제TV",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276517",
+     "at": "2026-12-17 08:26",
+     "ts": 1797463562.0
+    },
     {
      "title": "美 반도체 훈풍…프리마켓서 삼전 3%·하이닉스 5%대↑[마켓시그널]",
      "lead": "간밤 미국 증시에서 반도체주가 일제히 급등하면서 국내 증시에서도 삼성전자(005930)와 SK하이닉스(000660)가 프리마켓부터 큰 폭으로 오르고 있다. 메모리 반도체 수요 확대 기대감에 더해 최근 인공지능(AI)",
@@ -211,44 +243,100 @@
      "link": "https://n.news.naver.com/mnews/article/011/0004693655",
      "at": "2026-12-17 06:01",
      "ts": 1797454870.0
-    },
-    {
-     "title": "9일째 짐 싸는 外人…'3兆 청구서' 처리하면 돌아올까",
-     "lead": "외국인이 국내 증시에서 9거래일 연속 매도 우위를 보인 가운데 이번 주 후반을 기점으로 수급 여건이 개선될지 관심이 쏠린다. 미국 증시에 상장된 한국 관련 상장지수펀드(ETF)의 대규모 분배금 지급과 SK하이닉스의",
-     "press": "뉴시스",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388438",
-     "at": "2026-12-17 06:00",
-     "ts": 1797454800.0
-    },
-    {
-     "title": "'공모주 의무보유' 한 달 묶이니 손실 30%…기관 확약률 0%대 '뚝'",
-     "lead": "기업공개(IPO) 시장에서 기업가치 중심의 중장기 투자를 위한 기관의 의무보유확약이 새내기주 주가 급락으로 빛을 잃고 있다. 기관들이 장기 보유를 꺼리면서 이달 의무보유확약 신청률은 평균 0%대까지 떨어졌다. 16일",
-     "press": "뉴스1",
-     "link": "https://n.news.naver.com/mnews/article/421/0009349503",
-     "at": "2026-12-17 06:00",
-     "ts": 1797454800.0
-    },
-    {
-     "title": "5% 이상 고배당주 37곳으로 늘어…올핸 은행주보다 증권주 '주목'",
-     "lead": "올해 국내 증시에서 5% 이상의 배당수익률이 기대되는 종목이 지난해의 2배 이상으로 늘어났다. 기업들의 주주환원 확대 기조 속에 증권주들이 배당수익률 상위권에 대거 이름을 올렸고 최근 주가가 급락한 은행주도 배당 매",
-     "press": "뉴스1",
-     "link": "https://n.news.naver.com/mnews/article/421/0009349481",
-     "at": "2026-12-17 06:00",
-     "ts": 1797454800.0
-    },
-    {
-     "title": "러트닉, 젠슨 황 스캔들로 궁지…삼성 지분 15% 요구 의혹도",
-     "lead": "도널드 트럼프 미국 대통령의 통상 정책을 주도해 온 하워드 러트닉 상무부 장관이 정치적 위기에 직면했다. 젠슨 황 엔비디아 최고경영자(CEO)의 혼외관계와 첨단 인공지능(AI) 반도체 중국 밀반출 의혹을 계기로 상무",
-     "press": "아시아경제",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857483",
-     "at": "2026-12-17 05:43",
-     "ts": 1797453837.0
     }
    ]
   },
   "flash": {
    "label": "네이버 증권 실시간 속보",
    "items": [
+    {
+     "title": "티움바이오, 'JP모건 헬스케어' 공식 초청…신약 기술이전 논의 본격화",
+     "lead": "티움바이오가 내년 1월 열리는 'JP모건 헬스케어 컨퍼런스'에서 핵심 신약 후보물질의 추가 기술이전과 글로벌 임상개발을 위한 파트너십 논의에 나선다. 희귀·난치성 질환 치료제 연구개발 전문기업 티움바이오는 제45회 'JP모건 헬스케어 컨퍼런스'에 공식 초청받았다고 17일 밝혔다. 'JP모건 헬스케어 컨퍼런스'는 전세계 주요 제약·바이오 기업과 투자기관...",
+     "press": "파이낸셜뉴스",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620561",
+     "at": "2026-12-17 08:46",
+     "ts": 1797464769.0
+    },
+    {
+     "title": "삼전닉스, 프리마켓서 4~5%대 급등…美 반도체 훈풍[특징주]",
+     "lead": "삼성전자(005930)와 SK하이닉스(000660)가 17일 프리마켓에서 동반 급등하고 있다. 미국의 대중국 반도체 수출 규제 완화 기대감에 더해 마이크론의 대규모 메모리 공급 계약 소식이 전해지면서 투자심리가 개선된 것으로 풀이된다. 넥스트레이드(NXT)에 따르면 이날 오전 8시 34분 기준 프리마켓에서 삼성전자는 전 거래일 대비 7200원(4.14...",
+     "press": "이데일리",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426747",
+     "at": "2026-12-17 08:44",
+     "ts": 1797464657.0
+    },
+    {
+     "title": "싸이토젠, 멘티스와 바이오 3종 국내 독점 총판 계약",
+     "lead": "정밀의료 및 액체생검 전문기업 싸이토젠이 척추 임플란트 전문기업 멘티스와 창상피복재·서지컬 필름 등 바이오 의료기기 3종에 대한 국내 독점 총판 계약을 체결했다고 16일 밝혔다. 계약 기간은 오는 2027년 1월 1일부터 5년이다. 이번 계약은 지난 1월 멘티스와 척추 임플란트 전 제품군에 대한 국내 총판 계약을 체결한 지 약 11개월 만에 이뤄진 후...",
+     "press": "머니투데이",
+     "link": "https://n.news.naver.com/mnews/article/008/0005456501",
+     "at": "2026-12-17 08:43",
+     "ts": 1797464636.0
+    },
+    {
+     "title": "비트코인, 6000만원선 공방…美 기술주 반등에도 '극단적 공포'",
+     "lead": "17일 비트코인이 6000만원선을 밑돌았다가 미국 기술주 반등에 힘입어 낙폭을 만회했다. 달러 강세와 국채금리 상승, 인공지능(AI) 및 양자컴퓨팅 발전에 따른 암호 체계의 보안 취약성 우려가 지속되는 가운데, 미국 증시 투자심리 개선이 비트코인 가격 회복으로 이어지는 모양새다. 비트코인은 이날 오전 8시10분 기준 가상자산 거래소 빗썸에서 24시간 ...",
+     "press": "뉴시스",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388599",
+     "at": "2026-12-17 08:42",
+     "ts": 1797464543.0
+    },
+    {
+     "title": "삼정KPMG, AI 정보보호 공시 자동화 플랫폼 개발",
+     "lead": "삼정KPMG가 인공지능(AI)을 접목해 기업의 정보보호 공시 업무 전반을 자동화하는 솔루션을 선보인다. 삼정KPMG는 내년 1월 서비스형 소프트웨어(SaaS) 기반 'AI 정보보호 공시 플랫폼'을 정식 출시한다고 17일 밝혔다. 내년 1월1일부터 정보보호 공시 의무대상이 기존 매출액 3000억원 이상 상장법인에서 유가증권·코스닥시장 전체 상장법인(기업...",
+     "press": "아시아경제",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857574",
+     "at": "2026-12-17 08:41",
+     "ts": 1797464499.0
+    },
+    {
+     "title": "포스코홀딩스, 내수 지켜도 수출길 막혔다…리튬도 가격 부담",
+     "lead": "LS증권은 17일 포스코홀딩스에 대해 국내 반덤핑 조치에 따른 실적 개선 효과가 주요국의 수입 규제로 상쇄될 수 있다고 분석했다. 투자의견은 '보유(Hold)', 목표주가는 31만원을 제시했다. 이재광 LS증권 연구원은 \"철강 업황의 지속적인 개선을 위해서는 중국의 과잉설비 해소가 필요하나 현재 중국의 철강 수요 전망하에서는 해소가 어려워 보인다\"라며...",
+     "press": "파이낸셜뉴스",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620555",
+     "at": "2026-12-17 08:41",
+     "ts": 1797464473.0
+    },
+    {
+     "title": "트럼프·시진핑, 北 문제 논의…반도체 분야 협력 합의",
+     "lead": "도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 주요 20개국(G20) 정상회의를 계기로 열린 양자 회동에서 한반도 문제를 논의하고 반도체 분야에서 협력하기로 했다고 중국 측이 밝혔다. 16일(현지시간) AP통신 등에 따르면 트럼프 대통령과 시 주석은 전날 미국 플로리다주 마이애미의 트럼프 내셔널 도럴에서 만찬 회동을 갖고 양국 관계와 주요 국제 ...",
+     "press": "아시아경제",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857568",
+     "at": "2026-12-17 08:38",
+     "ts": 1797464322.0
+    },
+    {
+     "title": "티움바이오, JP모건 헬스케어 컨퍼런스 공식 초청",
+     "lead": "티움바이오가 '제45회 JP모건 헬스케어 컨퍼런스'에 공식 초청을 받았다. 17일 티움바이오에 따르면 JP모건 헬스케어 컨퍼런스는 전 세계 주요 제약·바이오 기업과 투자기관이 한자리에 모이는 세계 최대 규모의 헬스케어 투자 행사다. 내년 1월 11~14일(현지시간) 미국 샌프란시스코에서 개최된다. 티움바이오는 컨퍼런스에 초청받아 참석하며 글로벌 제약·...",
+     "press": "아시아경제",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857567",
+     "at": "2026-12-17 08:38",
+     "ts": 1797464303.0
+    },
+    {
+     "title": "조선·원전 훈풍에 잉곳도 뜬다…한국주강, 1000억 수주",
+     "lead": "조선·원전 등 전방산업 호황의 온기가 대형 단조품의 기초소재인 잉곳으로 확산되고 있다. 코스피 상장사 한국주강이 지난해 연간 매출의 2.5배에 달하는 잉곳 공급계약을 따내며 본업의 수익구조 개선에 나선다. 대규모 증설 없이 기존 전기로의 가동률을 높여 생산능력을 4배 수준으로 끌어올린다는 전략이다. 17일 금융투자업계에 따르면 한국주강은 전날 국내 단...",
+     "press": "파이낸셜뉴스",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620553",
+     "at": "2026-12-17 08:36",
+     "ts": 1797464171.0
+    },
+    {
+     "title": "내년부터 증권사 49곳 유동성 규제 적용…중소형사도 포함",
+     "lead": "유동자산 가격 하락 위험·우발채무 반영 중소형사 규제비율 2031년까지 100%로 상향 금융당국이 내년부터 중소형 증권사까지 유동성비율 규제를 확대한다. 금융시장 위기 상황에 대비해 유동자산의 가격 하락 위험과 우발채무를 반영한 새로운 유동성비율 산정 기준도 도입한다. 17일 금융위원회에 따르면 금융위는 전날 제22차 정례회의를 열고 이 같은 내용의 ...",
+     "press": "더팩트",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562529",
+     "at": "2026-12-17 08:35",
+     "ts": 1797464109.0
+    },
+    {
+     "title": "바이오비쥬, 개인맞춤형 정밀웰니스 기술 확보 국책과제 참여",
+     "lead": "메디컬 에스테틱 전문기업 바이오비쥬는 피부 바이오마커 기반 기능성 바이오소재 개발 및 개인맞춤형 정밀웰니스 기술 확보를 위한 국책 연구개발사업에 공동연구개발기관으로 참여한다고 17일 밝혔다. 회사 측에 따르면 바이오비쥬는 과학기술정보통신부가 출범한 지역 주도의 연구개발(R&D) 사업인 '2026년도 4극3특 과학기술혁신지원사업(강원도)'의 일환으로 선...",
+     "press": "뉴시스",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388577",
+     "at": "2026-12-17 08:34",
+     "ts": 1797464056.0
+    },
     {
      "title": "코스피는 229조원 팔았는데...외국인 역대급으로 들어온 이곳",
      "lead": "증권가에서는 인공지능(AI) 투자 불확실성에 세계 증시가 흔들리면서 인도 증시가 피난처로 부상했다는 분석이 나온다. 올해 외국인 투자자들이 229조원(1월1일~12월16일)을 순매도한 국내 증시와 대조적이다. 17일 신한투자증권에 따르면 지난 11월 외국인 투자자의 인도 주식 순매수액은 약 22조3000억원으로 월간 사상 최대치를 기록했다. 지난 10...",
@@ -362,7 +450,7 @@
      "ts": 1797463631.0
     },
     {
-     "title": "\"반도체 대형주 중심 매수세 유입…상승 출발 예상\"",
+     "title": "\"상승 출발 예상\" 드디어 반등?…美 반도체 급등에 삼전닉스 기대감",
      "lead": "iM증권이 17일 보고서를 내고 “반도체 대형주를 중심으로 매수세가 유입되며 금일 국내 증시는 상승 출발할 것으로 예상한다”고 밝혔다. 지난 16일 오후 서울 중구 하나은행 본점 딜링룸 전광판에서 시황이 표출되고 있다. (사진=뉴시스) 앞서 간밤의 필라델피아 반도체지수(+5.99%)와 코스피200 야간선물(+3.38%)은 상승 마감했다. 전날 국내 증...",
      "press": "이데일리",
      "link": "https://n.news.naver.com/mnews/article/018/0006426731",
@@ -400,94 +488,6 @@
      "link": "https://n.news.naver.com/mnews/article/014/0005620542",
      "at": "2026-12-17 08:23",
      "ts": 1797463394.0
-    },
-    {
-     "title": "1조원대 흑자에도 상장폐지 위기…日 대기업에 무슨 일이",
-     "lead": "회계부정 사태에 휘말린 일본 모터 대기업 니덱이 4회 연속 감사의견 거절을 받았다. 감사법인이 회계부정과 관련한 임직원 조사 대상을 두 배로 확대하면서 감사 절차를 마무리하지 못했기 때문이다. 올해 1조원대 순이익을 내며 흑자 전환할 것으로 예상되지만 상장폐지 위기에서 벗어나지 못하고 있다. 임직원 267명 이메일 5년치 조사 17일 니혼게이자이신문에...",
-     "press": "한국경제",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366705",
-     "at": "2026-12-17 08:23",
-     "ts": 1797463393.0
-    },
-    {
-     "title": "디에스엠, 中 칭화캐피탈서 240억원 투자확약서 확보",
-     "lead": "차세대 레저 플랫폼 기업 디에스엠(DSM)이 중국 사업 파트너인 칭화캐피탈로부터 약 240억원 규모의 투자확약서(LOC)를 확보하며 중국 시장 진출에 속도를 낸다. 디에스엠은 칭화캐피탈이 보통주 제3자배정 유상증자 참여를 위해 1억2천만 위안(약 240억원) 규모의 LOC를 제출했다고 17일 밝혔다. 발행가액과 발행주식 수, 납입기일 등 세부 조건은 ...",
-     "press": "매일경제",
-     "link": "https://n.news.naver.com/mnews/article/009/0005779003",
-     "at": "2026-12-17 08:23",
-     "ts": 1797463388.0
-    },
-    {
-     "title": "에이치피오, 일반 주주 80원·최대주주 60원 차등배당 결정",
-     "lead": "에이치피오가 주주가치와 기업가치 제고를 위해 2년 연속 일반주주를 우대하는 차등배당을 실시한다. 에이치피오는 올해 결산배당으로 일반주주는 1주 당 80원, 최대주주는 1주 당 60원을 지급하는 현금배당을 실시하기로 결정했다고 17일 밝혔다. 배당금 총액은 약 27억원으로 배당 기준일은 내년 2월 28일이다. 회사 측에 따르면 올해는 배당성향을 확대하며...",
-     "press": "뉴시스",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388559",
-     "at": "2026-12-17 08:22",
-     "ts": 1797463378.0
-    },
-    {
-     "title": "제주항공, 유가 급락에 내년 영업익 89% 증가…목표가 1만3000원 상향",
-     "lead": "하나증권이 제주항공의 투자의견 '매수'를 유지하고 목표주가를 기존 1만원에서 1만3000원으로 올려 잡았다. 항공유가의 가파른 하락세와 비탄력적인 여행 수요가 맞물리며 내년 수익성이 큰 폭으로 개선될 것이라는 판단이다. 17일 하나증권에 따르면 제주항공의 내년 연결 매출액은 1조9660억원으로 올해보다 1% 줄어들지만, 영업이익은 1744억원으로 89...",
-     "press": "파이낸셜뉴스",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620538",
-     "at": "2026-12-17 08:21",
-     "ts": 1797463270.0
-    },
-    {
-     "title": "팸텍-미래산업, 반도체 검사 온도제어 기술 공동개발",
-     "lead": "팸텍은 미래산업과 반도체 검사용 펠티어 온도제어 기술을 공동개발했다고 17일 밝혔다. 회사 측에 따르면 팸텍은 올해 하반기 미래산업과 공동개발 계약을 체결하고 반도체 검사용 펠티어 온도제어 부문 개발을 진행해 왔다. 해당 기술은 자회사 써멀텍솔루션의 특허 기술을 기반으로 개발되며 팸텍을 통해 미래산업에 공급된다. 현재 초도 물량 제작이 진행 중으로 첫...",
-     "press": "뉴시스",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388552",
-     "at": "2026-12-17 08:18",
-     "ts": 1797463105.0
-    },
-    {
-     "title": "美 반도체 훈풍…프리마켓서 삼전 3%·하이닉스 5%대↑[마켓시그널]",
-     "lead": "간밤 미국 증시에서 반도체주가 일제히 급등하면서 국내 증시에서도 삼성전자(005930)와 SK하이닉스(000660)가 프리마켓부터 큰 폭으로 오르고 있다. 메모리 반도체 수요 확대 기대감에 더해 최근 인공지능(AI) 투자 위축 우려로 낙폭을 키운 반도체주에 매수세가 유입되는 모습이다. 17일 대체거래소 넥스트레이드에 따르면 이날 8시 1분 기준 삼성전...",
-     "press": "서울경제",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693706",
-     "at": "2026-12-17 08:18",
-     "ts": 1797463094.0
-    },
-    {
-     "title": "프레스티지바이오파마, 투즈뉴 상업화 파트너 6개사 확보",
-     "lead": "프레스티지바이오파마는 허셉틴 바이오시밀러(유방암 및 전이성 위암 치료제) '투즈뉴'의 글로벌 상업화 파트너 6개사를 확보했다고 17일 밝혔다. 회사는 지난 7일 캐나다 제약회사 JAMP 파마와 독점 판매계약을 체결했다. 이어 9일에는 기존 러시아 상업화 파트너인 파마파크와 약 15억원 규모의 투즈뉴 원료의약품(DS) 추가 공급계약을 체결했다. 신규 판...",
-     "press": "아시아경제",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857552",
-     "at": "2026-12-17 08:16",
-     "ts": 1797462993.0
-    },
-    {
-     "title": "\"AI 투자 불확실에 인도 증시 부상…외인 순매수 역대 최대\"",
-     "lead": "증권가에서는 인공지능(AI) 투자 불확실성에 세계 증시가 흔들리면서 인도 증시가 피난처로 부상했다는 분석이 나온다. 실제로 지난 11월 외국인의 인도 주식 순매수액은 약 22조3000억원으로 월간 사상 최대치를 기록했다. 신한투자증권에 따르면 지난 10월 이후 MSCI 세계지수(ACWI)와 신흥국지수(EM)가 각각 10.0%, 16.5% 하락한 반면 ...",
-     "press": "한국경제",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366700",
-     "at": "2026-12-17 08:16",
-     "ts": 1797462973.0
-    },
-    {
-     "title": "크리에이츠, 상장 후 첫 중장기 배당정책 발표…주주환원 강화",
-     "lead": "글로벌 골프테크 기업 크리에이츠가 코스닥 상장 이후 첫 중장기 배당정책을 발표했다. 기존 배당성향의 두 배 수준인 15% 이상을 현금배당에 활용하겠다는 방침으로, 주주환원 정책을 체계화하고 배당 예측 가능성을 높이겠다는 취지다. 크리에이츠는 16일 공정공시를 통해 2026년부터 2028년까지 적용되는 3개년 배당정책을 발표했다. 지난 10월 30일 코...",
-     "press": "아시아경제",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857551",
-     "at": "2026-12-17 08:15",
-     "ts": 1797462947.0
-    },
-    {
-     "title": "[속보] AI 공포 완화에…삼성전자 4%·SK하닉 5% ‘껑충’",
-     "lead": "17일 넥스트레이드(NXT) 프리마켓에서 반도체 대형주를 중심으로 상승세가 나타나고 있다. 간밤 뉴욕증시에서 인공지능(AI) 투자 위축 우려가 완화되며 반도체주가 급등한 영향이 국내 증시 개장 전 매수세로 이어지는 모습이다. 이날 오전 8시 4분 기준 넥스트레이드 프리마켓에서 삼성전자는 전 거래일보다 4.14% 오른 18만1200원, SK하이닉스는 5...",
-     "press": "디지털타임스",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064955",
-     "at": "2026-12-17 08:15",
-     "ts": 1797462930.0
-    },
-    {
-     "title": "기술수출 넘어 매출로…국산 P-CAB 글로벌 도전",
-     "lead": "국내 위식도역류질환 치료제 시장에서 돌풍을 일으킨 국산 P-CAB(칼륨 경쟁적 위산분비억제제) 계열 신약들이 해외 시장 진출에 속도를 내고 있다. 동남아시아와 중남미 등 신흥시장을 넘어 중국과 미국, 일본 등 세계 주요 의약품 시장으로 영역을 확대하고 있다. 특히 중국에서는 HK이노엔, 대웅제약, 제일약품·온코닉테라퓨틱스 3사가 모두 품목허가를 획득하...",
-     "press": "비즈워치",
-     "link": "https://n.news.naver.com/mnews/article/648/0000053592",
-     "at": "2026-12-17 08:15",
-     "ts": 1797462910.0
     }
    ]
   },
@@ -741,11 +741,11 @@
   "label": "경제·비즈니스 톱뉴스",
   "items": [
    {
-    "title": "아시아나 마지막 운항 날…환한 미소로 배웅한 사람들 [현장영상]",
-    "press": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rREsydFhzU3RJRmp6MHZqZVk2N0lmZ2dabnBTMXNRYUJacjlwRm1jZ2F6dzhjUWFROXZza0ZBU1ljNGJoeEtOSEhmYzJDaDRBN25nV1o0MnJTQWM?oc=5",
-    "at": "2026-12-16 17:01",
-    "ts": 1797408060.0,
+    "title": "38년 만에 색동날개 접은 아시아나… 마지막 비행 마쳤다",
+    "press": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDZNVnNGbWMwTXVaQXR1YnBYODBFRzJSZzJpVFBXa1I4a2NQaWNhWXFfNGw4bHJyaWFrOVlKTHVJNVFwN3BNUUJWWUJEelZSWHBzVmpENHJZNG90ZS1naU15bV9kMy1qLTRjLWFpbVNWY2ZqNVJIQk84VFo4dEFzN2NHb2TSAZgBQVVfeXFMTjJGeWZzNXkzQnhhZlVwMzNWa2N4RXBzanFlVThPbU4wbVNnb3IzUG55QU9UOF9ubmtPbWtvN29kQkZYVFhrS2FGVU1fWEpMNDlzeVNiclhQazQ4dUpORkotOUNDRUJwbTdyX0JhNzAxRU9ZTFNZTVA2eVB2V0h1S1Z5eEk4WkpSMnd3QTNpMHF4VEd6TWlUc0c?oc=5",
+    "at": "2026-12-16 23:31",
+    "ts": 1797431460.0,
     "related": [
      {
       "title": "“밤비행기밖에 없네”…‘1.5배 증편’ 통합 대한항공은 그런 일 없습니다",
@@ -753,19 +753,19 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hTXZBc05YbkVOVXptdTc0OEVwOGhtOUNLWk9LbTVSUEdKcU1MdFN3Z2VmVWszRFlEdkR1ZDJUVVBGRGc4QjZ5cmxiQm9GbXpDMkJyX3pR?oc=5"
      },
      {
+      "title": "\"오래 기억할게요\" 기내서 '눈물'…쏟아진 작별 인사",
+      "press": "SBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CS0tfcm1XQ0t0YVFyRi0xVnY4VGJzd0JzRnVGel9MOV80RlNwT29reF8yZEQyMHk3dC1YYXRrZ2djODB4M2xfR01wMTBHR1BoSUwxemUzc05kem9OeFlEazVJb3FYUkRIcFE?oc=5"
+     },
+     {
       "title": "글로벌 여객 15위… 아·태 최대 항공사 ‘이륙’",
       "press": "조선일보",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeENSTFlnUHpyLWRoN3MtQmRJemF6dFhMVEFWeVZ3M3JNLWRWV2tZRy1vdFlrcjlmR3V0eHNnY3BVOFpndVJ3MlNFU2wxRGVzaEhGeUhMT3lPRlBIYWV2aWYyVVIxSUEtdGg3MnNWdDl3WFV5enAwUWxaWUxIS01SY3Q2V2g4bEp1YkFvaTJyWQ?oc=5"
      },
      {
-      "title": "2222일 걸친 대장정, 드디어 결실…38년 만에 다시 하나 된 ‘통합 대한항공’ 힘찬 비상",
-      "press": "에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IS0NodGd3UGFReFZaVHZaMWlIcGl1Nzc2OXZoRDJEUEVTcFFZU2VyTDFBWWtTVkFReGF0RVY1b0h2NW9WbmFIcE1iSzlRVXFnWFhjVFVPNzhYU0U?oc=5"
-     },
-     {
-      "title": "통합 대한항공 17일 출범…조원태 “대한민국 항공산업 새 시대”",
-      "press": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wSzdjX0gwQmRmWU90TTJBYUgtRXEtLVdCTVdNOWJNQXVYdWwtTU44SVNid0hOMEpQenVEWmxRREdkTEtHZHlCVVk3UGN6Zw?oc=5"
+      "title": "[일지] 대한항공-아시아나항공 최종 통합까지",
+      "press": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKYU1lN2lZejZsUkkxQ3AxLUJ6SFVwMEE3T2VUak5TSEJVd1F6bjM5aVJjeXBCTFN5LWdlTUFtY0pHcGM5RXNlQzRaTVdPb1ZmcERIYzhhR3RQSTjSAWBBVV95cUxNbEFBN3VPY3VEbXZVS3pTSlFuRHRyWFVBd3ozazk0WnY1WnF4MUJobHVCalEyb0Z5TUUxMlJPaTAtZERmMlhXV0JFT09QeURRS0JuWlVqNmlNQVdRZU9ibGs?oc=5"
      }
     ],
     "cluster": 5
@@ -783,14 +783,14 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBibTVvb0NLdXBDaUtjTjB6QjVSWFdFQlg5SmtyY3MwODBKMTRPM0NkZVRwZ1hqOTZzWS1ucmZfUzJVLXJPV3BMLW1VSmNrRWVwNVVsbmk4a2ZpUHktbm8ya0NjM1BYWndyT3ROZUFzSldQbHfSAWZBVV95cUxPS0tzNnpyZ3pQdUVDdi1PRm9XcHhpRXQ4TG5RdVRwT0d3a0VmbzBwNm5hckZIbVdibnQxdFhBWG14LTJ2WU5TcEY4N0xEQVh4dE5NS01nV0lGbS0yMFVKNUo0dVhLTlE?oc=5"
      },
      {
-      "title": "뉴욕검찰, 트럼프 겨냥 젠슨황·백악관 접촉 기록 요구",
-      "press": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PdXBjNU9Tdl90U3I4N1F3b0JmSm13TS1NYUpUN1Z4d19UTTVCRGtBcU9kVkFCNVphTWZRbzZwVFdEYWdVVjc4UF9sMnJ2NXczMl8ta2pDQ0dzaUHSAWBBVV95cUxQYlFiZks3LTdEV1Naa3dMbC1LdGctSVNESlZPY2F0OEN6QzZNWEpzMEJXLWgtd0I2TENRY2NONm9JMXFvV3owbE1ub3hPV2ZFYTNrbkE2VjIzNnNVejk4VTY?oc=5"
+      "title": "美 뉴욕주 검찰, 엔비디아 소환장서 '트럼프 행정부 교신'도 요구",
+      "press": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZTlYdXBmdkNLZnltNzRxZ1BOMjR2VDdkR3IwNWFqVzJyNnF3X0dGMnhxWXhFQU5aS2NEZFE1NlZxUlY0QVFCUE9zUjE4V1J5dUpoRkFURThUSi1rejYxV2FUWE5oWEcyZm9OR01nYkg?oc=5"
      },
      {
-      "title": "“젠슨 황, 다른 외국 여성들과도 성관계 시인”…안보 우려 증폭",
-      "press": "미주중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzdmFxM1Z1RkhVekVzRHVXYlJuUy0xMHFGRmZfMVd5bkUtRHhOenRsdktFanIwTks5Q1RaOTladlZJS1JOaW1jeEJkeHdNcmk3R3NoZW1HbkhzWmt2cVkyUnRB?oc=5"
+      "title": "“젠슨 황, 또 다른 외국인과 혼외 관계” 의회 청문회에서 시인",
+      "press": "경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13cTBUcC1LVFY1Mi1RNWl1WGo2T1NyQkMyQVo1YTdxU3NZZkpLSVNHZGc5V3Z1ZWF1YVVoMV9mQm12Q2ZvWDQ5NUJmZFhURmhyM1BxM29jMlktUdIBX0FVX3lxTE9MbnV3RndfRXFJWFJzMGZ2V3JuOFFoZW5ILWwtSGw4eXV4cnNFMDF6WmYyU2hPMm1zem1OeTZYOFFMLXVYNDFEYjBRZ0FURml6MmU5V2ZBY05Ta2hZbVhJ?oc=5"
      },
      {
       "title": "앨리스 황만이 아니었다…젠슨 황, 美 의회서 추가 불륜 시인",
@@ -808,24 +808,24 @@
     "ts": 1797456103.0,
     "related": [
      {
-      "title": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라",
-      "press": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmFnNGg3Q2FvbUZha2tyTmlIWEczSGVCeFBvUkFEUFRFUVVkV29uQ2l2OWZYUHNBMmRHODdmaExCcnJTdGpxNTg0eGhneC1BR2o2TDdPd3VOUk5TUFNpVkVILWhwdVMwbWYwTnYtV1VNNkxYamo0aldRdURHdG9lV0dQNGlUMWxn?oc=5"
-     },
-     {
-      "title": "필라델피아 반도체 6% 급등‥국제유가는 3% 안팎 올라",
-      "press": "MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xTi03NTlIUUpXV3RqQnJCRlJEMGQwYXA0ckg4MTI0MDh4NXV0dU9pdjFQM0s5dFBvMEtqb0pOWW84b3hUeVFSdmFuR0g5SmZYd21kV2pQeTJYYzVHb29zVzRvOFdJTFFiZWNjTk8xdGNUQklIS0HSAXZBVV95cUxNZklsT1lHN3hidnVaSnpESU9PbGNCSEI0ZTZFbVlRNE1MWERMTi1ncXNwZ2lJd2pQVUpJMGt4d1BFZkVtWTM1OVNBU1NwOFNQRW41SkdYYm8zZU5Dd2Npd0pCRzE2ZXVHc1p1SFlSN04wVmFaOUZ3?oc=5"
-     },
-     {
-      "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승",
-      "press": "경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uX3RsVDNvUnI3LWdQWS1QaXFaUC1MVHp2N0ZibHZFSnVLNnp2STl2MTIyYWdrblZZeEpCREJUcXlyZnZpbENvQmZXLTZaTy1ySUc2VXN3ZWtDd9IBX0FVX3lxTE0yeEFJZmp4SUprQ2VmbENzVGw1aVl4ckJPUWsyanNKTEFubXZxQ2dFQWtWM1RJWmtYYThrQlZCc0VfblRBYTdGekN6RDRWcUdneGd0WG5fUkk3dzhnYTVB?oc=5"
+      "title": "반도체주 랠리에 3대 지수 상승…나스닥 1.48%↑ [뉴욕증시 브리핑]",
+      "press": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlbHFHYnBybWZfUmhRVDl5RWdlVnZEUkdIM3FhaVU3LVBpZTNfR2hBLXBENzQzcTBRbWIwT0Q0Z3JoS0ZSYVh4c2NoV0hGM0Y2WWhvaWFqQ3Q5dw?oc=5"
      },
      {
       "title": "[마켓뷰] 美반도체·AI 관련주 급반등…코스피 반등 이어가나",
       "press": "연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XQjZHRzRmZ0xhdmNscXpMR210a1BmWDIwUllwZUJ5cXcwX3R0b3pTaktBaDBVUm5aVmtzTEt3bTBiakRjS1Iza0p5OWJ2SHkyTEZza2tHcHVaYlnSAWBBVV95cUxNNThMNUtVeGNQZlJLakU1SkdnVTA5RFB5eEFMVkJ2TEFUYjl5ZmNwT1BVdWtaR3QxbElwZE9xWGcySkgxN2cwWm5TaVpEaGg0a05sc3Z0RXF1X0kwdmJBNlA?oc=5"
+     },
+     {
+      "title": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라",
+      "press": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmFnNGg3Q2FvbUZha2tyTmlIWEczSGVCeFBvUkFEUFRFUVVkV29uQ2l2OWZYUHNBMmRHODdmaExCcnJTdGpxNTg0eGhneC1BR2o2TDdPd3VOUk5TUFNpVkVILWhwdVMwbWYwTnYtV1VNNkxYamo0aldRdURHdG9lV0dQNGlUMWxn?oc=5"
+     },
+     {
+      "title": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저",
+      "press": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LV0s2V1NsdGNQWFdXbHhEMmtWc0NsN3F0bGdZdkZBc2E1V2x2OFh2TEt6QUtCaW1YaUUzLVBnTmZid1RyMkpwZ09hYjR4RXowazRTOURyQnV0MGM?oc=5"
      }
     ],
     "cluster": 5
@@ -843,19 +843,19 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CN2JoT3JlOVdkRUcyQUJKbmVvbF9XYVpmd2lkbEdmWGJEQXJlWFNsTnBjMThONElIR3RvNHY3eWxHRXBBU0kycU9ndnNmQXdqZmFlejlkMUVHZw?oc=5"
      },
      {
-      "title": "삼성전자, 텍사스 공장 3곳 추가 건설…투자 181조원으로 확대",
-      "press": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oZ29OT2YyekIwdGItbjhIMUZQZC01dW15X01LOTlUTUN3RXptczE2YTViSlhfa2ZyYXZ4dXF5d3h2bkhMYmhBeF9qbjJfdw?oc=5"
+      "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다",
+      "press": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXpOSXV4eDV4ZWNmY21yUDQ2c1NkZUJsbnQzS1dxZ2ltenZidTNlRl9qRGRlQlV3YlBQcWNLZW5NNEF2c1ROTHJKWFRUeTJmYWNYc2pCb3plWWZiLTB2ZlFfWG9IQWJ6TlJRWEtDT21WNERZOUFET09razkwbUpsUFdVYw?oc=5"
      },
      {
-      "title": "TSMC, 226억달러 규모 美 반도체 생산시설 투자…주가 5%↑",
-      "press": "마켓인",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdEhHWlpiZEU4Z3ktXzRRa055Q1BzdE1seTNxd0VzcU9ZUlE0amowd2FzR1E5TFNNbjVCWFBMNzJ4cGZ0Wl9RNjZJMjRwUlYydzN4NDNQSXNXZW5KWnpsU0lNX296eU9NcFJwVzlzeVp3LUU?oc=5"
+      "title": "삼성전자, 美 텍사스에 960억달러 추가 투자…총 1천330억달러",
+      "press": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jQnRCRXRVcXVOSUgwWDBqVmJDSzBCMVZyZDd1Rm1wTmNPOXllQVlvOW5TMVlUX3pncjNhYVp1YTVxbElqd1k1eEQ3THdSWHV1M3ZCakdKY19Da0gtWVM4cUdOVWd2eEZHdDNKOFROc3E?oc=5"
      },
      {
-      "title": "TSMC 텍사스 226억달러 단지 확정…오라클, 칩 규제로 선수금 133억달러 환불 (12/16)",
-      "press": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSUhhWEl5SFVaUGtfNFJnZmEyenliZ0Z1VXkzOWw5enBBdGNMWmRPR0FGMlJ5dXJORi14b0hQMk45SE9ETEF4ejJwQTRnM1JtUVhpMWFWc0lqbkhFb3BuZG82MndqdVp3LVU5eGd0dTcxMDNpUFlyYklieHl4U0xUY1gtRWlFMUE?oc=5"
+      "title": "대만 TSMC, 美애리조나 이어 텍사스에 공장 건설…30.5조원 투자",
+      "press": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ycTI2cDYydmpFWlk0Q243dWtjcVhKNjVfdjR0bzdyU0NIRkhHMnFYRHNBWDlLdU12MGFBU2VGbzBGcHlBLS01RS1FenZQMXh3RWxZNnNBc3FpUkHSAWBBVV95cUxNa3NqM1A4X2RsRkI5NGhqblhra1IwU0UtZ2d6em9BRDlOaWtjbDg2VjhyV0RyLWtCRmk3ZnlIQmhweUZCWXcyYVRucUozNFpOV3NfNmZ3TW5zRkJTZVRqWEU?oc=5"
      }
     ],
     "cluster": 5
@@ -883,39 +883,9 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96U0VuMWljSE1QRFE5dk1LTUJ1UGgzX2lkS045NmFVblVlQnNZM0ZCUmVBMW1RbEhJR2Y1VjlUNTFCWDd3MHZfcVlKejBYbjhGVHc?oc=5"
      },
      {
-      "title": "초등 저학년 태권도·피아노비 15% 공제…카드 소득공제 최대 400만원 [Pick코노미]",
-      "press": "서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDYXF3Mnk0bXE2eDVuaUNFUC1kcG9rSVBSbTBtSjBMaldYSlc3MExOOFA0YzgyNEZ0MC1VUzduRTUyTnBtcFlDdl96N05fOWVSR1HSAVNBVV95cUxNdzhDZlZKdlM2TGtGRG5yNkJxR3dpWVpCYVNCWldXM3ptOHdxTTgxVFpSZ2plN1lyNS1jd0VUUWJ5d1ZiOFR3QmZsSTB0dGhuRklNcw?oc=5"
-     }
-    ],
-    "cluster": 5
-   },
-   {
-    "title": "제네릭 약가인하에 양도·양수 약가 승계까지 제한…\"정상 거래까지 위축돼선 안 돼\"",
-    "press": "MEDI:GATE NEWS",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HeGY3SDZPYThfV3I0Z1Nac2dmNEs4UG9rTlpFT0t5VFp3TkJDNDlVaE9MalY2ZDdtTWhMQ0ZoZ1V6ZC1zMF8zZjVpcnJwNnRLLUtwaHNqbw?oc=5",
-    "at": "2026-12-17 03:40",
-    "ts": 1797446400.0,
-    "related": [
-     {
-      "title": "\"나 떨고 있니\"⋯혁신형 제약기업 인증 제약사들 운명의 기로",
-      "press": "아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91S1I2RTM1bE10WEVBSGFfV21HalRNRGd4OWlQUGJWN1JGeVd0cWk0Z1lqTjR4eDR4VUhMWWtsZ1o0Q3hHOFhMUVVGTQ?oc=5"
-     },
-     {
-      "title": "약가개편 이후 판바뀌는 제약바이오…'혁신·연대'로 새판 짠다",
-      "press": "매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XYWtYNlZjZnhYNTY2ei1jZmwwMGpXNUMzdlhzbDdEYTlQenJIMnY2RlUxZFpQZ0VOeTlISDZLOFBtTjdHN3U3ZW9qWHVxdw?oc=5"
-     },
-     {
-      "title": "[대원제약 체질 개선] 개량신약·혁신형 인증 '투트랙'으로 약가 인하 방어선 구축",
-      "press": "딜사이트",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BQ3I3UnRIREJhMnFyVzAtVnFGY0tCTDZ6cDZVejJQdTRwNi00NnVCLVQyY1FsMkJaeGVBcUREQm1xNFFfQTZGTnZMZ3N5RlE?oc=5"
-     },
-     {
-      "title": "제네릭 약가 인하 속 개량신약 셈법...승부처는 '단독 지위'",
-      "press": "팜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pUWRfY1JGY0Ixdmt3RHpMYVJ0MVRULW1IRjFSaFdVY0tPd3dodjI5a0o3SzRpWXhXcHk3YW43akE5V3pVUVlNSjFpVDRrR3ByR2lVZ0VKMHNQSlhOTnE4TFFNLUI4bENpdEg1Mg?oc=5"
+      "title": "[똘똘한 연말정산③]부모 공제는 형제 중 1명만…중복·과다공제 땐 가산세까지",
+      "press": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUNlZnV3N3WDBjaHozQWY4ZVJjc1Y0dkhvdURpTDE3UDBkNHFERUoydnlEUFhHb0s1elZ1OHhKYVpMa1N5TW9qaWgtRC1xNFNyN1JtcF9jUTBQUQ?oc=5"
      }
     ],
     "cluster": 5
@@ -928,14 +898,9 @@
     "ts": 1797448080.0,
     "related": [
      {
-      "title": "동아제약, 글로벌 ESG 평가 ‘실버’ 등급 획득…상위 15%",
-      "press": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMG5NV2FBY0hhbDdXU1cydG9lcmJ4N0thSEY2cmliRVZFMTc2YTVxVWVBakRzWjJRWEJITkFkVVhGaGUwZjhRSW4xSU1JTWx3aFdmbmdTcWt4S24wUVZZZUs1cmVEVDZYS3hPOGdMdDItN09TNEZyVGMyN2VtOFM3U3lwOXVUaHPSAZsBQVVfeXFMUFYtRFdLbFFmXzZpbEdXS1AzdzFMNk5wSFItSDZnd1F5aDFFMnRITjdLSUYzWFZrME9JWXZxZkNYOWpQVi1pOVNjUE5pUm1DVWNDRWF3aXp3U1VlSzMzaGVqUzZ2c0ZiYTRqUXUzNktpbWRzSGRHTndpYmdrMHlrVDctRnduaUYtZUsxd2ZlRXY4b3pHSVRJRU5VbjA?oc=5"
-     },
-     {
-      "title": "한화비전, 글로벌 ESG 평가서 상위 5%…1년 만에 3계단 상승",
-      "press": "이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5veEJrcV94U3gzMWo3MDdSX0RIemVMeHkxb3Z0ZGRqakFQd0MxX0FaTnoyNnh6M1BFYWVTa2JVa2NRd2JUUnhtQkFfbTNrQl9KcmRyNQ?oc=5"
+      "title": "동아제약, 글로벌 ESG 평가기관 에코바디스 ‘실버’ 메달 획득",
+      "press": "뉴스타운",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VSUJTOGprRnVmd0FBelVnTzdoaWtpY3BKNklKdGNxZ3B6aERyaGYtOGlKc1NhZzRsdWxhMUd2dTYtcGw2SkxaZERPVWxZQjRpMzdGVnJFYlpoYUdhZFMwTi01Q1NxazlMUHNKeDR3?oc=5"
      },
      {
       "title": "씨젠, 에코바디스 지속가능성 평가 첫 '실버 메달'…글로벌 상위 12%",
@@ -946,66 +911,101 @@
       "title": "\"글로벌 평가 상위 12%\"…씨젠, 공급망 ESG 강화",
       "press": "뉴시스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKRGIySVlhbU5nWExDRE0wV0hsaWJiZGZTUUNZbXZDOEhZY2VCSktxSlRrWWNfYjJWdG5HQmtjVm8wc0ZLSllJRUJhemoySWNfX2hVd0tIRTRUcVBQdnNjcTk5UU_SAXhBVV95cUxOazdYS25CRTRlMVRIZkxGSjlnQjkxeEstNDdBSTdQZmxtRUlBRHhzLTFhSlJXQ01vZFRjbGN2d2FYWXJDbTJURHVZNE9vLWFkaVFNQmtLbE1BS2hUWFR5YjJMcnZEM1ZPeXJXT2F5S3lWck42aExPVl8?oc=5"
+     },
+     {
+      "title": "한화비전, 글로벌 ESG 평가서 상위 5%…1년 만에 3계단 상승",
+      "press": "이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5veEJrcV94U3gzMWo3MDdSX0RIemVMeHkxb3Z0ZGRqakFQd0MxX0FaTnoyNnh6M1BFYWVTa2JVa2NRd2JUUnhtQkFfbTNrQl9KcmRyNQ?oc=5"
      }
     ],
     "cluster": 5
    },
    {
-    "title": "코스피 5,000선 간신히 사수…코스닥 1% 하락",
-    "press": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qN2xDcS1kUjBYSzQ5NFdEeUlyUHJWcjhYcVpxdG00VXpocFFjN01WSDFwSExNZHY0X1Y2ZWVmRHlmaHhrSHJ6LVJtdF94NkUzaWEyYVU1WXhrSHc?oc=5",
-    "at": "2026-12-16 15:56",
-    "ts": 1797404160.0,
+    "title": "약가인하 이어 의약품 양도·양수 ‘제한’",
+    "press": "데일리메디",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91bnlqdjdVaFJRUTdzR2NrMEE4clN0ZVFnY1Q0QjJYcFlaZGZUMTFfMVJqZEU3SC0xZDEyYzhQVXFkNTQtWUp1b1ZteUs5VmVKQ0JMVWR3M2lxbjVkU056OWh3UQ?oc=5",
+    "at": "2026-12-16 13:21",
+    "ts": 1797394860.0,
     "related": [
      {
-      "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
-      "press": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16NU5IZFIwUkljN28xcElRWkYyX3pBelBfdFRybW5ROHVYSlpJNHZiWDdzMUx2UGhwbUpNUDVDZ1JhYjdWXzBISjRPd2JQZVBGUFVqbXlqenItcFnSAWBBVV95cUxNa1Z5eHRqdmw5S1FaZzQ4Q0JIV042cFJPUmdhNGxtcnVVTEY1b2xBNHdOM0tqbGtSZHR0Q3pYV2pRMWxwWHlLMFpEZGpudkdwLXlHbGlEd1hnUmZRVGxpY3Y?oc=5"
+      "title": "\"나 떨고 있니\"⋯혁신형 제약기업 인증 제약사들 운명의 기로",
+      "press": "아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91S1I2RTM1bE10WEVBSGFfV21HalRNRGd4OWlQUGJWN1JGeVd0cWk0Z1lqTjR4eDR4VUhMWWtsZ1o0Q3hHOFhMUVVGTQ?oc=5"
      },
      {
-      "title": "9일째 짐 싸는 外人…'3兆 청구서' 처리하면 돌아올까",
-      "press": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PdW5CVVJqTkJHMzBibnlVRnFDV3hKMU1qandWeHZ2UXBXTkNPRWFGcGZ6WnFqMU05eF9HaWxkT2FoZHlic1liQjFEMTR2NUc4NzNxY2F6OGo0eUVVWWxMUi1obGvSAXhBVV95cUxQQ0hOa1lNU0oyVk51ZzltS09fVDFuVnVOa19vcE5OR0NyWmVjQnJCZEJXWG10bGdONTAwVTQ0eVhncW9Qd3FTVFhCeWFrby1XVUJJdHQxMEMzcW1BT29hb0I2amowV29WRzl5TFUwZFB4czFLTzEwMlA?oc=5"
+      "title": "약가개편 이후 판바뀌는 제약바이오…'혁신·연대'로 새판 짠다",
+      "press": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XYWtYNlZjZnhYNTY2ei1jZmwwMGpXNUMzdlhzbDdEYTlQenJIMnY2RlUxZFpQZ0VOeTlISDZLOFBtTjdHN3U3ZW9qWHVxdw?oc=5"
      },
      {
-      "title": "미중 반도체 협력 기대에 코스피 5039 반등, 소부장 강세",
-      "press": "네이버페이 머니스토리",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JQzQ2N2F1T3VQRHFqZzZOai1oTWVUOUtvQjI5ODBnZ29UZ3g5cDZUNmU2SFAxWjZLYkRHcW9PY0hjYThobUdJX1JkOUVLbjVWY1ExQm5YeUhuQQ?oc=5"
+      "title": "제네릭 약가인하에 양도·양수 약가 승계까지 제한…\"정상 거래까지 위축돼선 안 돼\"",
+      "press": "MEDI:GATE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HeGY3SDZPYThfV3I0Z1Nac2dmNEs4UG9rTlpFT0t5VFp3TkJDNDlVaE9MalY2ZDdtTWhMQ0ZoZ1V6ZC1zMF8zZjVpcnJwNnRLLUtwaHNqbw?oc=5"
      },
      {
-      "title": "3조원 분배 앞둔 블랙록 ETF 'EWY'…환율까지 흔들었나",
-      "press": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GVWVaNjFBcVp5dUczenkwaXZ2ekpHaEFTMVl4eGFoeldJMlJWLUJLNzQxeFI2UTQ5WkpoLXJ6YmgwWnNKcG9EN3dfUElacVNRMFNzZ2N4aWo4NFlIUms4QjdZN21KcUVuaVByT0ZuWW0?oc=5"
+      "title": "[대원제약 체질 개선] 개량신약·혁신형 인증 '투트랙'으로 약가 인하 방어선 구축",
+      "press": "딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BQ3I3UnRIREJhMnFyVzAtVnFGY0tCTDZ6cDZVejJQdTRwNi00NnVCLVQyY1FsMkJaeGVBcUREQm1xNFFfQTZGTnZMZ3N5RlE?oc=5"
      }
     ],
     "cluster": 5
    },
    {
-    "title": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
+    "title": "LG이노텍, 반도체 기판 3조 투자…“글로벌 고객에 중장기 물량 공급”",
     "press": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2d1RTZBR0l2V3ZZRUM1TkJCSGxHcmg0QS1SS2poWUc4NEFLdWk2ZnJfdzNkRmxUNDRtVHVyX3p4Vm5VMFFNd0Jsa2t5a1ZMajFyYm83anZqQkFtZDhqR1ZTNFRQVTg4RFhBRHE1dzJQUnBINjljLWliLWFQd0RmT1p3?oc=5",
-    "at": "2026-12-16 14:36",
-    "ts": 1797399360.0,
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IT1N1d1BzR3RfVVBjWjJkdUt3M2NXYXZLVDdnS2VSUENJRlJjTGFKUGZ5QzlELWpFVEp6aE5GRzUwWngyTXNTcWM4b0tEem5XSnFuTE50RVNzMHVFNHhReE85aThGenUyRWc?oc=5",
+    "at": "2026-12-15 18:35",
+    "ts": 1797327300.0,
     "related": [
      {
-      "title": "[특징주] 중소 철강주, 트럼프 '알래스카 LNG' 재언급에 강세(종합)",
-      "press": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwSzQxcU9weVB5NTRNd3FtZGd3MlpzRG9oNWk1R2JMT0ZOa3F2YUh0bUNybWtTYVZsa0Q4b1JZZmliUm9mZmVyanV6R3RLLV9objZvNlFlNGxvbmvSAWBBVV95cUxQVUxOM1Y1UWI2RFhZM3Z4aC1hY0wyV1pUVzZZSVNKbHNlOHItem83elo0SWNWSUxLV19MTWlEWlo5UmpoQnQ0QTVPR0xSNFFUaDVQUHpVVWM1VmJKV1RRREc?oc=5"
+      "title": "3조 베팅 LG이노텍, 'AI 기판 대란' 업고 삼성전기 추격할까",
+      "press": "인베스트조선",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR2tsdlhmYWZEOTFiakVpX29uX1gtd1hqekZEX0oxODlIdENQLVJyQnFjc0NNTUFPbmRKVVFxVlZxbXVsck4xcXpQUGdhZXhnd1M3bWdMWDYyNTJZRTBLSHlabHNhcDNOWW5uX1dfOVYzVXVDSklITjJNc21GSlpTN0oycw?oc=5"
      },
      {
-      "title": "[테마시황] 오전장 특징 테마 ’상승’ 강관·자율주행 vs ’하락’ 정유·LPG·건설 By 인포스탁데일리",
-      "press": "Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90aWdVcFhiYVNuZnVyaVc1RnhDVVpiNnlTQ2w5Y0VBeU5yaDJXRTdHMU1tdzdUX3pNaXVvN25xY2ZUU1YwOEFqamY4Sjhoc2ZvSWhHQkwtcDR0RTFlcmxfal9wWnpobjlsaWVudVpkeEw?oc=5"
+      "title": "LG이노텍, 반도체 기판 생산에 3조 투자… “AI수요 급증에 발맞춰 중장기 물량 선점”",
+      "press": "동아비즈니스리뷰",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hUWtLWV9sQV9SdmdvLUlENTJfNHpheUZvS096YlJrOXVKRFdqZHh5VFpMbGhteG9fdWFzNnluN0N3UDJERnJYcmNES2I2TERrM0FpQmlNV1NWNkI0RUE?oc=5"
      },
      {
-      "title": "트럼프, G20서 알래스카 LNG 또 띄워…“韓·日과 가장 가깝다”",
-      "press": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkbmNwN1R5ZkhyR2JrSnNCdnVOaXJpaG92SXJ4ejFEU1dEZnc4bGVPWW5raXN6dGVzeVJrdWNJSDlEZjJjMjZEb193UTEzTVRBOGg0d1ZnMTk0NnBJRjkxR1F5dmtZZ1BfSG1FNXdTUzlGRFnSAWZBVV95cUxPeHBJT2kwTlFJcWI5Q3BIOEFVSkV1UGpDYTFjaUx1MmxKWkVMSmJqcU1DckVYMlllZzc1VGVSVGR5T3RvQjdMN29ndUFlUDVnMEI4cmxjVHJyS2xNZ2hyX08tX1p0X2c?oc=5"
+      "title": "LG이노텍, 반도체 기판에 3조 베팅…AI 가속기 시장 진출",
+      "press": "서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvVG5IY29KTjNGUE5XTW1SY29sSHl1OHhvaDNmNzl4ZVBBQjlhcVdpeWtIeGRpUlFzMVhzNU5lMlUtWjlQWUt0dTVMNTNlQWZfaUHSAVNBVV95cUxOOTdxZnl4R0NYWWxWZS0wd21RZXA3SVBzVDdZb2tPN3VxZkF5TTJzc2Q5VGlvTEVjUmVSOE00dzZVbmpCcC1WX3FrTWt4NFc3cDA1Yw?oc=5"
      },
      {
-      "title": "트럼프 “관세 피하려면 미국서 만들어야, 한국 등 차 기업들 진출”",
-      "press": "VOA 한국어 홈페이지",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVGNFdW02RWRQWENJTTgzNlhiUThVclhUam1ZUDhsMTZnTE1zTDBNMHB1OHhuY21CaGlMX19jSXk4MTJaem1MdFRDdHdZalh30gFTQVVfeXFMT1JLQ3ZfczJpWG1IVHF2Rk9iT0lqLTN4YUJiTnZya29yb3c4QXlqcGJzeEQ3Y044V29VbEJ4aUd2aUx1REUwRW9zTm9UeE95S3lnaXM?oc=5"
+      "title": "LG이노텍, AI 기판에 3조 승부수…국내 신공장에 지역경제 기대감",
+      "press": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aQW0xSnlwMFY5eFptTzVsYlU4dDBGRjJhbEhpZ3k2SGowQW5wd3lVa0JNV3ZZUTlFNFRVeXJ6SjhUemFYZHNnRERrekg3TzI3U0lXd2tiU2RXcWhX?oc=5"
+     }
+    ],
+    "cluster": 5
+   },
+   {
+    "title": "‘테슬라 자율주행' 유럽 전역 허용 눈앞...한국은 인증 필요",
+    "press": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FeFl4bDNhNkhUM0VnckZZMFZtaEdTLUtIVHAyUmJsMW85cjJhOHpiR3pRakRDOGV1bk80WFVlQXdsYkJtODlDT2g2OEZfbDI1Zkh3RVgxSG4wS05QZlE?oc=5",
+    "at": "2026-12-16 18:09",
+    "ts": 1797412140.0,
+    "related": [
+     {
+      "title": "EU, '테슬라 자율주행' 27개국 전역 허용...머스크 \"감사\"",
+      "press": "YTN 사이언스",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wLTQ5LWdHdGZwYktqWEhzV0tmZmxpNE9reHRvS01PTm5oeVVEVzZBWlRJVWxYVnB6RkQ1SncwdWxlTk1VeWJXcjUyYjJqdmRxLWUtemQ0c3dVRHc2MlZOcUJMSmZiN2ZMN3M0X2xFMzdaREI3TjZ3aGFxVGpNVHc?oc=5"
+     },
+     {
+      "title": "EU, 테슬라 FSD 전역 허용…‘美 자료’ 요구 국토부 부담 커져",
+      "press": "전기신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zNVd3Z2U5djhKRV9KMzF5Y2s1cUxpaDdNWHR3clpqYWo1RWNuSTVvczlxcWFtbmVLX3N2M19UTXZCS0x3REE1dXVEQ2JEbXk3eDh1YXlyOHgxOUF0Nnp1cmVHWjU3YW5ZRjFnWtIBcEFVX3lxTFA0VDliYUkzaW5LMmNOMEFBZU52N2ZhRTlHa1BReGpSVnJBMTQxeTR0ZEpNNF9KdEJqSlhZbGQ5WXlENG5oOGtvVDFGX0g3NGpiSGdtSU5JRUI4RS1PUy11aDBncHZyV21pUmd0VFpnd0Q?oc=5"
+     },
+     {
+      "title": "유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다",
+      "press": "지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZalNLRmxYUnBnOFdqWTdzX0E4QUxOSlY4MXBqYmJXVm5ZLXJVdGZIM01sVWhzOE9zVURLaWFuRWIxX3hPaWVBai1CMXN4VWoySlFLb3p3?oc=5"
+     },
+     {
+      "title": "국토부, 중국산 테슬라 FSD에 \"국내 도로환경 안전성 확보해야\"",
+      "press": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yMy1xYjJvNWFGSktlSWEyNG00T0pLa2x0ZktmNVVfVkRSTnNkZ0VmeEl4b3pOOVgxYXRvajNnSEd4YWxDOGRHWWk4WThoclFJLW95OVhiMFNRZ1VoT3ptV2J3MnFBR3BSRHVrdTN4ZVo5bXZMZUHSAXZBVV95cUxPMlZpT2FYUjl1ZXpGMW81WW1KM25wRDJJV09fa2lOa1dPR1RfZDdZcWNiNGZ1WVhOVjRPTlJfcm1zZk96VEFTWEtUYTJuMWY5VXNDWExmS182cy1UUUZIOUl2VzVwWWFyWExKaXl1Yk9jS0ZkNUdB?oc=5"
      }
     ],
     "cluster": 5
@@ -1041,6 +1041,36 @@
     "cluster": 5
    },
    {
+    "title": "코스피 5,000선 간신히 사수…코스닥 1% 하락",
+    "press": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qN2xDcS1kUjBYSzQ5NFdEeUlyUHJWcjhYcVpxdG00VXpocFFjN01WSDFwSExNZHY0X1Y2ZWVmRHlmaHhrSHJ6LVJtdF94NkUzaWEyYVU1WXhrSHc?oc=5",
+    "at": "2026-12-16 15:56",
+    "ts": 1797404160.0,
+    "related": [
+     {
+      "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
+      "press": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16NU5IZFIwUkljN28xcElRWkYyX3pBelBfdFRybW5ROHVYSlpJNHZiWDdzMUx2UGhwbUpNUDVDZ1JhYjdWXzBISjRPd2JQZVBGUFVqbXlqenItcFnSAWBBVV95cUxNa1Z5eHRqdmw5S1FaZzQ4Q0JIV042cFJPUmdhNGxtcnVVTEY1b2xBNHdOM0tqbGtSZHR0Q3pYV2pRMWxwWHlLMFpEZGpudkdwLXlHbGlEd1hnUmZRVGxpY3Y?oc=5"
+     },
+     {
+      "title": "9일째 짐 싸는 外人…'3兆 청구서' 처리하면 돌아올까",
+      "press": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PdW5CVVJqTkJHMzBibnlVRnFDV3hKMU1qandWeHZ2UXBXTkNPRWFGcGZ6WnFqMU05eF9HaWxkT2FoZHlic1liQjFEMTR2NUc4NzNxY2F6OGo0eUVVWWxMUi1obGvSAXhBVV95cUxQQ0hOa1lNU0oyVk51ZzltS09fVDFuVnVOa19vcE5OR0NyWmVjQnJCZEJXWG10bGdONTAwVTQ0eVhncW9Qd3FTVFhCeWFrby1XVUJJdHQxMEMzcW1BT29hb0I2amowV29WRzl5TFUwZFB4czFLTzEwMlA?oc=5"
+     },
+     {
+      "title": "미중 반도체 협력 기대에 코스피 5039 반등, 소부장 강세",
+      "press": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JQzQ2N2F1T3VQRHFqZzZOai1oTWVUOUtvQjI5ODBnZ29UZ3g5cDZUNmU2SFAxWjZLYkRHcW9PY0hjYThobUdJX1JkOUVLbjVWY1ExQm5YeUhuQQ?oc=5"
+     },
+     {
+      "title": "저가매수가 지킨 5000선… '마이크론 실적'에 쏠린 눈",
+      "press": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Fd3NuOF91ZXZENDFtVTd6NGZtZG5qN1gtVkgtcGdhYmNNYkkzSU1yREdjU1F4aWhzNDlFY3RhMkNHWHVmd25TUnpvRmhaWG91cE02UHpUY0NucWxkMFdQT1RXR1Z1cjhf0gFuQVVfeXFMUHplMmU2MTMtTUtlYjc5YldzeU03NDhvaDdvYTRIdXZBVGxSNVNzd3BQYUVrYXV4cWhNTU00MUduQVJtSUFlcHZsQmVJV1RIN1VuV0psd0JuZHBQQnBob2tDWWlTdnRlN25uYml0M0E?oc=5"
+     }
+    ],
+    "cluster": 5
+   },
+   {
     "title": "이 대통령, ‘모두의 AI’ 성능 논란에 “바보라 흉보고 놀리면 진짜 바보 된다”",
     "press": "JTBC",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xZlVBdHNJVFlLc1FGaHdjZHBxdENmd2c4MmtjVW1MNUpWYjVOTU1kU3JSOUxwN25QbFlDOEhRVktRbXptdFVXTEE2WXllTVdzSXRmcA?oc=5",
@@ -1071,72 +1101,22 @@
     "cluster": 5
    },
    {
-    "title": "국토부, 중국산 테슬라 FSD에 \"국내 도로환경 안전성 확보해야\"",
+    "title": "미국 4개주, AI기업에 '고위험AI 중단' 소송‥\"러시안룰렛 멈춰야\"",
     "press": "MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yMy1xYjJvNWFGSktlSWEyNG00T0pLa2x0ZktmNVVfVkRSTnNkZ0VmeEl4b3pOOVgxYXRvajNnSEd4YWxDOGRHWWk4WThoclFJLW95OVhiMFNRZ1VoT3ptV2J3MnFBR3BSRHVrdTN4ZVo5bXZMZUHSAXZBVV95cUxPMlZpT2FYUjl1ZXpGMW81WW1KM25wRDJJV09fa2lOa1dPR1RfZDdZcWNiNGZ1WVhOVjRPTlJfcm1zZk96VEFTWEtUYTJuMWY5VXNDWExmS182cy1UUUZIOUl2VzVwWWFyWExKaXl1Yk9jS0ZkNUdB?oc=5",
-    "at": "2026-12-16 18:33",
-    "ts": 1797413621.0,
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51RE95OE1DSUY5a0VPNEdUZWZpa1Zwc1RvRzFzSkhhelZmdGlaNUR5MG52WWVSRmhTVmJpUnlRU2NXS1RXYy1QSXBPb0Iyb2N5Um92WS0xSW95a2NfdkVKMzRRdnVYOVUzWktXSWhVSlF5SWswSHfSAXZBVV95cUxQMDdHcGJ5OU1WLWtmTHNYMUNXelpHdXR2VUdOU0dEU1AtSEhNcFZ2TVNXMWROTkJnc2lhVEtVSmEyRF9oMkhMalhiWWo2Wk9iV05Tb2RibG80TWtmQUEwZjVpMWRjNFNaUU1Oa0N3aG8wZEtsY2Zn?oc=5",
+    "at": "2026-12-17 05:57",
+    "ts": 1797454657.0,
     "related": [
      {
-      "title": "EU, '테슬라 자율주행' 27개국 전역 허용...머스크 \"감사\"",
+      "title": "오픈AI, 미 정치권 찾아 AI 전담 규제기구 신설 촉구",
       "press": "YTN 사이언스",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wLTQ5LWdHdGZwYktqWEhzV0tmZmxpNE9reHRvS01PTm5oeVVEVzZBWlRJVWxYVnB6RkQ1SncwdWxlTk1VeWJXcjUyYjJqdmRxLWUtemQ0c3dVRHc2MlZOcUJMSmZiN2ZMN3M0X2xFMzdaREI3TjZ3aGFxVGpNVHc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VS09sWi1tNGgzT09PVUs0dkJGOHdBNnFCNXhkWmc1X3NDSm1URnU3bHhVaGItOXlnaGdKTzJtOHdqdHVJQ2xMUE0yN1RwMFcxUVRSeVRtRmR2REMxY2M5bVl1X1lCejBJZ0JkdGRTdHkzNWRxVFcyLVBIUkFNV1E?oc=5"
      },
      {
-      "title": "[고래사냥] '태성·주성엔지니어링·갤럭시아머니트리·금강철강'! 내일장 고래 종목은?!",
-      "press": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hcXFHZDF6RV9ZcFVMTU1pbFFVX2wzQlhLTFlsTWhKT1RZTFpWWnRWRUh3MXhwYzlWRm1DVk9tUnZ0ajVFYUxmUkthT2F1RFgtUldvMTdiZDlNeVNGcVhBMVFBbHBUaHZu0gFuQVVfeXFMT2x1ZkZtNVlaZW9wYjNudl9LVFB5dDBoY2s4N1BjaVpJSG55VkJXRFpIU1YyaTF0TXlrRnpfRi1wYnFrenFLZGpBc0ZQU1JnSEk0MDRIWWMzR1VBYnBhQzg1YkdLUjRmOVA0MGp2UkE?oc=5"
+      "title": "미국 4개 주, 안전 위험 이유로 미·중 초지능 기업 제소",
+      "press": "VOA 한국어 홈페이지",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QNzlreWFrenRLZGhkNC05eVdfVVpJZWxOTm9PU0l5bkl1MGJxUnoyX2dJZmRqYV82TEhxZy05R2dMSFkzaGdSYmVremtfb1Qz0gFTQVVfeXFMUGI0RUhEZEg0YUZXSW9wZFhvSVFBOGZlZzI5X2ZVTG1MNXAtNWp4UVpSUmhkUWx6YXdJcGlBWlFaZW9BQ3YtOVZHM013dk1NSGtpa2M?oc=5"
      },
-     {
-      "title": "EU, 테슬라 FSD 전역 허용…‘美 자료’ 요구 국토부 부담 커져",
-      "press": "전기신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zNVd3Z2U5djhKRV9KMzF5Y2s1cUxpaDdNWHR3clpqYWo1RWNuSTVvczlxcWFtbmVLX3N2M19UTXZCS0x3REE1dXVEQ2JEbXk3eDh1YXlyOHgxOUF0Nnp1cmVHWjU3YW5ZRjFnWtIBcEFVX3lxTFA0VDliYUkzaW5LMmNOMEFBZU52N2ZhRTlHa1BReGpSVnJBMTQxeTR0ZEpNNF9KdEJqSlhZbGQ5WXlENG5oOGtvVDFGX0g3NGpiSGdtSU5JRUI4RS1PUy11aDBncHZyV21pUmd0VFpnd0Q?oc=5"
-     },
-     {
-      "title": "유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다",
-      "press": "지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZalNLRmxYUnBnOFdqWTdzX0E4QUxOSlY4MXBqYmJXVm5ZLXJVdGZIM01sVWhzOE9zVURLaWFuRWIxX3hPaWVBai1CMXN4VWoySlFLb3p3?oc=5"
-     }
-    ],
-    "cluster": 5
-   },
-   {
-    "title": "대미 투자, 짝사랑 아니라 주고받는 동맹이어야 [왜냐면]",
-    "press": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ESHRzVFdOMVVkRkpGODZUVF9LTkhpSXB6Znk4clRLdl93Skp3ZXp0S0JEbjlUbmlqVzE5OG1IZVU1WjBaTHNzRzhoM011aC1mMTBnZXE4S3J3OUtXSjBZMnMzR3FzTlk?oc=5",
-    "at": "2026-12-17 07:10",
-    "ts": 1797459000.0,
-    "related": [
-     {
-      "title": "청와대 “한미 관세 15% 틀 안에서 협의 진행…알래스카 투자 초기 검토 단계”",
-      "press": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lekpNa3FZc0c4VzRyc0Q2OVNyN3lkMUZ1TThZdmdjTENhVTVDS00zREEweXlWcF94UV9sTHoxMmxCVmZYTmZpVnRVRGYwUDBSdFVDVHF3OVpKckU?oc=5"
-     },
-     {
-      "title": "마러라고와 워싱턴의 두 협상 테이블…76억弗은 김정관의 몫",
-      "press": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iZE9kajEyeHZFbUwwOHVTMnFRdG9OdXZCMjRKS3RUeTNTRDNNNHRtMlk3Um5nVy1PUTd4a1RZUHkzR0w3Tkx6YkhLZHYzczliUkQxMUd4UDVGVDIyUkhzVG1HNnczVGtNR25GWmRSV1I?oc=5"
-     },
-     {
-      "title": "김정관, 2주만에 다시 방미 “관세 관련 美 오해 부분 있다”",
-      "press": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51Nzh1NnVZamFhbHhiaUQ5S2VERDNNNVZPSVR1UmhBSjdIcV8ybVpCWHlBYXZieENKVWxfaVgtc1dLZWZDbEVNcmtaMEZlNEg3ZEM1UXlfOWpjSXhha3ZXQklNWjNwZHR4NEtuREQxcVFtaHlvYnfSAWZBVV95cUxQRGY0N0tfbzFYWVczNDE0a2JtczhJaTRVaGQ4T0FPWGZYVWx3cGplYXdjeXVRQTlzbTFudEcxLXBySGZiS2I2dlQwRjRlTXM1aDZfVWdycG1nOHF4cGVCZm5RaS1BWlE?oc=5"
-     },
-     {
-      "title": "[정책 인사이트] 김정관 장관 訪美… 1500억弗 조선 프로젝트 진척 여부 주목",
-      "press": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWtwYkwxa1dHdWJhdU11cVA4aThsaUkySFpqazc3Yy1XNk9qUHE3Y3UxY1kwbUVCS2pHbWZpTENVeEozTzUwMS1mcm9NSnhySGQ4Q2hhYWNCd1BzQTMtalliYi1RLUo3LWR4dWZyNW5HLXktZGEwa1ZuNXZza1U3TGc2TXVpZ9IBmgFBVV95cUxNd2ZoRzQ1NU1iZlJ0Yzh0TlJ0N0YzbEtJbmU2a3J1a19TNWtsNEtCNU5kc0E5STVSNXJSb2tpY1ZtNmRCYk9VOXZkV0NWT2FIcndvczdqa2s3cXBwRF84WXpjdVlhQWViSzU0MWgzZk54SFhobXY5RW90clRSZ1FWbDhjN2FyVkFPR2Q1ZHVBLUNjSXp0X1JlVWRB?oc=5"
-     }
-    ],
-    "cluster": 5
-   },
-   {
-    "title": "미국 4개주, AI기업에 ‘고위험AI 중단’ 소송…“러시안룰렛 멈춰야”",
-    "press": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94N1M3MVJaMVU2M3YzRjF6amJiWlNjTHZsaExHQzVISU1xZUZFeXdHNndHd2pqRzhFdnlFN241M3ZnMjh2alZfZnoxV3UyRm1zWTFuVFd5ZUplMzg?oc=5",
-    "at": "2026-12-17 05:01",
-    "ts": 1797451260.0,
-    "related": [
      {
       "title": "美민주당, 'AI패권 중시' 트럼프 맞서 10개항 규제 지침 발표",
       "press": "연합뉴스",
@@ -1146,51 +1126,46 @@
       "title": "“60일 이내 식량·물·전기 마비 가능성 있다”…MS 사장의 경고, 왜?",
       "press": "매일경제",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jc3pnVWxhVFBWQlNPQ3J1blkzaFktUnR4T1p5UW90NnhVb2hVbWdzTjFBT0VfQzBGc1hMU3BzWW1XNGZPWUo3RHlPb2k3UU1COUE?oc=5"
-     },
-     {
-      "title": "미국 4개 주, 안전 위험 이유로 미·중 초지능 기업 제소",
-      "press": "VOA 한국어 홈페이지",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QNzlreWFrenRLZGhkNC05eVdfVVpJZWxOTm9PU0l5bkl1MGJxUnoyX2dJZmRqYV82TEhxZy05R2dMSFkzaGdSYmVremtfb1Qz0gFTQVVfeXFMUGI0RUhEZEg0YUZXSW9wZFhvSVFBOGZlZzI5X2ZVTG1MNXAtNWp4UVpSUmhkUWx6YXdJcGlBWlFaZW9BQ3YtOVZHM013dk1NSGtpa2M?oc=5"
-     }
-    ],
-    "cluster": 4
-   },
-   {
-    "title": "\"5년내 새 성장동력 만들지 못하면 韓 60년 성장 신화 다 사라질수도\"",
-    "press": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzVxdHBrMHBCWlh6c08wY0hNSm5HRVVqeGxrdTdMTUNxUi14ZDVRdlNWSHdZX0swdWJmdUV4M21ZZWktRWR4RjNjRmx4Tk9nTElEdndPOEp1VHJtTGVhV3BJaEFMMGd2OXQwMDFJREJOM09WRjhiRU0tTXE0TjNzTDJjd3dMejJGOFJ6dHZWZw?oc=5",
-    "at": "2026-12-16 18:19",
-    "ts": 1797412745.0,
-    "related": [
-     {
-      "title": "최태원 \"이젠 AI 네이티브 기업 존재방식 싹 바뀔 것\"",
-      "press": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZY0VfTjc1eVVmNUNIdnlnSEFSYUZydlhYYU1pMkw5aGZvWmRLNXRsQVlwNjZTU3pYVlNiMWZlZ2YxN004Z0Y0d2kyWkk2ZkNqdTI0SHU3RFJTdw?oc=5"
-     },
-     {
-      "title": "[신간] 최태원 \"대한민국에 남은 시간은 5년… AI·한일 경제공동체로 판 바꿔야\"",
-      "press": "녹색경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxc0w1OTlxZFRuRTA2OHkwOEZvSWt5SFJZRUxRXy1pQ1YwT0owdFQ0X2d4T1JvYWdOMnNlZGRZNWpvd0dvSWNVMlZSSnBUZFljdzdHbXpSRlB6RExVb3FnbzBCejExai1x?oc=5"
-     },
-     {
-      "title": "최태원 “반도체 의존 너무 커…해법 못 찾으면 60년 성장 신화 사라질 수도”",
-      "press": "경기일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QMkl0cnVwVTVVNnVrTHNQQjhoLVlvLWQ0aWhOVWdGbHZLR3BIQWE0NDFKdGNOU3VCOUlXZm85YUtfNjdaTlYyZTdMWU00bWpnWHJRTG1xQlFvZTQ?oc=5"
-     },
-     {
-      "title": "최태원의 질문은 계속된다",
-      "press": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XT1pDQ0N1Tk1nQTNWUm5OUTVVYnV0UWxlejdkMEdaZ01Mbk5SWEg2QjlLcjU3ZG0tamVaWHI5c1g4LTQxZnJZaUNhMnI3c2FtalJGUFpCdVVfVnlkeHc4MXlxN29hdzhaaWQ00gFwQVVfeXFMUE0xMmlCa2xkVEFnMHc1QnZSa2h2X0JEQi1wNUV5MThvQnBPWm5wbng1RHgtTTFzZHZBanBCNEcxS0RST3hpSTR1ekdmZ3dWNVlycjZ4bUxzRnY2OGthSzZmS0RRWFJnUVVLYkFNeGxQaw?oc=5"
      }
     ],
     "cluster": 5
    },
    {
-    "title": "韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산'",
-    "press": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpcFhPWkMyaWlYZzJMVUhMamJWYlJmSi10bmtZaWpiSlNPczBLZjlQM3p1WHBoemgzNG1WdE8xNnU3Z2hIUW1ENGRRRnpQcFhBZzlnUm5UNV9FSG1uc29SeHhNNEd4R2txb3pjUNIBckFVX3lxTE55Q21KcGpva05JWUc5WXVNLWFaZFRVV1R1MUxXT08xMENjNkhFMThPNi11QUMyZ0NGcDk1VlhkcEJ6YnhDakRZS3hMYXkwSzBPTzJrWE45YkRHelpPbnc0ZFZ5dEh0ZmNGUzZ1R2ZTMzlUdw?oc=5",
-    "at": "2026-12-16 18:10",
-    "ts": 1797412200.0,
+    "title": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
+    "press": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2d1RTZBR0l2V3ZZRUM1TkJCSGxHcmg0QS1SS2poWUc4NEFLdWk2ZnJfdzNkRmxUNDRtVHVyX3p4Vm5VMFFNd0Jsa2t5a1ZMajFyYm83anZqQkFtZDhqR1ZTNFRQVTg4RFhBRHE1dzJQUnBINjljLWliLWFQd0RmT1p3?oc=5",
+    "at": "2026-12-16 14:36",
+    "ts": 1797399360.0,
+    "related": [
+     {
+      "title": "[특징주] 중소 철강주, 트럼프 '알래스카 LNG' 재언급에 강세(종합)",
+      "press": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwSzQxcU9weVB5NTRNd3FtZGd3MlpzRG9oNWk1R2JMT0ZOa3F2YUh0bUNybWtTYVZsa0Q4b1JZZmliUm9mZmVyanV6R3RLLV9objZvNlFlNGxvbmvSAWBBVV95cUxQVUxOM1Y1UWI2RFhZM3Z4aC1hY0wyV1pUVzZZSVNKbHNlOHItem83elo0SWNWSUxLV19MTWlEWlo5UmpoQnQ0QTVPR0xSNFFUaDVQUHpVVWM1VmJKV1RRREc?oc=5"
+     },
+     {
+      "title": "[테마시황] 오전장 특징 테마 ’상승’ 강관·자율주행 vs ’하락’ 정유·LPG·건설 By 인포스탁데일리",
+      "press": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90aWdVcFhiYVNuZnVyaVc1RnhDVVpiNnlTQ2w5Y0VBeU5yaDJXRTdHMU1tdzdUX3pNaXVvN25xY2ZUU1YwOEFqamY4Sjhoc2ZvSWhHQkwtcDR0RTFlcmxfal9wWnpobjlsaWVudVpkeEw?oc=5"
+     },
+     {
+      "title": "트럼프, G20서 알래스카 LNG 또 띄워…“韓·日과 가장 가깝다”",
+      "press": "동아일보",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkbmNwN1R5ZkhyR2JrSnNCdnVOaXJpaG92SXJ4ejFEU1dEZnc4bGVPWW5raXN6dGVzeVJrdWNJSDlEZjJjMjZEb193UTEzTVRBOGg0d1ZnMTk0NnBJRjkxR1F5dmtZZ1BfSG1FNXdTUzlGRFnSAWZBVV95cUxPeHBJT2kwTlFJcWI5Q3BIOEFVSkV1UGpDYTFjaUx1MmxKWkVMSmJqcU1DckVYMlllZzc1VGVSVGR5T3RvQjdMN29ndUFlUDVnMEI4cmxjVHJyS2xNZ2hyX08tX1p0X2c?oc=5"
+     },
+     {
+      "title": "트럼프 “관세 피하려면 미국서 만들어야, 한국 등 차 기업들 진출”",
+      "press": "VOA 한국어 홈페이지",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVGNFdW02RWRQWENJTTgzNlhiUThVclhUam1ZUDhsMTZnTE1zTDBNMHB1OHhuY21CaGlMX19jSXk4MTJaem1MdFRDdHdZalh30gFTQVVfeXFMT1JLQ3ZfczJpWG1IVHF2Rk9iT0lqLTN4YUJiTnZya29yb3c4QXlqcGJzeEQ3Y044V29VbEJ4aUd2aUx1REUwRW9zTm9UeE95S3lnaXM?oc=5"
+     }
+    ],
+    "cluster": 5
+   },
+   {
+    "title": "한국산 자동차 부품, EU산 인정 ‘빨간불’…한국차 업계 타격 우려",
+    "press": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1Qzd2U21PQ3NDSjZIajM2RlZ2RGhOaGZwZXhQZW9VZVZFNTh1NzhELXZQRVJ6MGIwTUNwVkptTV9BeDZnLUZnY2RrcTI5MkkxejBMX2ZuYXJPakk?oc=5",
+    "at": "2026-12-17 06:45",
+    "ts": 1797457500.0,
     "related": [
      {
       "title": "한국산 자동차 부품, EU산 인정 '빨간불'…車업계 타격 우려(종합)",
@@ -1223,24 +1198,24 @@
     "ts": 1797400800.0,
     "related": [
      {
-      "title": "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제",
-      "press": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBack5tR2V5TFJOTnlzcDFjRkJMWi1KQ2Fhbm9XSEx2RU5NN280WTgzYmhaZW9CVkQ5UHFJSVpQTnRYbmkyWkhiZk9YU1dmbEJ4RmMyUklIVXhvU1HSAWBBVV95cUxPR1BkVUEzdm1xamdpSmdwUklBbGJkSDlrNDFxWFlWN21DdjQ4cFhYQlVGSGFOaENTZElWd2JFY0FSYW4zT05HcWoxMnZiNlZqSWMxYzdEUEV6RldWeVVQYUI?oc=5"
+      "title": "[인사] 행정안전부 외",
+      "press": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQms4NTlZSGcxYWpNSTZMSTFZQXNNNzlPZkp6S3VtUy1VaWwyYlFIZXk1cGpabWFMdzZsWXlseVhFX0F5LUlhLWNDWDlrQlVYdkJIaFdweXhYNGlLLThIMmRvdTQ1QWRUeUFzSnQ0aFVlX1hPZ2k3bGpXUjNWNnhlU0NwU0RxejhqMHpUSDgzQ3AyUVE?oc=5"
      },
      {
-      "title": "오늘의 인사-문화체육관광부 외",
-      "press": "경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TN0VCQUlwN2VJeEw4WGo0WkR5dEFDQ3lEbHJGbE1fWG9uMDdFLThMdDRIMnd3eTVxVlB4cGhqLU9EQlcySVNnOElLcHg1Y2RlSW5WU0lKLWNiUdIBX0FVX3lxTE5rT21Qak01LVl2QkZuMDktblQxc2hLeXBuUmdSSEh2YWZOaU43T3pIeGdGX1RqRV9MUVFObTVud1ktUEFaMEhERlVjbEEybU9FQzF4bEdxNVlkNzVXQWVV?oc=5"
+      "title": "금감원, AI 해킹 대응할 '디지털금융보안국' 신설",
+      "press": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54UlVvZHktb3FrWktEaC01YWhlendwaWxzQklSbkVJcHMxRmV1X19DRkw1eXk4WEttbUVhckgxVUh1dFJlTFhMbUFWZEl5X04wX19qSWJ1MXhSWVhWRmlIbk5HYlJ4RmhuR2g1ZUl2WFdsd1E2VXfSAXZBVV95cUxQcEFKZGswOWUxVGtIbjR1TkJzMW9HTTRPMWh6ZmhqazRyUU1FdTRwc2x1b3JQZFpsMWVLNHM3RWYta1lrLUY2N241U0NBNGVpazctMkNGaWt0QU91VzhGWXVadmNOc0gtUHRaWGgxU3BHcW1mQVln?oc=5"
+     },
+     {
+      "title": "금융보안원, 중소금융사 380곳에 보안 서비스 지원한다",
+      "press": "보안뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYNjNWRnNaUnFxR0ZNbzRtQlkwTWpRQmFPLWI2N1Q1MmQ4OEhIUlFmcHVPWGxjYm16cW1MdVJzVTBXS1daNGo2dlJVU3IyQnlxR2tyTjJaRndTQUlfQ3Uzbk9iN2ttZ05YX1BF?oc=5"
      },
      {
       "title": "'大금감원' 이찬진 원장, 역대 최대 규모로 조직·인원 확대",
       "press": "파이낸셜뉴스",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZ25HYnBfRTRsczhhRTMzSGJrTWZIZHRCWFpMWHBNbFh5UGRraTY5Z3hvNlRyLWVfMWFOdzRYSXFUWHVmT0ltSl9XUG1jMkRqUExtWlk2b2xUdw?oc=5"
-     },
-     {
-      "title": "사이버 공격에 금융권 '흔들'…디지털금융보안국 신설된다",
-      "press": "지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XcTZTRGRTTmNpcURyTFpEWnMwTXBWZzFfZHdxMGhkeGd0WFBNcFhhVVZDRmc5bVhPVVhhUzFVTkRPSFRJRktWZmh5RTEyXzh2ZXF5aU5R?oc=5"
      }
     ],
     "cluster": 5
@@ -1276,6 +1251,36 @@
     "cluster": 5
    },
    {
+    "title": "AI비서 '피클' 일간 이용자 150만 돌파…'뮤즈' 57만·'듀엣' 13만",
+    "press": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CWFlMWGd3U015RlNWTlRFM1FmbFVDX25kMkJMNE04MFJ1RVZRVk5aVGQ3QVg3eFh5ZEJZTW9uUW9QWU9YNTNYYUFzeTA2dXZxSzhrdTkxeElsU3lXQjhoRTlqX0kxZUJJ?oc=5",
+    "at": "2026-12-16 13:41",
+    "ts": 1797396070.0,
+    "related": [
+     {
+      "title": "전공노, AI 민원 대응 매뉴얼 촉구…\"현장 공무원 보호해야\"",
+      "press": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OaWt2MTBTTmJseGQ2RXpnYjlDR2VXU1I5TE1aTnBqMGZsWE53ekNoeDRvQko3MlVpWUU5Q3RJajhZOW9GT1pER1cyMTZ1S3dpV2tpNFJMZ1EwTFnSAWBBVV95cUxNcGlBWk5vNmxmaXhRbGZYVjA3NE9vVHpQWWR5Z211NFRoMjV6UEx4VUt1Z2wyTGUteGttS0xteHctV0EybjlaVU9Fem90enlOZkRsSC1EWTdzU3cxYVpiWnU?oc=5"
+     },
+     {
+      "title": "블록체인 베팅한 공대생, 과일 팔던 의대생…이젠 'AI 비서' 판 키운다",
+      "press": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JekJRTmpJYzNESjB3T0xaTUo2dWY4cUt4QTJRaTNMcmp5X0pkZFI5eW9EZndpSmFMRXlRRE5uRW1pd0dEekpPTkJpbEgyTGNaNC1nS3hyMEZoYkRXMFhPcjhzNVo0ajFfTGfSAW9BVV95cUxOdjZkVmF2VEhPc1hwMzF1V1JjQXJlNVdKQ0REY3k1SEpnU1ctZDRZQU9ZcTM5cDlzamY2Z0ZPNkEtRTByWW0zeXpLa2dUNnNnX1UwSm83b3l1clB1UTE2UEZ2ekJRbWxkRF9veUpIR3c?oc=5"
+     },
+     {
+      "title": "[AI 리더스] 이용자 90%가 한국인…피클, '전 국민 AI 비서' 노린다",
+      "press": "지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04dG10QlU5TUttV2FBZGhkY2FqWWZnazFfTng4Qm5NTTFiRkVYQXRMRDJLamxzVFFqSnNkUDVzaFBocG4xX09rU0d0QjRpVXg3eEgwQkFn?oc=5"
+     },
+     {
+      "title": "박채근 피클 대표 “1000만명이 쓰는 ‘국민 AI 비서’로 키우겠다”",
+      "press": "동아비즈니스리뷰",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54NHlEak5sQnZWdWR1UWdJM09KYXVWVzRER1dDUlhHeExUaEJtd3dCQzRCQ3ptSWtvNE9ZbVVFbmhWM0FDS2dTbDNLakFIU0EySGNENTV2MFlHdmNRWHc?oc=5"
+     }
+    ],
+    "cluster": 5
+   },
+   {
     "title": "김어준 \"뭐가 대단하냐\"에도… 정직한 노동에 열광한 사람들",
     "press": "조선일보",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMUYyakpaZ1h4NTFybFNHN3FCUW1OM3ItTzFBNFQ0Mk54eGdUY0QwUl9MUkQ1US1wREdUN1RwTzRkUG5QOTE5Y3lKaWpHa29DeTU4QjZlamFTcFZiU3VaN0FxODlXdXBadXBJeVNHYnpLX05BNkRIV2o4Yjl5MTlwSkZXbmNVRnQxVUxjTkNKcU8?oc=5",
@@ -1301,36 +1306,6 @@
       "title": "화려하지 않아도 묵묵히…우리 곁 ’토스트 알바생’들의 위로",
       "press": "연합뉴스TV",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MOXhjWTJkOTByYzFCZ0RBQVotRWxvZmIxRGQ5YkgwUjAxaWNYSGh0ekdseHJnOWVNdzNybk9FQXZhQUZGTXVRR3FnaFpWd1ctN2NmTHZOZ2hINlBBa0J0U3pWTDFobWc?oc=5"
-     }
-    ],
-    "cluster": 5
-   },
-   {
-    "title": "AI비서 '피클' 일간 이용자 수 150만 돌파…'뮤즈' 57만·'듀엣' 13만",
-    "press": "뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CWFlMWGd3U015RlNWTlRFM1FmbFVDX25kMkJMNE04MFJ1RVZRVk5aVGQ3QVg3eFh5ZEJZTW9uUW9QWU9YNTNYYUFzeTA2dXZxSzhrdTkxeElsU3lXQjhoRTlqX0kxZUJJ?oc=5",
-    "at": "2026-12-16 13:41",
-    "ts": 1797396070.0,
-    "related": [
-     {
-      "title": "전공노, AI 민원 대응 매뉴얼 촉구…\"현장 공무원 보호해야\"",
-      "press": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OaWt2MTBTTmJseGQ2RXpnYjlDR2VXU1I5TE1aTnBqMGZsWE53ekNoeDRvQko3MlVpWUU5Q3RJajhZOW9GT1pER1cyMTZ1S3dpV2tpNFJMZ1EwTFnSAWBBVV95cUxNcGlBWk5vNmxmaXhRbGZYVjA3NE9vVHpQWWR5Z211NFRoMjV6UEx4VUt1Z2wyTGUteGttS0xteHctV0EybjlaVU9Fem90enlOZkRsSC1EWTdzU3cxYVpiWnU?oc=5"
-     },
-     {
-      "title": "블록체인 베팅한 공대생, 과일 팔던 의대생…이젠 'AI 비서' 판 키운다",
-      "press": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JekJRTmpJYzNESjB3T0xaTUo2dWY4cUt4QTJRaTNMcmp5X0pkZFI5eW9EZndpSmFMRXlRRE5uRW1pd0dEekpPTkJpbEgyTGNaNC1nS3hyMEZoYkRXMFhPcjhzNVo0ajFfTGfSAW9BVV95cUxOdjZkVmF2VEhPc1hwMzF1V1JjQXJlNVdKQ0REY3k1SEpnU1ctZDRZQU9ZcTM5cDlzamY2Z0ZPNkEtRTByWW0zeXpLa2dUNnNnX1UwSm83b3l1clB1UTE2UEZ2ekJRbWxkRF9veUpIR3c?oc=5"
-     },
-     {
-      "title": "[AI 리더스] 이용자 90%가 한국인…피클, '전 국민 AI 비서' 노린다",
-      "press": "지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04dG10QlU5TUttV2FBZGhkY2FqWWZnazFfTng4Qm5NTTFiRkVYQXRMRDJLamxzVFFqSnNkUDVzaFBocG4xX09rU0d0QjRpVXg3eEgwQkFn?oc=5"
-     },
-     {
-      "title": "박채근 피클 대표 “1000만명이 쓰는 ‘국민 AI 비서’로 키우겠다”",
-      "press": "동아비즈니스리뷰",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54NHlEak5sQnZWdWR1UWdJM09KYXVWVzRER1dDUlhHeExUaEJtd3dCQzRCQ3ptSWtvNE9ZbVVFbmhWM0FDS2dTbDNLakFIU0EySGNENTV2MFlHdmNRWHc?oc=5"
      }
     ],
     "cluster": 5
@@ -1366,31 +1341,31 @@
     "cluster": 5
    },
    {
-    "title": "네이버 AI 에이전트 '버드' 16일 출격…앱 심사 마치고 출시 채비",
-    "press": "이데일리",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV1I0Z2t3U1p0VzFCSVhxNzhIVlpvMDZiVmZHaklyMXg3ZHBxQmtoLVNyaUQzcDdRd0d6LTdFRHgyVEMyNkV2SHNRMk54dkJCLUU1WExKYXJtY1drcDQ4NmVuZnowOE03QXg5MXNWa29tamtHem5QRHVaSkF1QVRQdQ?oc=5",
-    "at": "2026-12-15 17:49",
-    "ts": 1797324569.0,
+    "title": "韓경제에 '질문' 던진 최태원 \"반도체 안주 말고 '넥스트 성장 모델' 만들어야\"",
+    "press": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Zk9FYkhZcWI5UGZfRUFOVDhleVNyVlNuaFJRUDc5RDdtTGo0M3RTNHFoeEU3U3hhZDYxWjQtTDBLQ2NxSlhBV0NXT2JOTVNiWlJoaWRhdEZLOFNjZFdtSGJLZWFvMm13YWZvRtIBckFVX3lxTFBlamhLbWVhS3FzQjFSWjdUS0I1MEJBaS1aQUk5clBGcXZPQnBCUnVHVENTdVlZSDRTTUNGd01UMUFNRFFoYnUyZ1VYb1VfZ0FkU3FkWUtnSEhULXdTcmZoa2RpejRJNm90cWVZWS0zUllHdw?oc=5",
+    "at": "2026-12-16 17:01",
+    "ts": 1797408060.0,
     "related": [
      {
-      "title": "\"카카오페이로 결제할까요?\"… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
-      "press": "지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sckRYMzExRG90SFNCRmk5dUNMTGFpbElxOVVCV3RwTXplWk1Mc0x6bkQ0eDh5ck9od1VNN0MxOU1yZXhLTmxYeUtqanNQdWxHRnhwNldB?oc=5"
+      "title": "최태원 \"이젠 AI 네이티브 기업 존재방식 싹 바뀔 것\"",
+      "press": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZY0VfTjc1eVVmNUNIdnlnSEFSYUZydlhYYU1pMkw5aGZvWmRLNXRsQVlwNjZTU3pYVlNiMWZlZ2YxN004Z0Y0d2kyWkk2ZkNqdTI0SHU3RFJTdw?oc=5"
      },
      {
-      "title": "메타 AI 에이전트 '뮤즈', 스마트 안경에 들어왔다…미국서 베타 출시",
-      "press": "제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GZm1ZSDctUEJISndBYnM3N3pTRDFnNWpLaGFaNG5xTjlmNHN5MDc2dFBUWVhkZXdoY3Ywa0VEVHdMQVpmVV9acXYxbnMzQThUVHlXTEQydldHQll6OWtkS3V3YzdWMjg?oc=5"
+      "title": "[신간] 최태원 \"대한민국에 남은 시간은 5년… AI·한일 경제공동체로 판 바꿔야\"",
+      "press": "녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxc0w1OTlxZFRuRTA2OHkwOEZvSWt5SFJZRUxRXy1pQ1YwT0owdFQ0X2d4T1JvYWdOMnNlZGRZNWpvd0dvSWNVMlZSSnBUZFljdzdHbXpSRlB6RExVb3FnbzBCejExai1x?oc=5"
      },
      {
-      "title": "[써보니] 귀마개 추천부터 결제까지 척척…네이버 생태계 넘나든 '버드'",
-      "press": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11V2ZFOTE2MU5NLS1jaWxKNkd6UXhUNFlFaWlZeTZlYU15QmZBTGRFSVFMSXBUbTBOblNtdmp4MDhZWmxrdUZUOGE5cFcyVGI4ejdZaTF5TVNKSTjSAWBBVV95cUxPbTJyeW1zYVlKVlRYMHF3aU1Hb3lVSnZ3ZEdtNDEwYi1DUmJQRlM5bnNpM2FNZUJyWE1Rbkdtb3E3Y3RpNzA1MmR1eThfOHh3QXBhZXlrVGtMMzBJQmVtZS0?oc=5"
+      "title": "\"5년내 새 성장동력 만들지 못하면 韓 60년 성장 신화 다 사라질수도\"",
+      "press": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzVxdHBrMHBCWlh6c08wY0hNSm5HRVVqeGxrdTdMTUNxUi14ZDVRdlNWSHdZX0swdWJmdUV4M21ZZWktRWR4RjNjRmx4Tk9nTElEdndPOEp1VHJtTGVhV3BJaEFMMGd2OXQwMDFJREJOM09WRjhiRU0tTXE0TjNzTDJjd3dMejJGOFJ6dHZWZw?oc=5"
      },
      {
-      "title": "에이전트 막는 플랫폼, 뚫으려는 AI … 국내외 AI 비서 '차단-접속' 반복에 이용자 불편",
-      "press": "뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PV09kdWlXVG9idXd2Smg1UlltUDZaanExLXJWdEdXTmNNTk1rSENvOU8wTE0wbnhZZ3V0SVdmWWJXOFFmZHB3aXExYnY5bDVTNU1WemRrc3FqUHJVWllIQUNrUENKdDdza0k3cHFYbWUteDBCY0ZTcjZCd9IBgAFBVV95cUxPX2M3bzJjdEd2Nll4aXZCb3dnNGY2UkVtOGs3QXF0VGZWYVhvSTJwTjZZTnYtSndPQ2Y2dlVPampsM1J3V2l0Uzd4OEVOSXlWTENvS0I0RTJ0bzEtcWw5d2FkbDVXd0FiMmJYY1gtb2ItYmhlX3IzWHJQbjZyay1HNQ?oc=5"
+      "title": "최태원 “반도체 의존 너무 커…해법 못 찾으면 60년 성장 신화 사라질 수도”",
+      "press": "경기일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QMkl0cnVwVTVVNnVrTHNQQjhoLVlvLWQ0aWhOVWdGbHZLR3BIQWE0NDFKdGNOU3VCOUlXZm85YUtfNjdaTlYyZTdMWU00bWpnWHJRTG1xQlFvZTQ?oc=5"
      }
     ],
     "cluster": 5
@@ -1426,6 +1401,36 @@
     "cluster": 5
    },
    {
+    "title": "안방 AI 비서 시장, 외산에 내준 네카오… 추론·한국어 성능도 밀려",
+    "press": "IT조선",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95eWxGNWc3cmZ0RGhBM3hfMlotSlptaDVfa3ZNSHNPLU9tc2NBbXI3X3pDOUtNbEppdk9BWDZ0cHZZMldIRnFJSWRjdWJuRDNMcmhDZXVLVGdYdUI2dlhKY1dRbkZXV25DeHNHUUpXLUrSAXRBVV95cUxPdmItOTFrblNwTXppWjZGYmtFMnhPNGZCc1ZfVk56bEVHX0M5UEMzeTlXblIwdjFFNHVabHgwZjg3SnUzcHVZVkNhVEVhbXlpVVZoaEJLUXpDdi12SDc5ZG5zWXM4Z2ZFVXR3ODJWTnkzeENsUA?oc=5",
+    "at": "2026-12-16 16:10",
+    "ts": 1797405059.0,
+    "related": [
+     {
+      "title": "AI 에이전트 내놓자 주가↓…네카오 '기존 수익모델 잠식' 딜레마",
+      "press": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uMjJ6S0hhemNkczNZZkFfV3NDV0JEcXowTl9OcUZ5R0tFTVN1bE45UElYYTUtWmFNb2pWWUN6RE9LQW96QkVUc0plQTB6MGVUVTQtWmFzeGtrZWc?oc=5"
+     },
+     {
+      "title": "“AI 비서 ‘버드’가 반등 열쇠”…하나증권, 네이버 목표가 34만→26만원",
+      "press": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAteG03NkQ0SU42NzY3R2xZMXF0TTdBQXYtMU1NVTc1R2FBUk0xdUxfeGRZdEFMVDhYTENVaFpVdFdFa3dINHJQOWlDZ3VaLTFvN3c?oc=5"
+     },
+     {
+      "title": "\"강남 식당 어디가 좋을까\"… 검색내역 분석해 추천하고 예약",
+      "press": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWndGSTBZa3lzUzJPN1dVeF9hc1djdFk0c3lvdDFmUmJrSEg2NWw2c0x5dHlLaEhFdkE0SWNBaTYxd0o0SHE2NUZHelN2T2NhVHY1eVM2R2hGUQ?oc=5"
+     },
+     {
+      "title": "자전거 타는 펠리컨, 네이버 '버드'로 그려봤더니…챗GPT급이네 [IT썰]",
+      "press": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5od3RTNmhJMmkyVlVGNkxuUTdGQXA5VlEyLXpyUmVKM1kwZW1XWE9QdVYzeXlHWVZwdUVCQmI3UlBkejlJOG9WNmNxS0gwa21YaExLQVNONUdRWnA2UnlYclVjUmlFbG_SAWxBVV95cUxONU1BUmpQSldJb1lndHNyQndLYnNaWTU3UjRZYUhLVll2eUxOQ0JvYm9oYmtfejdYSE1yN2pxbldETTVBbEJ6dmo5a0tCbVhhbTFRMXFDd0lFeG5hVzh3LUtRMVRaSHlaVnNDV3M?oc=5"
+     }
+    ],
+    "cluster": 5
+   },
+   {
     "title": "호화생활 누리며 '10억 체납' 유튜버…타인 명의 고급 아파트 덮치니 명품 10억 '와르르'",
     "press": "파이낸셜뉴스",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LLThiQURuSHNLU2pfQ0NGcVFsa1lUNUdGMWVIanhwMzhLcjVEMjBqWm5ON3BRNEdqVVp5V0REQjctaW1TaHlRZ19tbTBraEd6NlpiWXdnem14dw?oc=5",
@@ -1433,66 +1438,6 @@
     "ts": 1797366600.0,
     "related": [],
     "cluster": 1
-   },
-   {
-    "title": "단독 노동장관 \"엄중하게 들여다봐\"...녹십자그룹도 자체 조사",
-    "press": "YTN",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlOGpIdVVuU2JnczlSUThFUU9NVFUzN1VtVkFxUFowaDdTQnBSZFU0T1JLaThrTzRVdkgwRVNGNzVwWnlnQUEzSUgtbHpvWDRzbHFDc2tGVG5JYm1WbVE?oc=5",
-    "at": "2026-12-16 10:38",
-    "ts": 1797385080.0,
-    "related": [
-     {
-      "title": "GC녹십자 계열사 대표, 직원들에 폭언 논란",
-      "press": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84ai1LSG1KSm1PRmpCRDRGVGVnRk9qWkdVQUktc2RoY2FyMnhTNmQ0Nk9NUTJMVXhEcE9rUzctVEEwUFNRX0xEMHpLamllcGZNYkRKVVFSWkVVci1WYVE3bkcxWjNncjQ?oc=5"
-     },
-     {
-      "title": "[단독] \"신고해봐\" 떵떵댄 녹십자MS 김연근...노동장관 \"엄중히 인식\"",
-      "press": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nQllVbU5IdzBUSVNwUXMxS1ZuTnJkSVJNTm54akxIRkxCZHVWZEJyRXpjb0NnWXFYLVVnbEdJVWc2R1pOdlprYk43QVRIaG01NFRRanBTbEg5RDA3OV9fMFdVSVNabG9aVTM5eHU3cw?oc=5"
-     },
-     {
-      "title": "이사회 위에 군림하는 권력, 폭군이 된 회장",
-      "press": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vdWdObTlDalVOUjJtcTIzZjFJd3NNbTZkTmoxVXBxek9yYXQxTXBEYUlzbjJGa3M4eXMzc05kTlFTemFNalZPN2M0TlBRSzRzaGVONVdCdkdWdlFNSjR5WDViVXB3VWtLdDIxQmEzZFE1MzFs?oc=5"
-     },
-     {
-      "title": "공시 중심 ESG…제약 계열사 내부통제 사각지대",
-      "press": "아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00bTRUME1SSmZsNlh0N01NZURwWmpyTGNPbEx3Q3B3ZVRBejJ3WkxpazJHajZrSm1QRUU3NWRCWTVYYlgxRFdFVlc4amRMZFhQb245RzRrc1k2MXVrLU5pY2ZPdWJ2V1lfNUJrQjVR?oc=5"
-     }
-    ],
-    "cluster": 5
-   },
-   {
-    "title": "신현송 총재, 한은 ‘세종 이전설’에 “심장을 몸에서 분리하는 것”",
-    "press": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ES3NZbkxEQnlCTGJGcW9HX0xZVmxXSlA1ZnE3dG1kTWk4QVN5WHpZNDJYVFVvVWxiRFdrM0ViMjFZOXFISEh2WVlqYWVQbC1oR0tjc1FKMDZTMFd5d1QyQ01lRVg5MktTQ3U1c21ncXBudw?oc=5",
-    "at": "2026-12-16 17:33",
-    "ts": 1797409980.0,
-    "related": [
-     {
-      "title": "신현송 “한은은 행정기관 아니다” 지방이전설에 반기",
-      "press": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PNFdWUVRDdUZMRUpDdEZUZEJxWEEzakFRMTZIRFF4Slh3NDV5eXdWcE1hU2ctZ3ItRVZ1dzFJc3NqcW9Vc3JMakhHdmJtcW93T1JGc0xjV1dKUDl6UU9xZ3ozc01rcDFFek9UUjhiR3JPTk1LWnfSAWZBVV95cUxNaDdfRDZsdEdvWE93VHk4d1d5OVlpUWNrdUtNNzdYQ002VVg5VkxZTzMtc3dhcmtNRExTanFhUVZoSE9qRE5EODh4S2hNR1ZXNXg5OEYtMVI2d3pXTUs2SGV6NnZ2Qnc?oc=5"
-     },
-     {
-      "title": "한은 노조 “한은 지방 이전은 졸속 불법 행정”",
-      "press": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnVDRnVHV4SnNXclpCYTZFTEVyMFdUeHBvZE01aHl6R2lQSnRFWUFVYWlDX0p6NkRLMWgyclUtUVJrel9zR3JCMmphdEZabkFkcy1kWG5XX0RmV2c?oc=5"
-     },
-     {
-      "title": "중앙은행 지방 이전 추진하나…한은 노조, 강력 반발·대응 예고",
-      "press": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12UG12RWRpb2w5STNQaTJPTkliZ0VFV09UVUdVQ0txUWM3V1NCRWZfaXhyYTduUzQtXzJScEx1R2dmMGtWbGc1d1lnQUhzUTZfdnY3eDAxUHFaREkwaGNoMlZOVWJzWVRWcXZDUkpPbkTSAXRBVV95cUxNLXlwNEFqMVJNbWtEX0NENnZ0NlpmTk44U0NpYnRwTGNNS2Q1d2xrYmZvOGxFQW5lM08zaU92aXd3N0VXeFBLeGU0a05SZVlYdG05NS1ZaHlJX1RydXItRGdLb2FCcGxFTXJKZVRkQXV4bXFTWA?oc=5"
-     },
-     {
-      "title": "한은, 지방 이전 움직임에 술렁…총력 저지 태세",
-      "press": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zSzFEWmh4ZWJWMHZWMUdOSDE1aFhQSV9YNV8ydG12Mzk1RXA0Z29CcXlvODB2ZnN1ZU5mUml6QWtiLXJleEJ4MDJCNzZKZml2SWpmNngzRjZCZVXSAWBBVV95cUxPaU53Y25QZU53REhOdVhxcmFvNFhKTXJ2YnEtZjVTdmRHc3p2OUVNU21xMEdOMHRtMjQ3X3RYamNqeGcycFFwVy03bE12ckxhckFvaFFpSHVVanMyOWhJSDc?oc=5"
-     }
-    ],
-    "cluster": 5
    },
    {
     "title": "국가전략기술 55개 육성 로드맵 공개…내년 13조 7천억 원 투입",
@@ -1550,6 +1495,66 @@
       "title": "7조원대 해상풍력 사업 본격화…두산에너빌리티·삼일C&S에 열린 대규모 수주 기회",
       "press": "녹색경제신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zYi12aHlwLU5nSXAtSkFZY3owVjBvaEZLTzZWdVZBWTNnX1lyUjVrWC1PNVphME1OXzJwM1g5NFI0ZVNuM1ZENWxOOWFvZ1dUT01ZbmlyYjRvejBCQmdlMGtZV1Q3ZGRk?oc=5"
+     }
+    ],
+    "cluster": 5
+   },
+   {
+    "title": "단독 노동장관 \"엄중하게 들여다봐\"...녹십자그룹도 자체 조사",
+    "press": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlOGpIdVVuU2JnczlSUThFUU9NVFUzN1VtVkFxUFowaDdTQnBSZFU0T1JLaThrTzRVdkgwRVNGNzVwWnlnQUEzSUgtbHpvWDRzbHFDc2tGVG5JYm1WbVE?oc=5",
+    "at": "2026-12-16 10:38",
+    "ts": 1797385080.0,
+    "related": [
+     {
+      "title": "GC녹십자 계열사 대표, 직원들에 폭언 논란",
+      "press": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84ai1LSG1KSm1PRmpCRDRGVGVnRk9qWkdVQUktc2RoY2FyMnhTNmQ0Nk9NUTJMVXhEcE9rUzctVEEwUFNRX0xEMHpLamllcGZNYkRKVVFSWkVVci1WYVE3bkcxWjNncjQ?oc=5"
+     },
+     {
+      "title": "[단독] \"신고해봐\" 떵떵댄 녹십자MS 김연근...노동장관 \"엄중히 인식\"",
+      "press": "YTN",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nQllVbU5IdzBUSVNwUXMxS1ZuTnJkSVJNTm54akxIRkxCZHVWZEJyRXpjb0NnWXFYLVVnbEdJVWc2R1pOdlprYk43QVRIaG01NFRRanBTbEg5RDA3OV9fMFdVSVNabG9aVTM5eHU3cw?oc=5"
+     },
+     {
+      "title": "이사회 위에 군림하는 권력, 폭군이 된 회장",
+      "press": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vdWdObTlDalVOUjJtcTIzZjFJd3NNbTZkTmoxVXBxek9yYXQxTXBEYUlzbjJGa3M4eXMzc05kTlFTemFNalZPN2M0TlBRSzRzaGVONVdCdkdWdlFNSjR5WDViVXB3VWtLdDIxQmEzZFE1MzFs?oc=5"
+     },
+     {
+      "title": "공시 중심 ESG…제약 계열사 내부통제 사각지대",
+      "press": "아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00bTRUME1SSmZsNlh0N01NZURwWmpyTGNPbEx3Q3B3ZVRBejJ3WkxpazJHajZrSm1QRUU3NWRCWTVYYlgxRFdFVlc4amRMZFhQb245RzRrc1k2MXVrLU5pY2ZPdWJ2V1lfNUJrQjVR?oc=5"
+     }
+    ],
+    "cluster": 5
+   },
+   {
+    "title": "신현송 총재, 한은 ‘세종 이전설’에 “심장을 몸에서 분리하는 것”",
+    "press": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ES3NZbkxEQnlCTGJGcW9HX0xZVmxXSlA1ZnE3dG1kTWk4QVN5WHpZNDJYVFVvVWxiRFdrM0ViMjFZOXFISEh2WVlqYWVQbC1oR0tjc1FKMDZTMFd5d1QyQ01lRVg5MktTQ3U1c21ncXBudw?oc=5",
+    "at": "2026-12-16 17:33",
+    "ts": 1797409980.0,
+    "related": [
+     {
+      "title": "신현송 “한은은 행정기관 아니다” 지방이전설에 반기",
+      "press": "동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PNFdWUVRDdUZMRUpDdEZUZEJxWEEzakFRMTZIRFF4Slh3NDV5eXdWcE1hU2ctZ3ItRVZ1dzFJc3NqcW9Vc3JMakhHdmJtcW93T1JGc0xjV1dKUDl6UU9xZ3ozc01rcDFFek9UUjhiR3JPTk1LWnfSAWZBVV95cUxNaDdfRDZsdEdvWE93VHk4d1d5OVlpUWNrdUtNNzdYQ002VVg5VkxZTzMtc3dhcmtNRExTanFhUVZoSE9qRE5EODh4S2hNR1ZXNXg5OEYtMVI2d3pXTUs2SGV6NnZ2Qnc?oc=5"
+     },
+     {
+      "title": "한은 노조 “한은 지방 이전은 졸속 불법 행정”",
+      "press": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnVDRnVHV4SnNXclpCYTZFTEVyMFdUeHBvZE01aHl6R2lQSnRFWUFVYWlDX0p6NkRLMWgyclUtUVJrel9zR3JCMmphdEZabkFkcy1kWG5XX0RmV2c?oc=5"
+     },
+     {
+      "title": "중앙은행 지방 이전 추진하나…한은 노조, 강력 반발·대응 예고",
+      "press": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12UG12RWRpb2w5STNQaTJPTkliZ0VFV09UVUdVQ0txUWM3V1NCRWZfaXhyYTduUzQtXzJScEx1R2dmMGtWbGc1d1lnQUhzUTZfdnY3eDAxUHFaREkwaGNoMlZOVWJzWVRWcXZDUkpPbkTSAXRBVV95cUxNLXlwNEFqMVJNbWtEX0NENnZ0NlpmTk44U0NpYnRwTGNNS2Q1d2xrYmZvOGxFQW5lM08zaU92aXd3N0VXeFBLeGU0a05SZVlYdG05NS1ZaHlJX1RydXItRGdLb2FCcGxFTXJKZVRkQXV4bXFTWA?oc=5"
+     },
+     {
+      "title": "“총재가 직접 연락 돌려 확인”…정부 한은 ‘기습 이전’ 추진에 반발 확산",
+      "press": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMmNhQWZMV0loM1ZiYWJVa25RN092LVZ4czdMZUhBSXpiTEQzSkwzdC1zcUZKVWNfa2QtY0UxUWRpNDdDSGlkTGpQa0ZoZTVITC1rNTdlNDBZRGJpcTRGdzY2dzV4V1V0UHVPNUV6NVFrVnJVaHFVZkNKN1JTSHAzNFNYNXdLUGVxU1B0eVZn?oc=5"
      }
     ],
     "cluster": 5
