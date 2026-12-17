@@ -326,21 +326,70 @@
   const hm = (at) => (at || "").slice(11, 16);
   function renderTopNews() {
     const t = DATA.top;
-    if (!t) { $("#stock-main").innerHTML = '<li class="na">증시 뉴스 수집 전 (다음 갱신 때 표시)</li>'; return; }
+    const set = (q, html) => { const el = $(q); if (el) el.innerHTML = html; };
+    if (!t) return;
     const NZ = (a) => (a || []).filter((n) => !/^\s*[\[〔(](알립니다|게시판|인사|부고|모집|공지|포토|사진|영상)[\]〕)]/.test(n.title));
     $("#stock-src").textContent = `네이버 증권 · ${t.updated}`;
     const st = t.stock || {};
-    $("#stock-main").innerHTML = NZ(st.main?.items).slice(0, 14).map((n, i) => i < 3
+    set("#stock-main", NZ(st.main?.items).slice(0, 14).map((n, i) => i < 3
       ? `<li class="lead"><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a><span class="m">${esc(n.press)} ${esc(hm(n.at))}</span>${n.lead ? `<p>${esc(n.lead)}…</p>` : ""}</li>`
-      : `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a><span class="m">${esc(n.press)} ${esc(hm(n.at))}</span></li>`).join("") || '<li class="na">없음</li>';
+      : `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a><span class="m">${esc(n.press)} ${esc(hm(n.at))}</span></li>`).join("") || '<li class="na">없음</li>');
     $("#stock-rank").innerHTML = NZ(st.rank?.items).slice(0, 10).map((n) => `<li><span><a href="${esc(n.link)}" target="_blank" rel="noopener" title="${esc(n.lead)}">${esc(n.title)}</a><span class="m">${esc(n.press)}</span></span></li>`).join("") || '<li class="na">없음</li>';
     $("#stock-flash").innerHTML = NZ(st.flash?.items).slice(0, 8).map((n) => `<li><span class="tm">${esc(hm(n.at))}</span><span><a href="${esc(n.link)}" target="_blank" rel="noopener" title="${esc(n.lead)}">${esc(n.title)}</a><span class="m">${esc(n.press)}</span></span></li>`).join("") || '<li class="na">없음</li>';
     const NOISE = /^\s*[\[〔(](알립니다|게시판|인사|부고|모집|공지|포토|사진|영상)[\]〕)]/;
     const biz = (t.biz?.items || []).filter((n) => !NOISE.test(n.title)).slice(0, 16);
-    $("#biz-top").innerHTML = biz.map((n) => `<li><details><summary>${n.cluster > 1 ? `<span class="cl">관련 ${n.cluster - 1}</span>` : ""}<span class="ttl">${esc(n.title)}</span></summary>
+    set("#biz-top", biz.map((n) => `<li><details><summary>${n.cluster > 1 ? `<span class="cl">관련 ${n.cluster - 1}</span>` : ""}<span class="ttl">${esc(n.title)}</span></summary>
         <div class="rel"><div><a href="${esc(n.link)}" target="_blank" rel="noopener">원문: ${esc(n.press)} →</a></div>
         ${(n.related || []).map((r) => `<div>· <a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title)}</a> <span class="meta">${esc(r.press)}</span></div>`).join("")}</div></details>
-        <span class="m">${esc(n.press)} ${esc(hm(n.at))}</span></li>`).join("") || '<li class="na">없음</li>';
+        <span class="m">${esc(n.press)} ${esc(hm(n.at))}</span></li>`).join("") || '<li class="na">없음</li>');
+  }
+
+  /* 섹터별 주요 뉴스 */
+  function renderSectorNews() {
+    const el = $("#sec-news"); if (!el) return;
+    const NOISE = /^\s*[\[〔(](알립니다|게시판|인사|부고|모집|공지|포토|사진|영상)[\]〕)]/;
+    const b = DATA.news?.brief || {}, t = DATA.top || {};
+    const dedupe = (arr) => { const seen = new Set(); return arr.filter((n) => { if (!n?.title || NOISE.test(n.title)) return false; const k = n.title.replace(/[^가-힣A-Za-z0-9]/g, "").slice(0, 18); if (seen.has(k)) return false; seen.add(k); return true; }); };
+    const byTime = (arr) => arr.slice().sort((a, c) => (c.at || "").localeCompare(a.at || ""));
+    const ipoCo = (DATA.ipo?.items || []).flatMap((e) => (e.news || []).map((n) => ({ ...n, tag: e.name, href: `#ipo/${encodeURIComponent(e.name)}` })));
+    const secs = [
+      { k: "증시", c: "#1F7A63", items: dedupe([...(t.stock?.main?.items || []), ...byTime(b.market?.items || [])]), more: "#brief", src: "네이버 증권 편집 + Google 뉴스" },
+      { k: "IPO·공모", c: "#B08A3E", items: dedupe(byTime([...ipoCo, ...(b.capital?.items || []).filter((n) => /IPO|공모|상장|수요예측|청약|스팩/.test(n.title))])), more: "#ipo", src: "기업별 네이버 뉴스 + Google 뉴스" },
+      { k: "경제·매크로", c: "#1F4E8C", items: dedupe([...byTime(b.macro?.items || []).slice(0, 4), ...(t.biz?.items || [])]), more: "#brief", src: "Google 뉴스(금리·환율·물가 + 비즈니스 톱)" },
+      { k: "부동산", c: "#8A4B3A", items: dedupe(byTime(b.realestate?.items || [])), more: "#brief", src: "Google 뉴스" },
+      { k: "자본시장·IB", c: "#5B3A7E", items: dedupe(byTime((b.capital?.items || []).filter((n) => !/IPO|공모|상장|청약|스팩/.test(n.title)))), more: "#brief", src: "회사채·증자·블록딜" },
+    ];
+    el.innerHTML = secs.map((s) => `<div class="sc" style="--c:${s.c}"><h3>${esc(s.k)}<a href="${s.more}">더보기 →</a></h3><ol>${s.items.slice(0, 6).map((n, i) =>
+      `<li${i === 0 ? ' class="lead"' : ""}>${n.tag ? `<a class="cot" href="${n.href}">${esc(n.tag)}</a> ` : ""}<a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span class="m">${esc(n.press || "")} ${esc((n.at || "").slice(5, 16).replace("-", "/"))}</span>${i === 0 && (n.lead || n.summary) ? `<p>${esc((n.lead || n.summary).slice(0, 120))}…</p>` : ""}</li>`).join("") || '<li class="na">기사 없음</li>'}</ol><div class="src">${esc(s.src)}</div></div>`).join("");
+  }
+
+  /* 이번 주 IPO */
+  function renderWeek() {
+    const el = $("#home-week"), d = DATA.ipo; if (!el || !d) return;
+    const kst = new Date(Date.now() + 9 * 3600e3), dow = (kst.getUTCDay() + 6) % 7;
+    const day = (off) => new Date(kst.getTime() + off * 864e5).toISOString().slice(0, 10);
+    const mon = day(-dow), sun = day(6 - dow), nmon = day(7 - dow), nsun = day(13 - dow);
+    $("#week-range").textContent = `${mon.slice(5).replace("-", "/")}~${sun.slice(5).replace("-", "/")} · 다음 주 ${nmon.slice(5).replace("-", "/")}~${nsun.slice(5).replace("-", "/")}`;
+    const ds = (raw) => (String(raw || "").match(/\d{4}-\d{2}-\d{2}/g) || []);
+    const hit = (raw, a, z) => { const m = ds(raw); if (!m.length) return null; const s = m[0], e = m[m.length - 1]; return s <= z && e >= a ? (s < a ? a : s) : null; };
+    const uw1 = (e) => (uwList(e.underwriter)[0] || "");
+    const groups = (a, z) => {
+      const g = { "예심 청구": [], "예심 승인": [], "수요예측": [], "청약": [], "상장": [] };
+      d.items.forEach((e) => {
+        const x = e.deal || {}; let v;
+        if (e.stage === "예심청구" && (v = hit(e.review_filed || e.key_date, a, z))) g["예심 청구"].push([v, e]);
+        if (e.stage === "예심승인" && (v = hit(e.review_result_date || e.key_date, a, z))) g["예심 승인"].push([v, e]);
+        if ((v = hit(x.bookbuilding || e.offer?.bookbuilding, a, z))) g["수요예측"].push([v, e]);
+        if ((v = hit(x.subscription || e.offer?.subscription, a, z))) g["청약"].push([v, e]);
+        if ((v = hit(e.listing_date || x.listing, a, z))) g["상장"].push([v, e]);
+      });
+      Object.values(g).forEach((l) => l.sort((p, q) => p[0].localeCompare(q[0])));
+      return g;
+    };
+    const today = day(0);
+    const chip = ([v, e]) => `<a class="wc${v === today ? " today" : ""}" href="#ipo/${encodeURIComponent(e.name)}"><b>${esc(e.name)}</b><span>${v.slice(5).replace("-", "/")}${uw1(e) ? " · " + esc(uw1(e)) : ""}</span></a>`;
+    const block = (title, g, keys) => `<div class="wk-b"><h3>${title}</h3>${keys.map((k) => `<div class="wk-r"><span class="wk-k k-${k.replace(" ", "")}">${k} <em>${g[k].length}</em></span><div class="wk-c">${g[k].map(chip).join("") || '<span class="tbd">없음</span>'}</div></div>`).join("")}</div>`;
+    el.innerHTML = block("이번 주", groups(mon, sun), ["예심 청구", "예심 승인", "수요예측", "청약", "상장"]) + block("다음 주 예정", groups(nmon, nsun), ["수요예측", "청약", "상장"]);
   }
 
   let tlFilter = "";
@@ -384,6 +433,8 @@
     $("#home-issues").innerHTML = issues || '<div class="alert">뉴스 데이터가 아직 없습니다.</div>';
     renderTimeline();
     renderTopNews();
+    renderSectorNews();
+    renderWeek();
 
     // IPO
     const d = DATA.ipo;

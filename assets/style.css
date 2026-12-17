@@ -287,7 +287,8 @@ main{min-width:0}
 .settings .row{display:flex;gap:8px}
 
 /* 홈: IPO 좌측 */
-.home-grid.ipo-left{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.home-grid.ipo-left{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.home-grid.ipo-left .home-ipo{order:2}
 .home-ipo,.home-news{display:grid;gap:16px;min-width:0;align-content:start}
 .deal-cards{display:grid;gap:10px}
 .dc{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#FBF8F1}
@@ -322,6 +323,7 @@ main{min-width:0}
   #open-settings{background:#2B4C44}
   main{padding:12px 10px 20px}
   .home-grid.ipo-left{grid-template-columns:1fr}
+  .home-grid.ipo-left .home-ipo{order:0}
   .dc-body{grid-template-columns:1fr}
   .dc-kv{grid-template-columns:repeat(2,minmax(0,1fr))}
   .view-head{flex-direction:column;align-items:flex-start;gap:4px}
@@ -378,3 +380,31 @@ i.lg.mc{background:#A9C3B5;margin-left:0}i.lg.am{background:#1F5A44}
   .dr-n{grid-column:1/-1}
   .dr-h .dr-n{display:none}
 }
+
+/* 이번 주 IPO */
+.wk{display:grid;gap:10px}
+.wk-b h3{font-size:12px;margin:0 0 4px;color:var(--ink2)}
+.wk-r{display:grid;grid-template-columns:78px minmax(0,1fr);gap:8px;align-items:start;padding:5px 0;border-top:1px solid #EEE8DB}
+.wk-k{font-size:11.5px;font-weight:700;color:var(--ink2);padding-top:3px}
+.wk-k em{font-style:normal;font-weight:600;color:var(--ink3);margin-left:2px}
+.k-예심청구{color:#5B3A7E}.k-예심승인{color:#1F4E8C}.k-수요예측{color:#8A6A2B}.k-청약{color:#B0563E}.k-상장{color:#1F7A63}
+.wk-c{display:flex;flex-wrap:wrap;gap:4px 6px}
+.wc{display:inline-flex;gap:5px;align-items:baseline;border:1px solid var(--line);border-radius:6px;padding:2px 7px;background:#FBF8F1;text-decoration:none;color:var(--ink);font-size:12px}
+.wc:hover{border-color:var(--accent)}
+.wc span{font-size:10.5px;color:var(--ink3)}
+.wc.today{border-color:#B0563E;background:#FCEFEA}
+/* 섹터별 뉴스 */
+.sec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sc{border-top:3px solid var(--c);padding-top:6px;min-width:0}
+.sc h3{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;margin:0 0 4px;color:var(--c)}
+.sc h3 a{font-size:11px;font-weight:500;color:var(--ink3);text-decoration:none}
+.sc ol{list-style:none;margin:0;padding:0}
+.sc li{padding:4px 0;border-bottom:1px dashed #E8E2D4;font-size:12.5px;line-height:1.45}
+.sc li a{color:var(--ink);text-decoration:none}
+.sc li a:hover{color:var(--c);text-decoration:underline}
+.sc li.lead>a:not(.cot){font-weight:700;font-size:13.5px}
+.sc li p{margin:3px 0 0;font-size:11.5px;color:var(--ink2)}
+.sc .m{font-size:10.5px;color:var(--ink3);white-space:nowrap}
+.sc a.cot{display:inline;white-space:nowrap;font-size:10.5px;font-weight:700;color:#fff;background:var(--c);border-radius:4px;padding:0 5px}
+.sc .src{font-size:10px;color:var(--ink3);margin-top:3px}
+@media (max-width:1100px){.sec-grid{grid-template-columns:1fr}}

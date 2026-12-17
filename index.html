@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#16302B">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=20261217d">
+<link rel="stylesheet" href="assets/style.css?v=20261218a">
 </head>
 <body>
 <div class="shell">
@@ -38,6 +38,11 @@
       <div class="ticker" id="home-ticker" aria-label="주요 시장 지표"></div>
       <div class="home-grid ipo-left">
         <div class="home-ipo">
+          <section class="panel week-panel">
+            <div class="panel-head"><h2>이번 주 IPO</h2><span class="meta" id="week-range"></span></div>
+            <div class="wk" id="home-week"></div>
+            <p class="fine">예심 청구·승인일은 KIND, 수요예측·청약·상장일은 KIND 공모기업·38커뮤니케이션 기준. 이름을 누르면 상세.</p>
+          </section>
           <section class="panel">
             <div class="panel-head"><h2>IPO 진행 딜</h2><a href="#ipo" class="more">IPO 전체 →</a></div>
             <div class="deal-cards" id="home-deals"></div>
@@ -63,16 +68,15 @@
         </div>
         <div class="home-news">
           <section class="panel">
-            <div class="panel-head"><h2><span class="live-dot" aria-hidden="true"></span>증시 주요뉴스</h2><span class="meta" id="stock-src"></span></div>
-            <div class="two-col">
-              <div><h3 class="sub-h first">주요뉴스 <span class="meta">네이버 증권 편집</span></h3><ol class="hl" id="stock-main"></ol></div>
-              <div><h3 class="sub-h first">많이 본 뉴스</h3><ol class="hl rank" id="stock-rank"></ol>
-                   <h3 class="sub-h">실시간 속보</h3><ol class="hl flash" id="stock-flash"></ol></div>
-            </div>
+            <div class="panel-head"><h2><span class="live-dot" aria-hidden="true"></span>섹터별 주요 뉴스</h2><span class="meta" id="stock-src"></span></div>
+            <div class="sec-grid" id="sec-news"></div>
           </section>
           <section class="panel">
-            <div class="panel-head"><h2>경제·비즈니스 톱뉴스</h2><span class="meta">Google 뉴스 비즈니스 주요 기사 순 · 누르면 원문·관련 기사</span></div>
-            <ol class="hl top" id="biz-top"></ol>
+            <div class="panel-head"><h2>증시 많이 본 뉴스 · 실시간 속보</h2><span class="meta">네이버 증권</span></div>
+            <div class="two-col">
+              <div><ol class="hl rank" id="stock-rank"></ol></div>
+              <div><ol class="hl flash" id="stock-flash"></ol></div>
+            </div>
           </section>
           <section class="panel">
             <div class="panel-head"><h2>오늘의 이슈</h2><span class="meta" id="digest-basis"></span></div>
@@ -206,6 +210,6 @@
   </form>
 </dialog>
 <footer class="foot">IPO·매크로 데스크 · 공개 자료 자동 수집(KIND·OpenDART·네이버 증권·Google 뉴스·금융위·금감원) · 투자 권유 아님 · <span id="rail-updated"></span></footer>
-<script src="assets/app.js?v=20261217d"></script>
+<script src="assets/app.js?v=20261218a"></script>
 </body>
 </html>
