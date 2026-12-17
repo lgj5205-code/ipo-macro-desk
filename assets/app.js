@@ -498,23 +498,37 @@
     const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     const act = d.items.filter((e) => ["공모진행", "상장예정"].includes(e.stage) || (e.stage === "상장완료" && (e.listing_date || "") >= new Date(Date.now() - 10 * 864e5).toISOString().slice(0, 10)))
       .sort((a, b) => ((a.stage === "상장완료") - (b.stage === "상장완료")) || (a.stage === "상장완료" ? (b.listing_date || "").localeCompare(a.listing_date || "") : (a.listing_date || "9999").localeCompare(b.listing_date || "9999"))).slice(0, 12);
-    $("#home-deals").innerHTML = act.map((e) => {
-      const x = e.deal || {};
-      const price = x.final ? `${fmt(x.final, 0)}원` : x.band ? `희망 ${fmt(x.band[0], 0)}~${fmt(x.band[1], 0)}` : e.offer?.price ? `${fmt(e.offer.price, 0)}원` : "미정";
-      const mcap = x.mcap_final ? eokTxt(x.mcap_final) : x.mcap_band ? `희망 ${eokTxt(x.mcap_band[0])}~${eokTxt(x.mcap_band[1])}` : "–";
-      const next = [["수요예측", x.bookbuilding || e.offer?.bookbuilding], ["청약", x.subscription || e.offer?.subscription], ["상장", x.listing || e.listing_date]]
-        .map(([k, v]) => [k, ((v || "").match(/\d{4}-\d{2}-\d{2}/g) || []).pop()]).find(([, v]) => v && v >= today);
-      const perf = e.price?.vs_offer != null ? `<b class="${sign(e.price.vs_offer)}">${arrow(e.price.vs_offer)}${fmt(Math.abs(e.price.vs_offer), 1)}%</b>` : "–";
-      const news = (e.news || []).slice(0, 2);
-      return `<div class="dc"><div class="dc-h"><span><a class="nm" href="#ipo/${encodeURIComponent(e.name)}">${esc(e.name)}</a> <span class="pill p-${esc(e.stage)}">${esc(e.stage)}</span></span>
-          <span class="d">${next ? `${next[0]} ${next[1].slice(5).replace("-", "/")}` : e.stage === "상장완료" ? `상장 ${esc((e.listing_date || "").slice(5))}` : ""}</span></div>
-        <div class="dc-meta">${esc(x.industry || e.industry || "")}${(x.products || e.products?.text) ? ` · <b>${esc((x.products || e.products.text).slice(0, 60))}</b>` : ""}<br>주관 ${esc(uwList(e.underwriter).join(", ") || "–")}</div>
-        <div class="dc-body"><div class="dc-kv">
-          <div><span>공모가</span><b>${price}</b></div><div><span>공모금액</span><b>${x.amt_final ? eokTxt(x.amt_final) : x.amt_band ? "희망 " + eokTxt(x.amt_band[1]) : "–"}</b></div><div><span>공모 시총</span><b>${mcap}</b></div>
-          <div><span>기관 경쟁률</span><b>${esc(x.inst_comp || "미정")}</b></div><div><span>청약 경쟁률</span><b>${esc((x.sub_comp || "미정").split(" ")[0])}</b></div><div><span>공모가 대비</span>${perf}</div></div>
-          <div>${x.fin ? finSvg(x.fin) : `<span class="meta">${snapLine(e) || "실적 미수집"}</span>`}</div></div>
-        ${news.length ? `<ul class="dc-news">${news.map((n) => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span class="meta">${esc(n.press)} ${esc((n.at || "").slice(5, 10))}</span>${n.summary ? `<p>${esc(n.summary.slice(0, 110))}…</p>` : ""}</li>`).join("")}</ul>` : ""}</div>`;
-    }).join("") || '<div class="na">진행 중 딜 없음</div>';
+    const V = (e) => { const x = e.deal || {};
+      const mc = x.mcap_final ?? (x.mcap_band ? x.mcap_band[1] : null), am = x.amt_final ?? (x.amt_band ? x.amt_band[1] : null);
+      return { mc, am, fixed: x.mcap_final != null };
+    };
+    const comp = (s) => { const n = parseFloat(String(s || "").replace(/,/g, "")); return isNaN(n) ? null : n; };
+    const maxMc = Math.max(1, ...act.map((e) => V(e).mc || 0));
+    const lg = (v) => v == null ? 0 : Math.min(1, Math.log10(Math.max(1, v)) / Math.log10(3000));
+    const cbar = (v, cls) => v == null ? '<span class="tbd">미정</span>' : `<span class="cb"><i class="${cls}" style="width:${(lg(v) * 100).toFixed(1)}%"></i></span><b>${fmt(v, v >= 100 ? 0 : 1)}:1</b>`;
+    act.sort((a, b) => (V(b).mc != null) - (V(a).mc != null));
+    const rows = act.map((e) => {
+      const x = e.deal || {}, v = V(e);
+      const price = x.final ? `${fmt(x.final, 0)}` : x.band ? `<span class="tbd">${fmt(x.band[0], 0)}~<br>${fmt(x.band[1], 0)}</span>` : e.offer?.price ? fmt(e.offer.price, 0) : '<span class="tbd">미정</span>';
+      const next = [["예측", x.bookbuilding || e.offer?.bookbuilding], ["청약", x.subscription || e.offer?.subscription], ["상장", x.listing || e.listing_date]]
+        .map(([k, d]) => [k, ((d || "").match(/\d{4}-\d{2}-\d{2}/g) || []).pop()]).find(([, d]) => d && d >= today);
+      const when = next ? `${next[0]} ${next[1].slice(5).replace("-", "/")}` : e.stage === "상장완료" ? `상장 ${(e.listing_date || "").slice(5).replace("-", "/")}` : "";
+      const perf = e.price?.vs_offer != null ? `<b class="${sign(e.price.vs_offer)}">${arrow(e.price.vs_offer)}${fmt(Math.abs(e.price.vs_offer), 1)}%</b>` : '<span class="tbd">–</span>';
+      const meta = [x.industry || e.industry, (x.products || e.products?.text || "").slice(0, 40), uwList(e.underwriter).join("·")].filter(Boolean).map(esc).join(" · ");
+      const mcW = v.mc ? v.mc / maxMc * 100 : 0, amW = v.am ? v.am / maxMc * 100 : 0;
+      const nn = (e.news || []).length;
+      return `<a class="dr" href="#ipo/${encodeURIComponent(e.name)}" title="${esc(e.name)} 상세 · 기사 ${nn}건">
+        <span class="dr-n"><span class="l1"><b>${esc(e.name)}</b> <span class="pill p-${esc(e.stage)}">${esc(e.stage === "상장완료" ? "상장" : e.stage === "공모진행" ? "공모" : e.stage)}</span>${when ? ` <span class="w">${esc(when)}</span>` : ""}${nn ? ` <span class="nw" title="관련 기사 ${nn}건">📰${nn}</span>` : ""}</span><em>${meta || "–"}</em></span>
+        <span class="dr-p num">${price}</span>
+        <span class="dr-m">${v.mc ? `<span class="mb${v.fixed ? "" : " band"}"><i class="mc" style="width:${mcW.toFixed(1)}%"></i><i class="am" style="width:${amW.toFixed(1)}%"></i></span><small>${v.fixed ? "" : "희망 "}${eokTxt(v.mc)} / ${eokTxt(v.am)}</small>` : '<span class="tbd">미정</span>'}</span>
+        <span class="dr-c">${cbar(comp(x.inst_comp), "ci")}</span>
+        <span class="dr-c">${cbar(comp(x.sub_comp), "cs")}</span>
+        <span class="dr-r num">${perf}</span></a>`;
+    }).join("");
+    $("#home-deals").innerHTML = rows ? `<div class="dr dr-h"><span class="dr-n">회사 · 다음 일정 / 업종 · 제품 · 주관</span><span class="dr-p">공모가(원)</span>
+        <span class="dr-m"><i class="lg mc"></i>시총 <i class="lg am"></i>공모액</span><span class="dr-c">기관 경쟁률</span><span class="dr-c">청약 경쟁률</span><span class="dr-r">공모가 대비</span></div>${rows}
+      <p class="dr-note">막대: 시총·공모금액은 같은 축(최대 ${eokTxt(maxMc)}), 경쟁률은 로그 축(1~3,000:1). 확정 전 값은 희망밴드 상단, 점선 막대. 행을 누르면 실적 그래프·관련 기사·KIND 상세가 열립니다. 출처: KIND·38커뮤니케이션·네이버증권</p>`
+      : '<div class="na">진행 중 딜 없음</div>';
   }
   let uwFilter = "";
   function renderLeague() {
