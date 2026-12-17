@@ -33,77 +33,77 @@
   ]
  },
  "ipo": {
-  "updated": "2026-12-17 08:57 KST",
+  "updated": "2026-12-17 09:12 KST",
   "items": [
    {
     "source": "KIND 신규상장기업 현황",
     "ok": true,
     "note": "101건 (최근 12개월)",
     "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-    "at": "2026-12-17 08:47 KST"
+    "at": "2026-12-17 08:58 KST"
    },
    {
     "source": "KIND 상장예비심사기업 현황",
     "ok": true,
     "note": "133건 (최근 12개월)",
     "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-    "at": "2026-12-17 08:47 KST"
+    "at": "2026-12-17 08:58 KST"
    },
    {
     "source": "KIND 공모기업 현황",
     "ok": true,
     "note": "77건 (최근 12개월)",
     "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-    "at": "2026-12-17 08:47 KST"
+    "at": "2026-12-17 08:58 KST"
    },
    {
     "source": "KIND 합병상장기업 현황(스팩합병 등)",
     "ok": true,
     "note": "6건 (최근 12개월)",
     "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
-    "at": "2026-12-17 08:47 KST"
+    "at": "2026-12-17 08:58 KST"
    },
    {
     "source": "KIND 상장법인 목록",
     "ok": true,
     "note": "2771개사",
     "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=loadInitPage",
-    "at": "2026-12-17 08:47 KST"
+    "at": "2026-12-17 08:58 KST"
    },
    {
     "source": "OpenDART 증권신고서(지분증권)",
     "ok": true,
     "note": "575건 (최근 300일)",
     "url": "https://dart.fss.or.kr/",
-    "at": "2026-12-17 08:47 KST"
+    "at": "2026-12-17 08:59 KST"
    },
    {
     "source": "OpenDART 증권신고서(합병) — 스팩",
     "ok": true,
     "note": "0건 (최근 1년)",
     "url": "https://dart.fss.or.kr/",
-    "at": "2026-12-17 08:47 KST"
+    "at": "2026-12-17 08:59 KST"
    },
    {
     "source": "38커뮤니케이션 공모주 청약일정",
     "ok": true,
     "note": "90건 (3페이지)",
     "url": "http://www.38.co.kr/html/fund/index.htm?o=k",
-    "at": "2026-12-17 08:48 KST"
+    "at": "2026-12-17 08:59 KST"
    },
    {
     "source": "OpenDART 고유번호",
     "ok": true,
     "note": "112288개 회사명",
     "url": "",
-    "at": "2026-12-17 08:50 KST"
+    "at": "2026-12-17 09:04 KST"
    },
    {
     "source": "네이버 증권 시세",
     "ok": true,
     "note": "73개 종목",
     "url": "",
-    "at": "2026-12-17 08:57 KST"
+    "at": "2026-12-17 09:12 KST"
    }
   ]
  },
