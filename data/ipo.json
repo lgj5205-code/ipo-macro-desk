@@ -5811,9 +5811,9 @@
    "corp_code": "01557541",
    "dart_filings": [],
    "price": {
-    "close": 9900.0,
-    "pct_day": 8.2,
-    "asof": "2026-12-17 09:32",
+    "close": 9800.0,
+    "pct_day": 7.1,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -6173,11 +6173,11 @@
     ]
    },
    "price": {
-    "close": 1857.0,
-    "pct_day": -0.05,
-    "asof": "2026-12-17 09:32",
+    "close": 1859.0,
+    "pct_day": 0.05,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -7.15,
+    "vs_offer": -7.05,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0227D0/total"
@@ -6301,7 +6301,7 @@
    "price": {
     "close": 4730.0,
     "pct_day": -14.93,
-    "asof": "2026-12-17 09:32",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -6890,11 +6890,11 @@
     ]
    },
    "price": {
-    "close": 72200.0,
-    "pct_day": 11.59,
-    "asof": "2026-12-17 09:32",
+    "close": 80400.0,
+    "pct_day": 24.27,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": 337.58,
+    "vs_offer": 387.27,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0091L0/total"
@@ -11049,11 +11049,11 @@
     ]
    },
    "price": {
-    "close": 1880.0,
-    "pct_day": 0.11,
-    "asof": "2026-12-17 09:32",
+    "close": 1881.0,
+    "pct_day": 0.16,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -6.0,
+    "vs_offer": -5.95,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0231Y0/total"
@@ -12105,11 +12105,11 @@
     ]
    },
    "price": {
-    "close": 9510.0,
-    "pct_day": -0.11,
-    "asof": "2026-12-17 09:32",
+    "close": 9300.0,
+    "pct_day": -2.31,
+    "asof": "2026-12-17 13:13",
     "status": "OPEN",
-    "vs_offer": -49.95,
+    "vs_offer": -51.05,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0175C0/total"
@@ -12432,9 +12432,9 @@
    "corp_code": "01743661",
    "dart_filings": [],
    "price": {
-    "close": 2300.0,
-    "pct_day": 15.0,
-    "asof": "2026-12-17 09:32",
+    "close": 2000.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -13539,11 +13539,11 @@
     ]
    },
    "price": {
-    "close": 3490.0,
-    "pct_day": -2.51,
-    "asof": "2026-12-17 09:32",
+    "close": 3605.0,
+    "pct_day": 0.7,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -50.14,
+    "vs_offer": -48.5,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/498150/total"
@@ -14441,11 +14441,11 @@
     ]
    },
    "price": {
-    "close": 6960.0,
-    "pct_day": 4.04,
-    "asof": "2026-12-17 09:32",
+    "close": 7370.0,
+    "pct_day": 10.16,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": 22.11,
+    "vs_offer": 29.3,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/271160/total"
@@ -15653,11 +15653,11 @@
     ]
    },
    "price": {
-    "close": 22150.0,
-    "pct_day": 5.98,
-    "asof": "2026-12-17 09:31",
+    "close": 23500.0,
+    "pct_day": 12.44,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": 25.85,
+    "vs_offer": 33.52,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/471800/total"
@@ -16202,11 +16202,11 @@
     ]
    },
    "price": {
-    "close": 8410.0,
-    "pct_day": 0.24,
-    "asof": "2026-12-17 09:32",
+    "close": 8170.0,
+    "pct_day": -2.62,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -29.92,
+    "vs_offer": -31.92,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/493260/total"
@@ -17104,11 +17104,11 @@
     ]
    },
    "price": {
-    "close": 9780.0,
-    "pct_day": 2.84,
-    "asof": "2026-12-17 09:32",
+    "close": 9640.0,
+    "pct_day": 1.37,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -11.09,
+    "vs_offer": -12.36,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/345290/total"
@@ -17742,11 +17742,11 @@
     ]
    },
    "price": {
-    "close": 4460.0,
-    "pct_day": -0.22,
-    "asof": "2026-12-17 09:32",
+    "close": 4600.0,
+    "pct_day": 2.91,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -44.25,
+    "vs_offer": -42.5,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/493410/total"
@@ -18485,11 +18485,11 @@
     ]
    },
    "price": {
-    "close": 6370.0,
-    "pct_day": -1.85,
-    "asof": "2026-12-17 09:32",
+    "close": 6450.0,
+    "pct_day": -0.62,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -61.16,
+    "vs_offer": -60.67,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0153R0/total"
@@ -19490,11 +19490,11 @@
     ]
    },
    "price": {
-    "close": 24700.0,
-    "pct_day": 4.44,
-    "asof": "2026-12-17 09:32",
+    "close": 24050.0,
+    "pct_day": 1.69,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -6.79,
+    "vs_offer": -9.25,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0162D0/total"
@@ -20090,7 +20090,7 @@
    "price": {
     "close": 1874.0,
     "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": -6.3,
     "offer_basis": "KIND 공모가",
@@ -20689,11 +20689,11 @@
     ]
    },
    "price": {
-    "close": 4120.0,
-    "pct_day": 2.23,
-    "asof": "2026-12-17 09:32",
+    "close": 3945.0,
+    "pct_day": -2.11,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -66.77,
+    "vs_offer": -68.19,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/495910/total"
@@ -21305,11 +21305,11 @@
     ]
    },
    "price": {
-    "close": 15730.0,
-    "pct_day": 3.76,
-    "asof": "2026-12-17 09:32",
+    "close": 17300.0,
+    "pct_day": 14.12,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -17.21,
+    "vs_offer": -8.95,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0147B0/total"
@@ -21894,11 +21894,11 @@
     ]
    },
    "price": {
-    "close": 7050.0,
-    "pct_day": -0.42,
-    "asof": "2026-12-17 09:32",
+    "close": 6980.0,
+    "pct_day": -1.41,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -58.53,
+    "vs_offer": -58.94,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/359410/total"
@@ -22291,11 +22291,11 @@
     ]
    },
    "price": {
-    "close": 1879.0,
-    "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "close": 1882.0,
+    "pct_day": 0.16,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -6.05,
+    "vs_offer": -5.9,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0127E0/total"
@@ -22819,11 +22819,11 @@
     ]
    },
    "price": {
-    "close": 13150.0,
-    "pct_day": 2.49,
-    "asof": "2026-12-17 09:32",
+    "close": 12940.0,
+    "pct_day": 0.86,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": 46.11,
+    "vs_offer": 43.78,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/420610/total"
@@ -23420,11 +23420,11 @@
     ]
    },
    "price": {
-    "close": 5070.0,
-    "pct_day": -0.98,
-    "asof": "2026-12-17 09:32",
+    "close": 5150.0,
+    "pct_day": 0.59,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -66.2,
+    "vs_offer": -65.67,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/439270/total"
@@ -24552,11 +24552,11 @@
     ]
    },
    "price": {
-    "close": 24450.0,
-    "pct_day": 10.63,
-    "asof": "2026-12-17 09:32",
+    "close": 23850.0,
+    "pct_day": 7.92,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": 59.8,
+    "vs_offer": 55.88,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0053F0/total"
@@ -25043,11 +25043,11 @@
     ]
    },
    "price": {
-    "close": 1874.0,
-    "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "close": 1873.0,
+    "pct_day": -0.05,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -6.3,
+    "vs_offer": -6.35,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0205H0/total"
@@ -25192,7 +25192,7 @@
    "price": {
     "close": 10640.0,
     "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -25608,11 +25608,11 @@
     ]
    },
    "price": {
-    "close": 11250.0,
-    "pct_day": 0.9,
-    "asof": "2026-12-17 09:32",
+    "close": 10900.0,
+    "pct_day": -2.24,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -39.19,
+    "vs_offer": -41.08,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0015M0/total"
@@ -25735,7 +25735,7 @@
    "price": {
     "close": 60000.0,
     "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -26350,11 +26350,11 @@
     ]
    },
    "price": {
-    "close": 5270.0,
-    "pct_day": 0.57,
-    "asof": "2026-12-17 09:32",
+    "close": 5240.0,
+    "pct_day": 0.0,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -32.44,
+    "vs_offer": -32.82,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0013Y0/total"
@@ -26981,11 +26981,11 @@
     ]
    },
    "price": {
-    "close": 55800.0,
-    "pct_day": 3.53,
-    "asof": "2026-12-17 09:32",
+    "close": 56000.0,
+    "pct_day": 3.9,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -38.34,
+    "vs_offer": -38.12,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0158S0/total"
@@ -27658,11 +27658,11 @@
     ]
    },
    "price": {
-    "close": 11160.0,
-    "pct_day": 2.48,
-    "asof": "2026-12-17 09:32",
+    "close": 10920.0,
+    "pct_day": 0.28,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -9.27,
+    "vs_offer": -11.22,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/179880/total"
@@ -28205,11 +28205,11 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000977"
    },
    "price": {
-    "close": 11500.0,
-    "pct_day": 1.77,
-    "asof": "2026-12-17 09:30",
+    "close": 12210.0,
+    "pct_day": 8.05,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -51.06,
+    "vs_offer": -48.04,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/250030/total"
@@ -29011,11 +29011,11 @@
     ]
    },
    "price": {
-    "close": 17440.0,
-    "pct_day": -2.62,
-    "asof": "2026-12-17 09:32",
+    "close": 18300.0,
+    "pct_day": 2.18,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -10.56,
+    "vs_offer": -6.15,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/468670/total"
@@ -29507,11 +29507,11 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327000781"
    },
    "price": {
-    "close": 6690.0,
-    "pct_day": 1.21,
-    "asof": "2026-12-17 09:32",
+    "close": 6500.0,
+    "pct_day": -1.66,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -54.18,
+    "vs_offer": -55.48,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/266690/total"
@@ -30357,11 +30357,11 @@
     ]
    },
    "price": {
-    "close": 32750.0,
-    "pct_day": 2.18,
-    "asof": "2026-12-17 09:32",
+    "close": 32700.0,
+    "pct_day": 2.03,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": 81.94,
+    "vs_offer": 81.67,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0035S0/total"
@@ -30873,11 +30873,11 @@
     ]
    },
    "price": {
-    "close": 5370.0,
-    "pct_day": 0.94,
-    "asof": "2026-12-17 09:32",
+    "close": 5220.0,
+    "pct_day": -1.88,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -46.3,
+    "vs_offer": -47.8,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/486510/total"
@@ -31470,11 +31470,11 @@
     ]
    },
    "price": {
-    "close": 5580.0,
-    "pct_day": 1.09,
-    "asof": "2026-12-17 09:31",
+    "close": 5440.0,
+    "pct_day": -1.45,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -53.5,
+    "vs_offer": -54.67,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0010S0/total"
@@ -31831,7 +31831,7 @@
    "price": {
     "close": 1891.0,
     "pct_day": -0.05,
-    "asof": "2026-12-17 09:32",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": -5.45,
     "offer_basis": "KIND 공모가",
@@ -32225,11 +32225,11 @@
     ]
    },
    "price": {
-    "close": 1883.0,
-    "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "close": 1885.0,
+    "pct_day": 0.11,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -5.85,
+    "vs_offer": -5.75,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0209J0/total"
@@ -32959,11 +32959,11 @@
     ]
    },
    "price": {
-    "close": 6200.0,
-    "pct_day": -0.16,
-    "asof": "2026-12-17 09:32",
+    "close": 6020.0,
+    "pct_day": -3.06,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -38.0,
+    "vs_offer": -39.8,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0161M0/total"
@@ -33819,11 +33819,11 @@
     ]
    },
    "price": {
-    "close": 1890.0,
-    "pct_day": -0.16,
-    "asof": "2026-12-17 09:32",
+    "close": 1899.0,
+    "pct_day": 0.32,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -5.5,
+    "vs_offer": -5.05,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0197V0/total"
@@ -34549,11 +34549,11 @@
     ]
    },
    "price": {
-    "close": 7000.0,
-    "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "close": 7050.0,
+    "pct_day": 0.71,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -30.0,
+    "vs_offer": -29.5,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/386380/total"
@@ -35246,11 +35246,11 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828000259"
    },
    "price": {
-    "close": 5780.0,
-    "pct_day": 3.21,
-    "asof": "2026-12-17 09:32",
+    "close": 5730.0,
+    "pct_day": 2.32,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -74.87,
+    "vs_offer": -75.09,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0155E0/total"
@@ -35366,9 +35366,9 @@
    "corp_code": "02042949",
    "dart_filings": [],
    "price": {
-    "close": 6400.0,
-    "pct_day": 0.63,
-    "asof": "2026-12-17 09:32",
+    "close": 6460.0,
+    "pct_day": 1.57,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -36052,11 +36052,11 @@
     ]
    },
    "price": {
-    "close": 9460.0,
-    "pct_day": -0.42,
-    "asof": "2026-12-17 09:32",
+    "close": 9210.0,
+    "pct_day": -3.05,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -77.04,
+    "vs_offer": -77.65,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/417030/total"
@@ -36589,11 +36589,11 @@
     ]
    },
    "price": {
-    "close": 12100.0,
-    "pct_day": 2.37,
-    "asof": "2026-12-17 09:32",
+    "close": 11900.0,
+    "pct_day": 0.68,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -57.39,
+    "vs_offer": -58.1,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/282620/total"
@@ -36916,7 +36916,7 @@
    "price": {
     "close": 28250.0,
     "pct_day": 0.0,
-    "asof": "2026-12-17 09:31",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": 135.42,
     "offer_basis": "KIND 공모가",
@@ -37541,11 +37541,11 @@
     ]
    },
    "price": {
-    "close": 4445.0,
-    "pct_day": 2.66,
-    "asof": "2026-12-17 09:32",
+    "close": 4560.0,
+    "pct_day": 5.31,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -59.59,
+    "vs_offer": -58.55,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/487400/total"
@@ -38133,11 +38133,11 @@
     ]
    },
    "price": {
-    "close": 2420.0,
-    "pct_day": 4.99,
-    "asof": "2026-12-17 09:32",
+    "close": 2375.0,
+    "pct_day": 3.04,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -65.43,
+    "vs_offer": -66.07,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/483350/total"
@@ -38450,7 +38450,7 @@
    "price": {
     "close": 119300.0,
     "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -38511,9 +38511,9 @@
    "corp_code": "02038566",
    "dart_filings": [],
    "price": {
-    "close": 9510.0,
-    "pct_day": -3.84,
-    "asof": "2026-12-17 09:32",
+    "close": 9400.0,
+    "pct_day": -4.95,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -39766,11 +39766,11 @@
     ]
    },
    "price": {
-    "close": 6990.0,
-    "pct_day": 1.16,
-    "asof": "2026-12-17 09:32",
+    "close": 6960.0,
+    "pct_day": 0.72,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -67.49,
+    "vs_offer": -67.63,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0156T0/total"
@@ -39893,7 +39893,7 @@
    "price": {
     "close": 10850.0,
     "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -40489,11 +40489,11 @@
     ]
    },
    "price": {
-    "close": 9600.0,
-    "pct_day": 0.1,
-    "asof": "2026-12-17 09:32",
+    "close": 9320.0,
+    "pct_day": -2.82,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -53.62,
+    "vs_offer": -54.98,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/387690/total"
@@ -40974,7 +40974,7 @@
    "price": {
     "close": 2275.0,
     "pct_day": -0.44,
-    "asof": "2026-12-17 09:31",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": -77.25,
     "offer_basis": "KIND 공모가",
@@ -41544,11 +41544,11 @@
     ]
    },
    "price": {
-    "close": 14530.0,
-    "pct_day": 7.23,
-    "asof": "2026-12-17 09:32",
+    "close": 14200.0,
+    "pct_day": 4.8,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": 81.62,
+    "vs_offer": 77.5,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0039P0/total"
@@ -41903,11 +41903,11 @@
     ]
    },
    "price": {
-    "close": 1912.0,
-    "pct_day": -0.31,
-    "asof": "2026-12-17 09:32",
+    "close": 1924.0,
+    "pct_day": 0.31,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -4.4,
+    "vs_offer": -3.8,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0164H0/total"
@@ -42558,11 +42558,11 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309"
    },
    "price": {
-    "close": 2680.0,
-    "pct_day": -6.13,
-    "asof": "2026-12-17 09:32",
+    "close": 2775.0,
+    "pct_day": -2.8,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -77.67,
+    "vs_offer": -76.88,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/475040/total"
@@ -43846,11 +43846,11 @@
     ]
    },
    "price": {
-    "close": 7320.0,
-    "pct_day": 6.55,
-    "asof": "2026-12-17 09:32",
+    "close": 7070.0,
+    "pct_day": 2.91,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -41.44,
+    "vs_offer": -43.44,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/153890/total"
@@ -44551,11 +44551,11 @@
     ]
    },
    "price": {
-    "close": 1918.0,
-    "pct_day": -0.05,
-    "asof": "2026-12-17 09:32",
+    "close": 1917.0,
+    "pct_day": -0.1,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -4.1,
+    "vs_offer": -4.15,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0165X0/total"
@@ -46586,11 +46586,11 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331001663"
    },
    "price": {
-    "close": 3760.0,
-    "pct_day": -1.57,
-    "asof": "2026-12-17 09:32",
+    "close": 3770.0,
+    "pct_day": -1.31,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -82.51,
+    "vs_offer": -82.47,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0117P0/total"
@@ -47042,11 +47042,11 @@
     ]
    },
    "price": {
-    "close": 1984.0,
-    "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "close": 1982.0,
+    "pct_day": -0.1,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -0.8,
+    "vs_offer": -0.9,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0134X0/total"
@@ -47828,11 +47828,11 @@
     ]
    },
    "price": {
-    "close": 16960.0,
-    "pct_day": 1.56,
-    "asof": "2026-12-17 09:32",
+    "close": 16920.0,
+    "pct_day": 1.32,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": 13.07,
+    "vs_offer": 12.8,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/477850/total"
@@ -48883,7 +48883,7 @@
    "price": {
     "close": 2520.0,
     "pct_day": 0.4,
-    "asof": "2026-12-17 09:32",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": -49.6,
     "offer_basis": "KIND 공모가",
@@ -49370,11 +49370,11 @@
     ]
    },
    "price": {
-    "close": 5900.0,
-    "pct_day": -1.83,
-    "asof": "2026-12-17 09:32",
+    "close": 5930.0,
+    "pct_day": -1.33,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -1.67,
+    "vs_offer": -1.17,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/439960/total"
@@ -49836,11 +49836,11 @@
     ]
    },
    "price": {
-    "close": 1960.0,
-    "pct_day": 0.26,
-    "asof": "2026-12-17 09:32",
+    "close": 1943.0,
+    "pct_day": -0.61,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -2.0,
+    "vs_offer": -2.85,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0129K0/total"
@@ -50742,11 +50742,11 @@
     ]
    },
    "price": {
-    "close": 4105.0,
-    "pct_day": -1.08,
-    "asof": "2026-12-17 09:32",
+    "close": 4000.0,
+    "pct_day": -3.61,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -66.63,
+    "vs_offer": -67.48,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0011T0/total"
@@ -50805,9 +50805,9 @@
    "corp_code": "01921199",
    "dart_filings": [],
    "price": {
-    "close": 12000.0,
-    "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "close": 12340.0,
+    "pct_day": 2.83,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -51284,7 +51284,7 @@
    "price": {
     "close": 1952.0,
     "pct_day": 0.36,
-    "asof": "2026-12-17 09:32",
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
     "vs_offer": -2.4,
     "offer_basis": "KIND 공모가",
@@ -52198,11 +52198,11 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331004495"
    },
    "price": {
-    "close": 8970.0,
-    "pct_day": -1.1,
-    "asof": "2026-12-17 09:32",
+    "close": 8720.0,
+    "pct_day": -3.86,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -45.96,
+    "vs_offer": -47.47,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0007J0/total"
@@ -52604,11 +52604,11 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260330001178"
    },
    "price": {
-    "close": 1969.0,
-    "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "close": 1966.0,
+    "pct_day": -0.15,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -1.55,
+    "vs_offer": -1.7,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0132G0/total"
@@ -52959,11 +52959,11 @@
     ]
    },
    "price": {
-    "close": 1952.0,
-    "pct_day": 0.0,
-    "asof": "2026-12-17 09:32",
+    "close": 1955.0,
+    "pct_day": 0.15,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -2.4,
+    "vs_offer": -2.25,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0130D0/total"
@@ -53595,11 +53595,11 @@
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260709000026"
    },
    "price": {
-    "close": 3925.0,
-    "pct_day": 0.38,
-    "asof": "2026-12-17 09:32",
+    "close": 3855.0,
+    "pct_day": -1.41,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -64.32,
+    "vs_offer": -64.95,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/394420/total"
@@ -53912,11 +53912,11 @@
     ]
    },
    "price": {
-    "close": 1965.0,
-    "pct_day": -0.05,
-    "asof": "2026-12-17 09:32",
+    "close": 1974.0,
+    "pct_day": 0.41,
+    "asof": "2026-12-17 13:15",
     "status": "OPEN",
-    "vs_offer": -1.75,
+    "vs_offer": -1.3,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/0130H0/total"
@@ -55871,5 +55871,5 @@
    "key_date": "2025-12-10"
   }
  ],
- "price_updated": "2026-12-17 09:32 KST"
+ "price_updated": "2026-12-17 13:15 KST"
 }
