@@ -335,14 +335,17 @@ main{min-width:0}
 
 /* 홈 IPO 진행 딜 압축 행 + 종합 막대 */
 .deal-cards#home-deals{display:block}
-.dr{display:grid;grid-template-columns:minmax(0,1fr) 70px 118px 70px 70px 50px;gap:8px;align-items:center;padding:5px 4px;border-bottom:1px solid #EEE8DB;color:var(--ink);text-decoration:none;font-size:12px}
+.dr{display:grid;grid-template-columns:78px minmax(0,1fr) 96px 96px 58px;row-gap:3px;gap:8px;align-items:center;padding:5px 4px;border-bottom:1px solid #EEE8DB;color:var(--ink);text-decoration:none;font-size:12px}
 a.dr:hover{background:#F6F1E4}
+.dr{padding:7px 4px}
 .dr-h{font-size:10.5px;color:var(--ink3);border-bottom:1px solid var(--line);padding-top:0}
-.dr-n{min-width:0;line-height:1.3}
+.dr-n{min-width:0;line-height:1.3;grid-column:1/-1}
+.dr-h .dr-n{display:none}
+.dr-p{text-align:left!important}
 .dr-n .l1{display:block}
 .dr-n b{font-size:13px}
 .dr-n .w{font-size:11px;color:var(--accent2,#8A6A2B);font-weight:600}
-.dr-n em{display:block;font-style:normal;font-size:11px;line-height:1.45;margin-top:2px}
+.dr-n em{display:block;font-style:normal;font-size:11.5px;line-height:1.5;margin-top:2px}
 .dr-n em>span{margin-right:6px}
 .dr .uw{display:inline-block;font-weight:700;color:#1F4E8C;background:#E8EEF7;border-radius:4px;padding:0 5px;white-space:nowrap}
 .dr .uw.none{font-weight:500;color:var(--ink3);background:#F1EEE6}
@@ -369,7 +372,7 @@ i.lg.mc{background:#A9C3B5;margin-left:0}i.lg.am{background:#1F5A44}
 .cb i.ci{background:#B08A3E}.cb i.cs{background:#6B7FA6}
 .dr-note{font-size:10.5px;color:var(--ink3);margin:6px 2px 0;line-height:1.5}
 @media (max-width:900px){
-  .dr{grid-template-columns:minmax(0,1fr) 76px 76px 50px;row-gap:3px}
+  .dr{grid-template-columns:minmax(0,1fr) 76px 76px 50px}
   .dr-p{display:none}
   .dr-m small{white-space:normal}
   .dr-n{grid-column:1/-1}

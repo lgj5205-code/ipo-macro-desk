@@ -515,7 +515,7 @@
       const when = next ? `${next[0]} ${next[1].slice(5).replace("-", "/")}` : e.stage === "상장완료" ? `상장 ${(e.listing_date || "").slice(5).replace("-", "/")}` : "";
       const perf = e.price?.vs_offer != null ? `<b class="${sign(e.price.vs_offer)}">${arrow(e.price.vs_offer)}${fmt(Math.abs(e.price.vs_offer), 1)}%</b>` : '<span class="tbd">–</span>';
       const uws = uwList(e.underwriter), ind = x.industry || e.industry || "", prod = (x.products || e.products?.text || "").replace(/\s+/g, " ").trim();
-      const meta = `${uws.length ? `<span class="uw">${uws.map(esc).join(" · ")}</span>` : '<span class="uw none">주관 미정</span>'}${ind ? `<span class="ind">${esc(ind)}</span>` : ""}${prod ? `<span class="prd">${esc(prod.length > 46 ? prod.slice(0, 46) + "…" : prod)}</span>` : ""}`;
+      const meta = `${uws.length ? `<span class="uw">${uws.map(esc).join(" · ")}</span>` : '<span class="uw none">주관 미정</span>'}${ind ? `<span class="ind">${esc(ind)}</span>` : ""}${prod ? `<span class="prd">${esc(prod.length > 90 ? prod.slice(0, 90) + "…" : prod)}</span>` : ""}`;
       const mcW = v.mc ? v.mc / maxMc * 100 : 0, amW = v.am ? v.am / maxMc * 100 : 0;
       const nn = (e.news || []).length;
       return `<a class="dr" href="#ipo/${encodeURIComponent(e.name)}" title="${esc(e.name)} 상세 · 기사 ${nn}건">
