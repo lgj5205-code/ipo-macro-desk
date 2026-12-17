@@ -339,10 +339,15 @@ main{min-width:0}
 a.dr:hover{background:#F6F1E4}
 .dr-h{font-size:10.5px;color:var(--ink3);border-bottom:1px solid var(--line);padding-top:0}
 .dr-n{min-width:0;line-height:1.3}
-.dr-n .l1{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dr-n .l1{display:block}
 .dr-n b{font-size:13px}
 .dr-n .w{font-size:11px;color:var(--accent2,#8A6A2B);font-weight:600}
-.dr-n em{display:block;font-style:normal;color:var(--ink3);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dr-n em{display:block;font-style:normal;font-size:11px;line-height:1.45;margin-top:2px}
+.dr-n em>span{margin-right:6px}
+.dr .uw{display:inline-block;font-weight:700;color:#1F4E8C;background:#E8EEF7;border-radius:4px;padding:0 5px;white-space:nowrap}
+.dr .uw.none{font-weight:500;color:var(--ink3);background:#F1EEE6}
+.dr .ind{color:#8A6A2B;font-weight:600}
+.dr .prd{color:var(--ink2)}
 .dr-n .pill{font-size:10px;padding:0 5px}
 .dr .nw{font-size:10.5px;color:var(--ink2)}
 .dr-w{font-size:11px;color:var(--ink2);white-space:nowrap}

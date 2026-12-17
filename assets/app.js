@@ -514,18 +514,19 @@
         .map(([k, d]) => [k, ((d || "").match(/\d{4}-\d{2}-\d{2}/g) || []).pop()]).find(([, d]) => d && d >= today);
       const when = next ? `${next[0]} ${next[1].slice(5).replace("-", "/")}` : e.stage === "상장완료" ? `상장 ${(e.listing_date || "").slice(5).replace("-", "/")}` : "";
       const perf = e.price?.vs_offer != null ? `<b class="${sign(e.price.vs_offer)}">${arrow(e.price.vs_offer)}${fmt(Math.abs(e.price.vs_offer), 1)}%</b>` : '<span class="tbd">–</span>';
-      const meta = [x.industry || e.industry, (x.products || e.products?.text || "").slice(0, 40), uwList(e.underwriter).join("·")].filter(Boolean).map(esc).join(" · ");
+      const uws = uwList(e.underwriter), ind = x.industry || e.industry || "", prod = (x.products || e.products?.text || "").replace(/\s+/g, " ").trim();
+      const meta = `${uws.length ? `<span class="uw">${uws.map(esc).join(" · ")}</span>` : '<span class="uw none">주관 미정</span>'}${ind ? `<span class="ind">${esc(ind)}</span>` : ""}${prod ? `<span class="prd">${esc(prod.length > 46 ? prod.slice(0, 46) + "…" : prod)}</span>` : ""}`;
       const mcW = v.mc ? v.mc / maxMc * 100 : 0, amW = v.am ? v.am / maxMc * 100 : 0;
       const nn = (e.news || []).length;
       return `<a class="dr" href="#ipo/${encodeURIComponent(e.name)}" title="${esc(e.name)} 상세 · 기사 ${nn}건">
-        <span class="dr-n"><span class="l1"><b>${esc(e.name)}</b> <span class="pill p-${esc(e.stage)}">${esc(e.stage === "상장완료" ? "상장" : e.stage === "공모진행" ? "공모" : e.stage)}</span>${when ? ` <span class="w">${esc(when)}</span>` : ""}${nn ? ` <span class="nw" title="관련 기사 ${nn}건">📰${nn}</span>` : ""}</span><em>${meta || "–"}</em></span>
+        <span class="dr-n"><span class="l1"><b>${esc(e.name)}</b> <span class="pill p-${esc(e.stage)}">${esc(e.stage === "상장완료" ? "상장" : e.stage === "공모진행" ? "공모" : e.stage)}</span>${when ? ` <span class="w">${esc(when)}</span>` : ""}${nn ? ` <span class="nw" title="관련 기사 ${nn}건">📰${nn}</span>` : ""}</span><em>${meta}</em></span>
         <span class="dr-p num">${price}</span>
         <span class="dr-m">${v.mc ? `<span class="mb${v.fixed ? "" : " band"}"><i class="mc" style="width:${mcW.toFixed(1)}%"></i><i class="am" style="width:${amW.toFixed(1)}%"></i></span><small>${v.fixed ? "" : "희망 "}${eokTxt(v.mc)} / ${eokTxt(v.am)}</small>` : '<span class="tbd">미정</span>'}</span>
         <span class="dr-c">${cbar(comp(x.inst_comp), "ci")}</span>
         <span class="dr-c">${cbar(comp(x.sub_comp), "cs")}</span>
         <span class="dr-r num">${perf}</span></a>`;
     }).join("");
-    $("#home-deals").innerHTML = rows ? `<div class="dr dr-h"><span class="dr-n">회사 · 다음 일정 / 업종 · 제품 · 주관</span><span class="dr-p">공모가(원)</span>
+    $("#home-deals").innerHTML = rows ? `<div class="dr dr-h"><span class="dr-n">회사 · 다음 일정 / <span class="uw">주관사</span> 업종 · 제품</span><span class="dr-p">공모가(원)</span>
         <span class="dr-m"><i class="lg mc"></i>시총 <i class="lg am"></i>공모액</span><span class="dr-c">기관 경쟁률</span><span class="dr-c">청약 경쟁률</span><span class="dr-r">공모가 대비</span></div>${rows}
       <p class="dr-note">막대: 시총·공모금액은 같은 축(최대 ${eokTxt(maxMc)}), 경쟁률은 로그 축(1~3,000:1). 확정 전 값은 희망밴드 상단, 점선 막대. 행을 누르면 실적 그래프·관련 기사·KIND 상세가 열립니다. 출처: KIND·38커뮤니케이션·네이버증권</p>`
       : '<div class="na">진행 중 딜 없음</div>';
