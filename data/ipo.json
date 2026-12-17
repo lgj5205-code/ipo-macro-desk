@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 08:45 KST",
+ "updated": "2026-12-18 08:55 KST",
  "kind_ok": true,
  "kind_stale": {},
  "dart": true,
@@ -43,12 +43,12 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -879,12 +879,12 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -1731,12 +1731,12 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -2273,12 +2273,12 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -2780,12 +2780,12 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -3432,12 +3432,12 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -4041,17 +4041,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -4700,7 +4700,7 @@
    "price": {
     "close": 10000.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:38",
+    "asof": "2026-12-18 08:47",
     "status": "PREOPEN",
     "vs_offer": 0.0,
     "offer_basis": "KIND 공모가",
@@ -4723,11 +4723,11 @@
      "at": "2026-12-17 15:29"
     },
     {
-     "title": "다비오, 코스닥 신규 상장…18일 거래 개시",
-     "summary": "한국거래소는 다비오의 코스닥 시장 신규 상장을 승인했다고 16일 밝혔다. 첫 거래는 18일부터다. 다비오는 소프트웨어 개발 및 공급 업체로, 다출처 데이터 융합 기반 AI 데이터 인텔리전스 플랫폼이 주요 제품이다.",
-     "link": "https://n.news.naver.com/mnews/article/001/0016503580",
-     "press": "연합뉴스",
-     "at": "2026-12-16 17:25"
+     "title": "다비오, 코스닥 신규 상장…18일부터 매매거래",
+     "summary": "한국거래소는 다비오의 코스닥시장 신규 상장을 승인했다고 16일 밝혔다. 첫 매매거래는 18일부터이며 공모가는 1만원으로 정해졌다. 다비오는 다출처 데이터 융합 기반 인공지능(AI) 데이터 인텔리전스 플랫폼 사업을 전",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426545",
+     "press": "이데일리",
+     "at": "2026-12-16 17:42"
     }
    ],
    "stage": "상장완료",
@@ -4764,12 +4764,12 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -5115,7 +5115,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -5202,7 +5202,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -5834,7 +5834,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -5970,7 +5970,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -5998,7 +5998,7 @@
    "price": {
     "close": 9790.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:39",
+    "asof": "2026-12-18 08:49",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -6070,17 +6070,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -6375,7 +6375,7 @@
    "price": {
     "close": 1860.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:39",
+    "asof": "2026-12-18 08:49",
     "status": "PREOPEN",
     "vs_offer": -7.0,
     "offer_basis": "KIND 공모가",
@@ -6411,7 +6411,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -6501,7 +6501,7 @@
    "price": {
     "close": 4730.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:39",
+    "asof": "2026-12-18 08:49",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -6522,13 +6522,6 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016496914",
      "press": "연합뉴스",
      "at": "2026-12-14 09:56"
-    },
-    {
-     "title": "의료기기 업체 미라셀, 코넥스시장 신규상장 신청",
-     "summary": "한국거래소는 의료기기 제조업체 미라셀의 코넥스 시장 신규 상장 신청서를 접수했다고 23일 밝혔다. 거래소는 약 2주간 미라셀 지정자문인 IBK투자증권이 제출한 상장적격성보고서 검토 및 현장실사 등을 거쳐 상장 승인",
-     "link": "https://n.news.naver.com/mnews/article/001/0016458769",
-     "press": "연합뉴스",
-     "at": "2026-11-23 15:48"
     }
    ],
    "stage": "상장완료",
@@ -6580,17 +6573,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -7092,7 +7085,7 @@
    "price": {
     "close": 79800.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:39",
+    "asof": "2026-12-18 08:49",
     "status": "PREOPEN",
     "vs_offer": 383.64,
     "offer_basis": "KIND 공모가",
@@ -7122,7 +7115,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -7222,7 +7215,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -7832,7 +7825,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -8748,7 +8741,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -9055,7 +9048,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -10005,17 +9998,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -10339,7 +10332,7 @@
    "price": {
     "close": 1882.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:40",
+    "asof": "2026-12-18 08:49",
     "status": "PREOPEN",
     "vs_offer": -5.9,
     "offer_basis": "KIND 공모가",
@@ -10369,7 +10362,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -10710,7 +10703,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -10822,17 +10815,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -11395,7 +11388,7 @@
    "price": {
     "close": 9260.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:41",
+    "asof": "2026-12-18 08:50",
     "status": "PREOPEN",
     "vs_offer": -51.26,
     "offer_basis": "KIND 공모가",
@@ -11440,7 +11433,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -11525,7 +11518,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -11610,7 +11603,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -11701,7 +11694,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -11729,7 +11722,7 @@
    "price": {
     "close": 1999.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:41",
+    "asof": "2026-12-18 08:50",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -11774,7 +11767,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -11843,13 +11836,6 @@
      "link": "https://n.news.naver.com/mnews/article/374/0000546765",
      "press": "SBS Biz",
      "at": "2026-11-30 18:21"
-    },
-    {
-     "title": "링크플로우·트위니, 코스닥 상장예비심사 신청",
-     "summary": "한국거래소 코스닥시장본부는 지난 한 주간 링크플로우와 트위니 등 2개사의 상장예비심사 신청서를 접수했다고 30일 밝혔다. 링크플로우는 온디바이스 AI 바디캠을 주로 생산하는 업체로, 지난해 매출액은 41억3천만원,",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472319",
-     "press": "연합뉴스",
-     "at": "2026-11-30 17:59"
     }
    ],
    "stage": "예심청구",
@@ -11874,7 +11860,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -12256,7 +12242,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -12383,17 +12369,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -12836,7 +12822,7 @@
    "price": {
     "close": 3650.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:41",
+    "asof": "2026-12-18 08:52",
     "status": "PREOPEN",
     "vs_offer": -47.86,
     "offer_basis": "KIND 공모가",
@@ -12866,7 +12852,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -13270,17 +13256,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -13738,7 +13724,7 @@
    "price": {
     "close": 7450.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:42",
+    "asof": "2026-12-18 08:52",
     "status": "PREOPEN",
     "vs_offer": 30.7,
     "offer_basis": "KIND 공모가",
@@ -13768,7 +13754,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -14235,7 +14221,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -14320,7 +14306,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -14437,17 +14423,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -14943,7 +14929,7 @@
    "price": {
     "close": 22050.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:43",
+    "asof": "2026-12-18 08:52",
     "status": "PREOPEN",
     "vs_offer": 25.28,
     "offer_basis": "KIND 공모가",
@@ -15000,17 +14986,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -15492,7 +15478,7 @@
    "price": {
     "close": 8180.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:43",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -31.83,
     "offer_basis": "KIND 공모가",
@@ -15522,7 +15508,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -15977,17 +15963,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -16394,7 +16380,7 @@
    "price": {
     "close": 9530.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:43",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -13.36,
     "offer_basis": "KIND 공모가",
@@ -16424,7 +16410,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -16535,17 +16521,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -17032,7 +17018,7 @@
    "price": {
     "close": 4780.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:43",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -40.25,
     "offer_basis": "KIND 공모가",
@@ -17062,7 +17048,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -17173,17 +17159,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -17767,7 +17753,7 @@
    "price": {
     "close": 6680.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:43",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -59.27,
     "offer_basis": "KIND 공모가",
@@ -17797,7 +17783,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -18158,7 +18144,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -18269,17 +18255,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -18772,7 +18758,7 @@
    "price": {
     "close": 24850.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:43",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -6.23,
     "offer_basis": "KIND 공모가",
@@ -18802,7 +18788,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -18870,13 +18856,6 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003156404",
      "press": "데일리안",
      "at": "2026-11-18 07:02"
-    },
-    {
-     "title": "거래 둔화에 3분기 영업익 ‘뚝’… 카카오페이·토스증권 수익 다변화 ‘승부수’",
-     "summary": "상반기 증시 호황에 역대급 실적을 거뒀던 핀테크 증권사들이 3분기 들어 거래대금 감소와 환율 변동성에 발목을 잡혔다. 외형 성장을 이어갔지만 영업이익은 직전 분기 대비 큰 폭으로 감소하면서 브로커리지 중심 수익 구조",
-     "link": "https://n.news.naver.com/mnews/article/029/0003059453",
-     "press": "디지털타임스",
-     "at": "2026-11-16 18:11"
     }
    ],
    "stage": "예심승인",
@@ -18901,7 +18880,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -19012,17 +18991,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -19370,7 +19349,7 @@
    "price": {
     "close": 1874.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -6.3,
     "offer_basis": "KIND 공모가",
@@ -19427,17 +19406,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -19971,7 +19950,7 @@
    "price": {
     "close": 4090.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -67.02,
     "offer_basis": "KIND 공모가",
@@ -20001,7 +19980,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -20111,17 +20090,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -20587,7 +20566,7 @@
    "price": {
     "close": 17870.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -5.95,
     "offer_basis": "KIND 공모가",
@@ -20644,17 +20623,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -21176,7 +21155,7 @@
    "price": {
     "close": 7150.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -57.94,
     "offer_basis": "KIND 공모가",
@@ -21233,17 +21212,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -21573,7 +21552,7 @@
    "price": {
     "close": 1882.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": -5.9,
     "offer_basis": "KIND 공모가",
@@ -21630,17 +21609,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -22101,7 +22080,7 @@
    "price": {
     "close": 12970.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:53",
     "status": "PREOPEN",
     "vs_offer": 44.11,
     "offer_basis": "KIND 공모가",
@@ -22158,17 +22137,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -22702,29 +22681,14 @@
    "price": {
     "close": 5090.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -66.07,
     "offer_basis": "KIND 공모가",
     "source": "네이버 증권",
     "url": "https://m.stock.naver.com/domestic/stock/439270/total"
    },
-   "news": [
-    {
-     "title": "크리에이츠, 상장 후 첫 중장기 배당정책 발표…주주환원 강화",
-     "summary": "글로벌 골프테크 기업 크리에이츠가 코스닥 상장 이후 첫 중장기 배당정책을 발표했다. 기존 배당성향의 두 배 수준인 15% 이상을 현금배당에 활용하겠다는 방침으로, 주주환원 정책을 체계화하고 배당 예측 가능성을 높이겠",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857551",
-     "press": "아시아경제",
-     "at": "2026-12-17 08:15"
-    },
-    {
-     "title": "크리에이츠, 북미 골프시장 공략…구독형 SW 사업 확대-하나",
-     "summary": "하나증권은 크리에이츠(439270)에 대해 북미 골프테크 시장 확대와 구독형 소프트웨어 매출 성장에 주목했다. 해외 매출 비중이 80%를 웃도는 가운데 미국 시장에서 입지를 넓히고 있으며, 하드웨어 설치 기반을 바탕",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419362",
-     "press": "이데일리",
-     "at": "2026-12-03 07:59"
-    }
-   ],
+   "news": [],
    "stage": "상장완료",
    "key_date": "2026-10-30"
   },
@@ -22747,7 +22711,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -22831,7 +22795,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -22897,7 +22861,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -23243,17 +23207,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -23834,7 +23798,7 @@
    "price": {
     "close": 25000.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": 63.4,
     "offer_basis": "KIND 공모가",
@@ -23863,7 +23827,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -23974,17 +23938,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -24325,7 +24289,7 @@
    "price": {
     "close": 1876.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -6.2,
     "offer_basis": "KIND 공모가",
@@ -24354,7 +24318,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -24444,7 +24408,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -24472,7 +24436,7 @@
    "price": {
     "close": 10640.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -24519,12 +24483,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -24890,7 +24854,7 @@
    "price": {
     "close": 11760.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -36.43,
     "offer_basis": "KIND 공모가",
@@ -24925,7 +24889,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -25015,7 +24979,7 @@
    "price": {
     "close": 60000.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -25044,7 +25008,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -25128,7 +25092,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -25239,17 +25203,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -25632,7 +25596,7 @@
    "price": {
     "close": 5370.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -31.15,
     "offer_basis": "KIND 공모가",
@@ -25688,17 +25652,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -26263,7 +26227,7 @@
    "price": {
     "close": 57900.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -36.02,
     "offer_basis": "KIND 공모가",
@@ -26319,17 +26283,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -26940,7 +26904,7 @@
    "price": {
     "close": 11130.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -9.51,
     "offer_basis": "KIND 공모가",
@@ -26996,17 +26960,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -27487,7 +27451,7 @@
    "price": {
     "close": 12580.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -46.47,
     "offer_basis": "KIND 공모가",
@@ -27516,7 +27480,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -27600,7 +27564,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -27684,7 +27648,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -27795,17 +27759,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -28293,7 +28257,7 @@
    "price": {
     "close": 18990.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -2.62,
     "offer_basis": "KIND 공모가",
@@ -28340,12 +28304,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -28789,7 +28753,7 @@
    "price": {
     "close": 6620.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -54.66,
     "offer_basis": "KIND 공모가",
@@ -28818,7 +28782,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -28902,7 +28866,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -29013,17 +28977,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -29639,7 +29603,7 @@
    "price": {
     "close": 32150.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": 78.61,
     "offer_basis": "KIND 공모가",
@@ -29695,17 +29659,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -30155,7 +30119,7 @@
    "price": {
     "close": 5380.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -46.2,
     "offer_basis": "KIND 공모가",
@@ -30211,17 +30175,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -30752,7 +30716,7 @@
    "price": {
     "close": 5520.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -54.0,
     "offer_basis": "KIND 공모가",
@@ -30808,17 +30772,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -31111,7 +31075,7 @@
    "price": {
     "close": 1891.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -5.45,
     "offer_basis": "KIND 공모가",
@@ -31158,12 +31122,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -31507,7 +31471,7 @@
    "price": {
     "close": 1884.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -5.8,
     "offer_basis": "KIND 공모가",
@@ -31536,7 +31500,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -31646,17 +31610,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -32241,7 +32205,7 @@
    "price": {
     "close": 6430.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -35.7,
     "offer_basis": "KIND 공모가",
@@ -32270,7 +32234,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -32353,7 +32317,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -32437,7 +32401,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -32521,7 +32485,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -32586,7 +32550,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -32670,7 +32634,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -32781,17 +32745,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -33101,7 +33065,7 @@
    "price": {
     "close": 1899.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:54",
     "status": "PREOPEN",
     "vs_offer": -5.05,
     "offer_basis": "KIND 공모가",
@@ -33130,7 +33094,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -33196,7 +33160,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -33307,17 +33271,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -33831,7 +33795,7 @@
    "price": {
     "close": 7100.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -29.0,
     "offer_basis": "KIND 공모가",
@@ -33887,17 +33851,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -34528,7 +34492,7 @@
    "price": {
     "close": 5860.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -74.52,
     "offer_basis": "KIND 공모가",
@@ -34572,12 +34536,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -34648,7 +34612,7 @@
    "price": {
     "close": 6570.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -34704,17 +34668,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -35334,7 +35298,7 @@
    "price": {
     "close": 9210.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -77.65,
     "offer_basis": "KIND 공모가",
@@ -35390,17 +35354,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -35871,7 +35835,7 @@
    "price": {
     "close": 11920.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -58.03,
     "offer_basis": "KIND 공모가",
@@ -35900,7 +35864,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -36071,17 +36035,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -36196,7 +36160,7 @@
    "price": {
     "close": 29000.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:44",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": 141.67,
     "offer_basis": "KIND 공모가",
@@ -36225,7 +36189,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -36308,7 +36272,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -36419,17 +36383,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -36823,7 +36787,7 @@
    "price": {
     "close": 4665.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -57.59,
     "offer_basis": "KIND 공모가",
@@ -36879,17 +36843,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -37415,7 +37379,7 @@
    "price": {
     "close": 2405.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -65.64,
     "offer_basis": "KIND 공모가",
@@ -37444,7 +37408,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -37528,7 +37492,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -37612,7 +37576,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -37702,7 +37666,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -37730,7 +37694,7 @@
    "price": {
     "close": 119300.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -37765,7 +37729,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -37793,7 +37757,7 @@
    "price": {
     "close": 9390.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -37822,7 +37786,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -38617,17 +38581,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -39048,7 +39012,7 @@
    "price": {
     "close": 6980.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -67.53,
     "offer_basis": "KIND 공모가",
@@ -39083,7 +39047,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -39173,7 +39137,7 @@
    "price": {
     "close": 10850.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -39229,17 +39193,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -39771,7 +39735,7 @@
    "price": {
     "close": 9410.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -54.54,
     "offer_basis": "KIND 공모가",
@@ -39800,7 +39764,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -39902,12 +39866,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -40254,7 +40218,7 @@
    "price": {
     "close": 2315.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -76.85,
     "offer_basis": "KIND 공모가",
@@ -40301,12 +40265,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -40826,7 +40790,7 @@
    "price": {
     "close": 14290.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": 78.62,
     "offer_basis": "KIND 공모가",
@@ -40882,17 +40846,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -41185,7 +41149,7 @@
    "price": {
     "close": 1923.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -3.85,
     "offer_basis": "KIND 공모가",
@@ -41232,12 +41196,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -41840,7 +41804,7 @@
    "price": {
     "close": 2790.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -76.75,
     "offer_basis": "KIND 공모가",
@@ -41869,7 +41833,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -42468,7 +42432,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -42534,7 +42498,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -42635,12 +42599,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -43128,7 +43092,7 @@
    "price": {
     "close": 7220.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -42.24,
     "offer_basis": "KIND 공모가",
@@ -43157,7 +43121,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -43241,7 +43205,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -43325,7 +43289,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -43436,17 +43400,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -43833,7 +43797,7 @@
    "price": {
     "close": 1916.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -4.2,
     "offer_basis": "KIND 공모가",
@@ -43862,7 +43826,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -44475,7 +44439,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -44559,7 +44523,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -44642,7 +44606,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -44732,7 +44696,7 @@
     {
      "label": "KIND 합병상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -45296,17 +45260,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -45868,7 +45832,7 @@
    "price": {
     "close": 3725.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -82.67,
     "offer_basis": "KIND 공모가",
@@ -45924,17 +45888,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -46324,7 +46288,7 @@
    "price": {
     "close": 1982.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -0.9,
     "offer_basis": "KIND 공모가",
@@ -46353,7 +46317,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -46437,7 +46401,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -46521,7 +46485,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -46623,12 +46587,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -47110,7 +47074,7 @@
    "price": {
     "close": 16950.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": 13.0,
     "offer_basis": "KIND 공모가",
@@ -47145,7 +47109,7 @@
     {
      "label": "KIND 합병상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -47676,12 +47640,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -48163,7 +48127,7 @@
    "price": {
     "close": 2550.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -49.0,
     "offer_basis": "KIND 공모가",
@@ -48192,7 +48156,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -48276,12 +48240,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -48652,7 +48616,7 @@
    "price": {
     "close": 5970.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -0.5,
     "offer_basis": "KIND 공모가",
@@ -48681,7 +48645,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -48783,12 +48747,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -49118,7 +49082,7 @@
    "price": {
     "close": 1955.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -2.25,
     "offer_basis": "KIND 공모가",
@@ -49147,7 +49111,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -49231,7 +49195,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -49333,12 +49297,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -50024,7 +49988,7 @@
    "price": {
     "close": 4000.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -67.48,
     "offer_basis": "KIND 공모가",
@@ -50059,7 +50023,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -50087,7 +50051,7 @@
    "price": {
     "close": 12340.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": null,
     "offer_basis": "",
@@ -50143,17 +50107,17 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -50564,7 +50528,7 @@
    "price": {
     "close": 1952.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -2.4,
     "offer_basis": "KIND 공모가",
@@ -50599,7 +50563,7 @@
     {
      "label": "KIND 합병상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -51011,12 +50975,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -51480,7 +51444,7 @@
    "price": {
     "close": 8780.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -47.11,
     "offer_basis": "KIND 공모가",
@@ -51527,12 +51491,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -51886,7 +51850,7 @@
    "price": {
     "close": 1967.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -1.65,
     "offer_basis": "KIND 공모가",
@@ -51933,12 +51897,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -52241,7 +52205,7 @@
    "price": {
     "close": 1954.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -2.3,
     "offer_basis": "KIND 공모가",
@@ -52288,12 +52252,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -52877,7 +52841,7 @@
    "price": {
     "close": 3895.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -64.59,
     "offer_basis": "KIND 공모가",
@@ -52924,12 +52888,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "DART 증권신고서",
@@ -53194,7 +53158,7 @@
    "price": {
     "close": 1966.0,
     "pct_day": 0.0,
-    "asof": "2026-12-18 08:45",
+    "asof": "2026-12-18 08:55",
     "status": "PREOPEN",
     "vs_offer": -1.7,
     "offer_basis": "KIND 공모가",
@@ -53241,12 +53205,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53337,12 +53301,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53410,7 +53374,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53464,12 +53428,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53560,12 +53524,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53656,12 +53620,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53732,12 +53696,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53813,12 +53777,12 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     },
     {
      "label": "KIND 공모기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53871,7 +53835,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53915,7 +53879,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -53963,7 +53927,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54007,7 +53971,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54049,7 +54013,7 @@
     {
      "label": "KIND 합병상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54094,7 +54058,7 @@
     {
      "label": "KIND 합병상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54139,7 +54103,7 @@
     {
      "label": "KIND 합병상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/mergeListingCompany.do?method=searchMergeListingCompMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54184,7 +54148,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54232,7 +54196,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54280,7 +54244,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54324,7 +54288,7 @@
     {
      "label": "KIND 상장예비심사기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54366,7 +54330,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54414,7 +54378,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54464,7 +54428,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54514,7 +54478,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54559,7 +54523,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54609,7 +54573,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54657,7 +54621,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54705,7 +54669,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54753,7 +54717,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54803,7 +54767,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54851,7 +54815,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54901,7 +54865,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54949,7 +54913,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -54999,7 +54963,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
@@ -55049,7 +55013,7 @@
     {
      "label": "KIND 신규상장기업 현황",
      "url": "https://kind.krx.co.kr/listinvstg/listingcompany.do?method=searchListingTypeMain",
-     "at": "2026-12-18 08:37 KST"
+     "at": "2026-12-18 08:46 KST"
     }
    ],
    "notes": [
