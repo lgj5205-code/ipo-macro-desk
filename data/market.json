@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-18 08:46 KST",
+ "updated": "2026-12-18 10:35 KST",
  "items": [
   {
    "name": "코스피",
    "group": "국내 증시",
-   "value": 5153.66,
-   "chg": 0.0,
-   "pct": 0.0,
-   "asof": "2026-12-18 08:46",
-   "market": "PREOPEN",
+   "value": 5155.56,
+   "chg": 1.9,
+   "pct": 0.04,
+   "asof": "2026-12-18 10:34",
+   "market": "OPEN",
    "source": "네이버 증권",
    "url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
    "spark": [
-    5059.69,
     5018.85,
     5239.13,
     5375.36,
@@ -41,21 +40,21 @@
     5131.24,
     5010.04,
     5039.69,
-    5153.66
+    5153.66,
+    5155.56
    ]
   },
   {
    "name": "코스닥",
    "group": "국내 증시",
-   "value": 743.46,
-   "chg": 0.0,
-   "pct": 0.0,
-   "asof": "2026-12-18 08:46",
-   "market": "PREOPEN",
+   "value": 747.85,
+   "chg": 4.39,
+   "pct": 0.59,
+   "asof": "2026-12-18 10:34",
+   "market": "OPEN",
    "source": "네이버 증권",
    "url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
    "spark": [
-    644.27,
     638.97,
     667.61,
     705.1,
@@ -84,21 +83,21 @@
     734.17,
     740.52,
     732.52,
-    743.46
+    743.46,
+    747.85
    ]
   },
   {
    "name": "코스피200",
    "group": "국내 증시",
-   "value": 790.84,
-   "chg": 0.0,
-   "pct": 0.0,
-   "asof": "2026-12-18 08:46",
-   "market": "PREOPEN",
+   "value": 791.83,
+   "chg": 0.99,
+   "pct": 0.13,
+   "asof": "2026-12-18 10:34",
+   "market": "OPEN",
    "source": "네이버 증권",
    "url": "https://m.stock.naver.com/domestic/index/KPI200/total",
    "spark": [
-    783.23,
     778.35,
     814.31,
     838.32,
@@ -127,7 +126,8 @@
     785.42,
     765.87,
     771.85,
-    790.84
+    790.84,
+    791.83
    ]
   },
   {
@@ -332,14 +332,13 @@
    "name": "닛케이225",
    "group": "해외 증시",
    "unit": "",
-   "value": 59765.96,
-   "chg": 1567.7491,
-   "pct": 2.69,
-   "asof": "2026-12-17 15:45 KST",
+   "value": 60711.32,
+   "chg": 2678.2106,
+   "pct": 4.61,
+   "asof": "2026-12-18 10:20 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/^N225",
    "spark": [
-    58860.4297,
     59024.2812,
     59444.2109,
     56436.6484,
@@ -359,7 +358,8 @@
     57564.6094,
     58683.5586,
     58198.2109,
-    58033.1094
+    58033.1094,
+    60711.3203
    ]
   },
   {
@@ -373,7 +373,6 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/^HSI",
    "spark": [
-    23508.1699,
     23294.75,
     22841.6191,
     22410.8008,
@@ -408,7 +407,6 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/000001.SS",
    "spark": [
-    3584.5791,
     3587.832,
     3577.6169,
     3533.793,
@@ -472,14 +470,13 @@
    "name": "USD/KRW",
    "group": "환율",
    "unit": "원",
-   "value": 1339.67,
-   "chg": -1.22,
-   "pct": -0.09,
-   "asof": "2026-12-18 08:46 KST",
+   "value": 1342.08,
+   "chg": -11.12,
+   "pct": -0.82,
+   "asof": "2026-12-18 10:35 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/KRW=X",
    "spark": [
-    1335.67,
     1333.01,
     1330.4,
     1334.79,
@@ -501,21 +498,21 @@
     1323.3199,
     1323.24,
     1340.89,
-    1339.67
+    1353.2,
+    1342.08
    ]
   },
   {
    "name": "JPY/KRW (1엔)",
    "group": "환율",
    "unit": "원",
-   "value": 8.272,
-   "chg": -0.0153,
-   "pct": -0.18,
-   "asof": "2026-12-18 08:45 KST",
+   "value": 8.3,
+   "chg": -0.0439,
+   "pct": -0.53,
+   "asof": "2026-12-18 10:30 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/JPYKRW=X",
    "spark": [
-    8.3714,
     8.3567,
     8.3484,
     8.357,
@@ -537,21 +534,21 @@
     8.1983,
     8.1794,
     8.2873,
-    8.272
+    8.3439,
+    8.3
    ]
   },
   {
    "name": "EUR/KRW",
    "group": "환율",
    "unit": "원",
-   "value": 1436.7,
-   "chg": -5.78,
-   "pct": -0.4,
-   "asof": "2026-12-18 08:45 KST",
+   "value": 1440.4,
+   "chg": -3.81,
+   "pct": -0.26,
+   "asof": "2026-12-18 10:30 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/EURKRW=X",
    "spark": [
-    1467.45,
     1464.4,
     1459.53,
     1462.41,
@@ -573,17 +570,18 @@
     1382.29,
     1421.96,
     1442.48,
-    1436.7
+    1444.21,
+    1440.4
    ]
   },
   {
    "name": "달러인덱스",
    "group": "환율",
    "unit": "",
-   "value": 106.031,
-   "chg": -0.589,
-   "pct": -0.55,
-   "asof": "2026-12-18 08:04 KST",
+   "value": 105.953,
+   "chg": -0.667,
+   "pct": -0.63,
+   "asof": "2026-12-18 10:25 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
    "spark": [
@@ -608,7 +606,7 @@
     105.92,
     105.72,
     106.62,
-    106.031
+    105.953
    ]
   },
   {
@@ -755,10 +753,10 @@
    "name": "WTI",
    "group": "원자재",
    "unit": "$",
-   "value": 80.41,
-   "chg": 2.07,
-   "pct": 2.64,
-   "asof": "2026-12-18 08:34 KST",
+   "value": 80.37,
+   "chg": 2.03,
+   "pct": 2.59,
+   "asof": "2026-12-18 10:25 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/CL=F",
    "spark": [
@@ -783,17 +781,17 @@
     77.52,
     76.08,
     78.34,
-    80.41
+    80.37
    ]
   },
   {
    "name": "브렌트",
    "group": "원자재",
    "unit": "$",
-   "value": 87.21,
-   "chg": 1.03,
-   "pct": 1.2,
-   "asof": "2026-12-18 08:31 KST",
+   "value": 87.23,
+   "chg": 1.05,
+   "pct": 1.22,
+   "asof": "2026-12-18 10:24 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BZ=F",
    "spark": [
@@ -818,17 +816,17 @@
     84.78,
     83.17,
     86.18,
-    87.21
+    87.23
    ]
   },
   {
    "name": "금",
    "group": "원자재",
    "unit": "$",
-   "value": 3709.9,
-   "chg": 71.1,
-   "pct": 1.95,
-   "asof": "2026-12-18 08:36 KST",
+   "value": 3723.6,
+   "chg": 84.8,
+   "pct": 2.33,
+   "asof": "2026-12-18 10:25 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/GC=F",
    "spark": [
@@ -853,17 +851,17 @@
     3689.6001,
     3738.1001,
     3638.8,
-    3709.8999
+    3723.6001
    ]
   },
   {
    "name": "구리",
    "group": "원자재",
    "unit": "$",
-   "value": 5.48,
-   "chg": 0.2575,
-   "pct": 4.93,
-   "asof": "2026-12-18 08:33 KST",
+   "value": 5.473,
+   "chg": 0.2505,
+   "pct": 4.8,
+   "asof": "2026-12-18 10:25 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/HG=F",
    "spark": [
@@ -888,17 +886,17 @@
     5.235,
     5.2435,
     5.2225,
-    5.48
+    5.473
    ]
   },
   {
    "name": "비트코인",
    "group": "가상자산",
    "unit": "$",
-   "value": 44690.51,
-   "chg": 701.9709,
-   "pct": 1.6,
-   "asof": "2026-12-18 08:46 KST",
+   "value": 45283.07,
+   "chg": 1294.5309,
+   "pct": 2.94,
+   "asof": "2026-12-18 10:35 KST",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BTC-USD",
    "spark": [
@@ -931,7 +929,7 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    44690.5117
+    45283.0703
    ]
   }
  ]
